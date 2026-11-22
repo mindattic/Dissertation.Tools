@@ -1,0 +1,49 @@
+#Requires -Version 5.1
+<#
+.SYNOPSIS
+    Copies the newest export bundle into the project's exports\ folder and its Pages article.
+
+.DESCRIPTION
+    Finds the highest "<fileBaseName> V<N>.<ext>" in export.json's outputDirectory and copies each of
+    academic.json's publish.formats to <publish.directory>\<publish.name>.<ext> (no version suffix),
+    and the .md also to publish.pages when set. Never edits an export; never touches the archive.
+
+.EXAMPLE
+    powershell -File Publish-Exports.ps1 -ProjectRoot D:\Projects\MyThesis
+#>
+param([Parameter(Mandatory)][string]$ProjectRoot)
+
+$ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'Academic.Common.ps1')
+
+$ProjectRoot = (Resolve-Path -LiteralPath $ProjectRoot).Path
+$config = Get-AcademicConfig $ProjectRoot
+if (-not $config.PSObject.Properties['publish']) { throw "academic.json has no 'publish' section: $ProjectRoot" }
+$publish = $config.publish
+$export = Read-AcademicJson (Join-Path $ProjectRoot $config.export)
+
+$outDir = $export.outputDirectory
+if (-not [IO.Path]::IsPathRooted($outDir)) { $outDir = Join-Path $ProjectRoot $outDir }
+$base = $export.fileBaseName
+$pattern = '^' + [regex]::Escape($base) + ' V(\d+)\.'
+$newest = Get-ChildItem -LiteralPath $outDir -File |
+    Where-Object { $_.Name -match $pattern } |
+    ForEach-Object { [int]([regex]::Match($_.Name, $pattern).Groups[1].Value) } |
+    Sort-Object -Descending | Select-Object -First 1
+if ($null -eq $newest) { throw "No '$base V<N>.*' bundle in $outDir; export first." }
+
+$destDir = Join-Path $ProjectRoot $publish.directory
+New-Item -ItemType Directory -Force -Path $destDir | Out-Null
+foreach ($ext in $publish.formats) {
+    $src = Join-Path $outDir "$base V$newest.$ext"
+    if (-not (Test-Path -LiteralPath $src)) { Write-Warning "Not in bundle V${newest}: $src"; continue }
+    $dest = Join-Path $destDir "$($publish.name).$ext"
+    Copy-Item -LiteralPath $src -Destination $dest -Force
+    Write-Host "V$newest -> $dest"
+    if ($ext -eq 'md' -and $publish.PSObject.Properties['pages'] -and $publish.pages) {
+        $pages = Join-Path $ProjectRoot $publish.pages
+        New-Item -ItemType Directory -Force -Path (Split-Path $pages -Parent) | Out-Null
+        Copy-Item -LiteralPath $src -Destination $pages -Force
+        Write-Host "V$newest -> $pages"
+    }
+}

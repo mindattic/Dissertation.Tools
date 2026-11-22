@@ -1,0 +1,18 @@
+{
+  // MindAttic.Export bundle definition for the manuscript.
+  // Run: scripts\export.ps1   (or: mindattic-export --config export.json)
+  "title": "{{TITLE}}",
+  "subtitle": "{{SUBTITLE}}",
+  "author": "{{AUTHOR}}",
+  "description": "",
+  "keywords": [],
+  "sources": [ "chapters/*.md" ],
+  "outputDirectory": "exports",
+  "fileBaseName": "{{FILE_BASE_NAME}}",
+  "formats": [ "txt", "md", "docx", "pdf", "epub" ],
+  "profile": "letter",
+  "toc": true,
+  "docxPageNumbers": true,
+  "headingStyle": "em-dash",
+  "math": true
+}
