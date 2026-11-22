@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    Counts a manuscript's words by the Provenance word-count rule.
+    Counts a manuscript's words by the Dissertation.Tools word-count rule.
 
 .DESCRIPTION
     Whitespace-separated words in the chapter files, after removing LaTeX math ($$...$$, $...$,

@@ -1,7 +1,7 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    Scaffolds a new manuscript from the Provenance template.
+    Scaffolds a new manuscript from the Dissertation.Tools template.
 
 .DESCRIPTION
     Copies template\ into -Path (the project root), filling {{TITLE}}, {{SUBTITLE}}, {{FILE_BASE_NAME}},
@@ -10,7 +10,7 @@
 
 .EXAMPLE
     cd D:\Projects\MyThesis
-    powershell -File ..\Provenance\scripts\New-AcademicProject.ps1 -Path dissertation -Title "My Thesis" -FileBaseName THESIS -Author "A. Author"
+    powershell -File ..\Dissertation.Tools\scripts\New-AcademicProject.ps1 -Path dissertation -Title "My Thesis" -FileBaseName THESIS -Author "A. Author"
 #>
 param(
     [Parameter(Mandatory)][string]$Path,

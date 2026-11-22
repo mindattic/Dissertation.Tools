@@ -1,4 +1,4 @@
-# Provenance
+# Dissertation.Tools
 
 Write a dissertation in Markdown where every citation records how far its source was actually verified; exports to PDF, Word, ePub and a GitHub Pages site.
 
@@ -23,7 +23,7 @@ Appendix: verification ledger                    exports\<Title>.pdf/.docx/.md +
 
 ## The verification ledger
 
-Provenance exists because a citation alone does not say whether anyone read the source. Each manuscript keeps a ledger that does.
+Dissertation.Tools exists because a citation alone does not say whether anyone read the source. Each manuscript keeps a ledger that does.
 
 - **Three levels.** Every source is recorded as **Full text read** (or the relevant parts, stated after the entry), **Abstract or publisher page read**, or **Record located** (bibliographic record only).
 - **Claims at the verified level.** A source read only at its abstract supports only what the abstract establishes. A record-only source is cited for central, widely documented claims and flagged for a library check. An unopened source is never presented as verified.
@@ -43,11 +43,11 @@ Adding a citation means adding the reference entry, its ledger level and its res
 
 ## Quick start
 
-Prerequisites: Windows PowerShell 5.1, the .NET SDK, and a clone of MindAttic.Export beside your repo (or `$env:MINDATTIC_EXPORT` pointing at its `MindAttic.Export.Cli` project). Clone Provenance beside your manuscript repo:
+Prerequisites: Windows PowerShell 5.1, the .NET SDK, and a clone of MindAttic.Export beside your repo (or `$env:MINDATTIC_EXPORT` pointing at its `MindAttic.Export.Cli` project). Clone Dissertation.Tools beside your manuscript repo:
 
 ```powershell
 cd D:\Projects
-git clone https://github.com/mindattic/Provenance
+git clone https://github.com/mindattic/Dissertation.Tools
 git clone https://github.com/mindattic/MindAttic.Export
 ```
 
@@ -55,7 +55,7 @@ Scaffold a manuscript. `-Author` is required:
 
 ```powershell
 cd D:\Projects\MyThesis
-powershell -File ..\Provenance\scripts\New-AcademicProject.ps1 -Path dissertation -Title "My Thesis" -FileBaseName THESIS -Author "A. Author"
+powershell -File ..\Dissertation.Tools\scripts\New-AcademicProject.ps1 -Path dissertation -Title "My Thesis" -FileBaseName THESIS -Author "A. Author"
 ```
 
 Write chapters as `chapters\NN-slug.md`, each starting with one `#` heading. Then export and publish:
@@ -69,14 +69,14 @@ powershell -File dissertation\scripts\export.ps1 -Publish
 You should see `THESIS V1.pdf`, `.docx`, `.md`, `.epub` and `.txt` in `dissertation\exports\`, and after `-Publish` the unversioned `My Thesis.pdf`, `.docx` and `.md`. Count words with:
 
 ```powershell
-powershell -File ..\Provenance\scripts\Measure-Words.ps1 -ProjectRoot dissertation
+powershell -File ..\Dissertation.Tools\scripts\Measure-Words.ps1 -ProjectRoot dissertation
 ```
 
 ## Configuration
 
 - `academic.json` sets the export definition file, the word-count rule (`wordCount.body`, `wordCount.exclude`) and the publish step (`publish.directory`, `publish.name`, `publish.formats`, `publish.pages`). Paths are relative to the project root.
 - `export.json` is a MindAttic.Export bundle definition: title page, `sources`, `outputDirectory`, `fileBaseName`, `formats`, `profile`, `toc`, `math`. The template writes to a relative `exports` folder; a relative path resolves against the folder holding `export.json`.
-- `scripts\export.ps1` in each project finds Provenance at `$env:PROVENANCE_HOME`, else `..\Provenance` beside the project's git root, else the legacy `$env:MINDATTIC_ACADEMIC`.
+- `scripts\export.ps1` in each project finds Dissertation.Tools at `$env:PROVENANCE_HOME`, else `..\Dissertation.Tools` beside the project's git root, else the legacy `$env:MINDATTIC_ACADEMIC`.
 
 Check which copy a project will use without exporting:
 
@@ -105,7 +105,7 @@ template/                    files a new manuscript starts from
 ## Limitations
 
 - Windows PowerShell only; the scripts use Windows paths.
-- Rendering needs the MindAttic.Export library and the .NET SDK; Provenance does not render on its own.
+- Rendering needs the MindAttic.Export library and the .NET SDK; Dissertation.Tools does not render on its own.
 - The Pages workflow in the template calls a reusable workflow in `mindattic/MindAttic.Agency`; replace it if you publish elsewhere.
 - The ledger is a convention, not a checker: nothing verifies that a source was read at the level recorded.
 

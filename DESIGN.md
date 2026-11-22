@@ -1,7 +1,7 @@
-# Provenance: design
+# Dissertation.Tools: design
 
 **Tickets:** SET-T53 (built inside `SyntheticExchangeTheory/academic/`), SET-T54 (lifted into this
-standalone repo, `Provenance`, which projects find beside their own repo as `..\Provenance`).
+standalone repo, `Dissertation.Tools`, which projects find beside their own repo as `..\Dissertation.Tools`).
 
 ## Problem
 
@@ -23,7 +23,7 @@ manuscript text. Migrating SET changes no chapter, note, ledger or export.
 ## Layout
 
 ```
-Provenance/
+Dissertation.Tools/
   README.md                    what it is and how to use it
   DESIGN.md                    this file: the conventions of record
   scripts/
@@ -76,13 +76,13 @@ root.
 ### `export.json`
 
 Unchanged MindAttic.Export bundle definition (title page, `sources`, `outputDirectory`,
-`fileBaseName`, `formats`, `profile`, `toc`, `math`, ...). Provenance reads it only to find the output
+`fileBaseName`, `formats`, `profile`, `toc`, `math`, ...). Dissertation.Tools reads it only to find the output
 folder and base name when publishing.
 
 ### `scripts/export.ps1` (the per-project shim)
 
 The only script a project carries. It finds the toolkit, in order: `$env:PROVENANCE_HOME`; the
-sibling repo `..\Provenance` beside the project's git root; the legacy `$env:MINDATTIC_ACADEMIC`.
+sibling repo `..\Dissertation.Tools` beside the project's git root; the legacy `$env:MINDATTIC_ACADEMIC`.
 It passes its arguments to `Export-Manuscript.ps1`. Its command line is
 `powershell -File scripts\export.ps1 [-Formats pdf,docx] [-Publish]`. With `PROVENANCE_DRYRUN` set
 to any value it prints the toolkit folder it found and exits without exporting.
@@ -165,13 +165,13 @@ manuscript's own published `.md`.
   into its own repo by GAD-T417.
 
 Both keep their own `export.json` output folders. Both carry the shim above and find this repo as
-`..\Provenance` beside their git root.
+`..\Dissertation.Tools` beside their git root.
 
 ## Starting a new manuscript
 
 ```
 cd D:\Projects\MyThesis
-powershell -File ..\Provenance\scripts\New-AcademicProject.ps1 `
+powershell -File ..\Dissertation.Tools\scripts\New-AcademicProject.ps1 `
   -Path dissertation -Title "My Thesis" -FileBaseName THESIS -Author "A. Author"
 ```
 

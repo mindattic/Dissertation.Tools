@@ -1,5 +1,5 @@
 #Requires -Version 5.1
-# Shared helpers for the Provenance scripts. Dot-source it: . (Join-Path $PSScriptRoot 'Academic.Common.ps1')
+# Shared helpers for the Dissertation.Tools scripts. Dot-source it: . (Join-Path $PSScriptRoot 'Academic.Common.ps1')
 
 function Read-AcademicJson {
     # Reads a JSON file that may carry whole-line // comments (export.json does); Windows PowerShell 5.1's
