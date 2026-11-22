@@ -81,10 +81,10 @@ folder and base name when publishing.
 
 ### `scripts/export.ps1` (the per-project shim)
 
-The only script a project carries. It finds the toolkit, in order: `$env:PROVENANCE_HOME`; the
+The only script a project carries. It finds the toolkit, in order: `$env:DISSERTATION_TOOLS_HOME`; the
 sibling repo `..\Dissertation.Tools` beside the project's git root; the legacy `$env:MINDATTIC_ACADEMIC`.
 It passes its arguments to `Export-Manuscript.ps1`. Its command line is
-`powershell -File scripts\export.ps1 [-Formats pdf,docx] [-Publish]`. With `PROVENANCE_DRYRUN` set
+`powershell -File scripts\export.ps1 [-Formats pdf,docx] [-Publish]`. With `DISSERTATION_TOOLS_DRYRUN` set
 to any value it prints the toolkit folder it found and exits without exporting.
 
 MindAttic.Export is found the same way: `$env:MINDATTIC_EXPORT`, else

@@ -76,12 +76,12 @@ powershell -File ..\Dissertation.Tools\scripts\Measure-Words.ps1 -ProjectRoot di
 
 - `academic.json` sets the export definition file, the word-count rule (`wordCount.body`, `wordCount.exclude`) and the publish step (`publish.directory`, `publish.name`, `publish.formats`, `publish.pages`). Paths are relative to the project root.
 - `export.json` is a MindAttic.Export bundle definition: title page, `sources`, `outputDirectory`, `fileBaseName`, `formats`, `profile`, `toc`, `math`. The template writes to a relative `exports` folder; a relative path resolves against the folder holding `export.json`.
-- `scripts\export.ps1` in each project finds Dissertation.Tools at `$env:PROVENANCE_HOME`, else `..\Dissertation.Tools` beside the project's git root, else the legacy `$env:MINDATTIC_ACADEMIC`.
+- `scripts\export.ps1` in each project finds Dissertation.Tools at `$env:DISSERTATION_TOOLS_HOME`, else `..\Dissertation.Tools` beside the project's git root, else the legacy `$env:MINDATTIC_ACADEMIC`.
 
 Check which copy a project will use without exporting:
 
 ```powershell
-$env:PROVENANCE_DRYRUN = 1; powershell -File scripts\export.ps1; Remove-Item Env:PROVENANCE_DRYRUN
+$env:DISSERTATION_TOOLS_DRYRUN = 1; powershell -File scripts\export.ps1; Remove-Item Env:DISSERTATION_TOOLS_DRYRUN
 ```
 
 ## Project layout
