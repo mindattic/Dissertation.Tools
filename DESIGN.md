@@ -47,9 +47,11 @@ Provenance/
 ## The project contract
 
 A manuscript is a folder (the **project root**) holding `academic.json`, `export.json`, `chapters/`
-and `references/`. It may be a whole repo (SET) or a subfolder of one (Gadfly's `dissertation/`).
-Every path in `academic.json` is relative to the project root. The `.github/workflows/docs.yml`
-caller belongs to the git root, not the project root.
+and `references/`. It may be a whole repo (SET, Elenchus at Scale) or a subfolder of one (how the
+Gadfly dissertation started, before GAD-T417 split it into its own repo so it would stop riding
+along on the exam app's CI, deploys and Pages site). Every path in `academic.json` is relative to
+the project root. The `.github/workflows/docs.yml` caller belongs to the git root, not the project
+root.
 
 ### `academic.json`
 
@@ -158,8 +160,9 @@ manuscript's own published `.md`.
 - **Synthetic Exchange Theory** (`mindattic/SyntheticExchangeTheory`): a whole-repo project; its
   `academic.json` encodes the word-count rule (body `01`-`09`, references excluded) and the publish
   step. It was the source the template was cut from.
-- **Elenchus at Scale** (`mindattic/Gadfly`, `dissertation/`): a subfolder project scaffolded with
-  `New-AcademicProject.ps1`.
+- **Elenchus at Scale** (`mindattic/ElenchusAtScale`): a whole-repo project, originally scaffolded
+  with `New-AcademicProject.ps1` as a subfolder of `mindattic/Gadfly` (`dissertation/`) and split
+  into its own repo by GAD-T417.
 
 Both keep their own `export.json` output folders. Both carry the shim above and find this repo as
 `..\Provenance` beside their git root.

@@ -100,7 +100,7 @@ template/                    files a new manuscript starts from
 ## Works using it
 
 - **Synthetic Exchange Theory**, read at [mindattic.github.io/SyntheticExchangeTheory](https://mindattic.github.io/SyntheticExchangeTheory/).
-- **Elenchus at Scale: Socratic Oral Assessment by Synthetic Examiners**, the dissertation in [Gadfly's dissertation folder](https://github.com/mindattic/Gadfly/tree/main/dissertation).
+- **Elenchus at Scale: Socratic Oral Assessment by Synthetic Examiners**, read at [mindattic.github.io/ElenchusAtScale](https://mindattic.github.io/ElenchusAtScale/). Started as a subfolder of [Gadfly](https://github.com/mindattic/Gadfly) (the exam app it studies) and extracted into its own repo, [mindattic/ElenchusAtScale](https://github.com/mindattic/ElenchusAtScale), so the manuscript is no longer coupled to the app's CI, deploys and Pages site.
 
 ## Limitations
 
