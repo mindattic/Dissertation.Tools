@@ -29,5 +29,17 @@ _Nothing recorded yet._
 | DT-T6 | 2026-11-27 | feature | open | Publish-Exports.ps1 adds a Download line to the Pages copy of the manuscript | — |
 | DT-T7 | 2026-11-27 | feature | open | README and DESIGN name the current repos, Pages URLs, ledger appendix letters and word-count rules | — |
 | DT-T8 | 2026-11-27 | feature | open | A CHANGELOG and a v1.0.0 tag on main | — |
-| DT-T9 | 2026-11-27 | docs | open | README and DESIGN: replace mindattic/SyntheticExchangeTheory and mindattic/ElenchusAtScale with the Dissertation.* repo names and Pages URLs, SET ledger Appendix C with D, SET body 01-09 with 01-10, and document the Download line | — |
+| DT-T9 | 2026-11-27 | docs | open | docs/overview.md and DESIGN.md: replace mindattic/SyntheticExchangeTheory and mindattic/ElenchusAtScale with the Dissertation.* repo names and Pages URLs, SET ledger Appendix C with D, SET body 01-09 with 01-10, and document the Download line | — |
 | DT-T10 | 2026-11-27 | chore | open | Write CHANGELOG.md (Provenance lift, rename, env var rename, Download line) and tag v1.0.0 on main; push the tag | — |
+| DT-T11 | 2026-11-27 | feature | wont-do | MS-54 check #1 (exists) fails: CHANGELOG and v1.0.0 tag on main | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| DT-T12 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | f7d7ea6 |
+| DT-T13 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| DT-T14 | 2026-11-30 | feature | closed | Scaffold, export, publish, count and verify: the shared toolkit both dissertations use from ..\Dissertation.Tools | built: 07b922a, 96a1365, 4e986fe |
+| DT-T15 | 2026-11-30 | feature | closed | The PowerShell scripts a manuscript calls through its scripts\export.ps1 shim | built: scripts/ |
+| DT-T16 | 2026-11-30 | feature | closed | New-AcademicProject.ps1 starts a new manuscript from template/ with academic.json, export.json, the shim, the ledger appendix and references/ | built: scripts/New-AcademicProject.ps1, template/ |
+| DT-T17 | 2026-11-30 | feature | closed | Export-Manuscript.ps1 exports PDF, Word and Markdown through MindAttic.Export as configured by export.json | built: scripts/Export-Manuscript.ps1 |
+| DT-T18 | 2026-11-30 | feature | closed | Publish-Exports.ps1 copies the newest bundle into exports\ and the Pages article | built: scripts/Publish-Exports.ps1 |
+| DT-T19 | 2026-11-30 | feature | closed | Measure-Words.ps1 counts body and total words by the rule in DESIGN.md | built: scripts/Measure-Words.ps1 |
+| DT-T20 | 2026-11-30 | feature | closed | The template carries the verification ledger appendix, VERIFICATION.md, UNRETRIEVED.md and the research-notes layout | built: template/chapters/90-appendix-verification-ledger.md, template/references/ |
+| DT-T21 | 2026-11-30 | feature | closed | The toolkit is its own repo with a brochure page and wiki docs | built: 07b922a, DT-T12, DT-T13 |
+| DT-T22 | 2026-11-30 | feature | closed | The toolkit was lifted out of SET as Provenance and renamed Dissertation.Tools, env vars included | built: 07b922a, 96a1365, 4e986fe |
