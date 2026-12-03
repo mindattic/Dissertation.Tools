@@ -32,6 +32,20 @@ function Get-AcademicConfig {
     return $config
 }
 
+function Get-AcademicGitHubRawBase {
+    # raw.githubusercontent.com base URL (no trailing slash) for this repo's main branch, read from
+    # its origin remote; $null when there is no git repo or no GitHub origin.
+    param([Parameter(Mandatory)][string]$ProjectRoot)
+    $gitRoot = Get-AcademicGitRoot $ProjectRoot
+    if (-not (Test-Path -LiteralPath (Join-Path $gitRoot '.git'))) { return $null }
+    $remote = (git -C $gitRoot remote get-url origin 2>$null) -join ''
+    if (-not $remote) { return $null }
+    $remote = $remote.Trim() -replace '\.git$', ''
+    if ($remote -match '^git@github\.com:(.+)$') { $remote = "https://github.com/$($Matches[1])" }
+    if ($remote -notmatch '^https://github\.com/(?<slug>.+)$') { return $null }
+    return "https://raw.githubusercontent.com/$($Matches['slug'])/main"
+}
+
 function Find-MindAtticExportCli {
     # MindAttic.Export's CLI project: $env:MINDATTIC_EXPORT, else ..\MindAttic.Export beside the git root.
     param([Parameter(Mandatory)][string]$ProjectRoot)

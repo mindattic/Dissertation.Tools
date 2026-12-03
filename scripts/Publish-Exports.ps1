@@ -34,16 +34,44 @@ if ($null -eq $newest) { throw "No '$base V<N>.*' bundle in $outDir; export firs
 
 $destDir = Join-Path $ProjectRoot $publish.directory
 New-Item -ItemType Directory -Force -Path $destDir | Out-Null
+$copied = @()
 foreach ($ext in $publish.formats) {
     $src = Join-Path $outDir "$base V$newest.$ext"
     if (-not (Test-Path -LiteralPath $src)) { Write-Warning "Not in bundle V${newest}: $src"; continue }
     $dest = Join-Path $destDir "$($publish.name).$ext"
     Copy-Item -LiteralPath $src -Destination $dest -Force
     Write-Host "V$newest -> $dest"
+    $copied += $ext
     if ($ext -eq 'md' -and $publish.PSObject.Properties['pages'] -and $publish.pages) {
         $pages = Join-Path $ProjectRoot $publish.pages
         New-Item -ItemType Directory -Force -Path (Split-Path $pages -Parent) | Out-Null
         Copy-Item -LiteralPath $src -Destination $pages -Force
         Write-Host "V$newest -> $pages"
+    }
+}
+
+# Give the Pages copy a download line to the other formats just copied into exports\; the exports\
+# copy itself is left as the plain manuscript.
+if (($copied -contains 'md') -and $publish.PSObject.Properties['pages'] -and $publish.pages) {
+    $downloadExts = $copied | Where-Object { $_ -ne 'md' }
+    if ($downloadExts.Count -gt 0) {
+        $rawBase = Get-AcademicGitHubRawBase $ProjectRoot
+        if ($rawBase) {
+            $labels = @{ pdf = 'PDF'; docx = 'Word'; epub = 'ePub'; txt = 'Plain text' }
+            $links = $downloadExts | ForEach-Object {
+                $label = if ($labels.ContainsKey($_)) { $labels[$_] } else { $_.ToUpper() }
+                $fileName = "$($publish.name).$_"
+                $url = "$rawBase/$($publish.directory)/$([uri]::EscapeDataString($fileName))"
+                "[$label]($url)"
+            }
+            $downloadsLine = "**Download:** " + ($links -join ' &middot; ')
+            $pages = Join-Path $ProjectRoot $publish.pages
+            $lines = Get-Content -LiteralPath $pages -Encoding UTF8
+            $lines = @($lines[0], '', $downloadsLine) + $lines[1..($lines.Count - 1)]
+            Set-Content -LiteralPath $pages -Value $lines -Encoding UTF8
+            Write-Host "Downloads line -> $pages"
+        } else {
+            Write-Warning "No GitHub origin found; skipped the Pages downloads line."
+        }
     }
 }
