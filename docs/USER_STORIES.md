@@ -45,3 +45,6 @@ _Nothing recorded yet._
 | DT-T22 | 2026-11-30 | feature | closed | The toolkit was lifted out of SET as Provenance and renamed Dissertation.Tools, env vars included | built: 07b922a, 96a1365, 4e986fe |
 | DT-T23 | 2026-11-30 | chore | open | Move every Dissertation.* repo into one Dissertations repo with full history, one subfolder each, Tools at Tools/; archive the old GitHub repos and move the old local folders aside | — |
 | DT-T24 | 2026-11-30 | chore | open | git subtree add ElenchusAtScale, SyntheticExchangeTheory, NestedHierarchyAbstraction and Tools into D:\Projects\MindAttic\Dissertations; fix Tools' sibling paths and workspace docs; push mindattic/Dissertations; archive old repos after owner OK | — |
+| DT-T25 | 2026-12-03 | chore | closed | Commit the uncommitted Publish-Exports downloads line (links to the other exported formats on the Pages copy) and its Get-AcademicGitHubRawBase helper (MAT-T541) | aa687f4 |
+| DT-T26 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| DT-T27 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
