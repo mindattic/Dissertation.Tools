@@ -48,3 +48,5 @@ _Nothing recorded yet._
 | DT-T25 | 2026-12-03 | chore | closed | Commit the uncommitted Publish-Exports downloads line (links to the other exported formats on the Pages copy) and its Get-AcademicGitHubRawBase helper (MAT-T541) | aa687f4 |
 | DT-T26 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
 | DT-T27 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| DT-T28 | 2026-12-03 | chore | closed | Commit the uncommitted export.ps1 change in the Dissertations repo (not in the ticket database; DT tickets cover it since DT-T24): find the toolkit in Tools at the repo root first (MAT-T541) | Dissertations@57283e8 |
+| DT-T29 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
