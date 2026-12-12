@@ -92,6 +92,32 @@ MindAttic.Export is found the same way: `$env:MINDATTIC_EXPORT`, else
 
 ## Conventions of record
 
+### Writing standard (DT-T30)
+
+The standard of record for every manuscript (owner, 2026-12-11). A manuscript that departs from it is
+revised, not excused.
+
+- **Pure academic register.** The text is about the subject, never about the tooling or the project
+  that produced it: no ticket IDs, commit hashes, repo or script names, agent sessions or build
+  history in the chapters. Where the method of writing must be disclosed, it is stated once, in the
+  front matter's authorship statement, in general terms. A system studied as a case is described as a
+  system, by what it does, not by how this workspace runs it.
+- **Factual, not dry.** Plain, precise prose. Interest is allowed where the evidence earns it: a
+  striking result may be stated as striking; nothing is made striking that the evidence does not show.
+- **Evidence leads.** Evidence for and against a claim is given at equal weight; counter-evidence and
+  failed predictions are reported, not footnoted away.
+- **No conclusion without support.** Every conclusion rests on the cited research or on the
+  manuscript's own reported results. A claim the evidence does not yet support is stated as a
+  hypothesis, in those words, or cut.
+- **Full APA 7 citations.** Every in-text citation of a specific claim carries a locator (page,
+  section, table or figure). Every reference entry is complete APA 7. A DOI is given only once it has
+  been confirmed to resolve to that work; an unconfirmed DOI is removed, not guessed. A source's
+  verification level (below) is never raised by a rewrite.
+- **Research at sibling scale.** A manuscript's literature, research notes and ledger reach the depth
+  its sibling manuscripts reach; a thin section is researched, not padded.
+- **Title.** The title is the repo's name (`Dissertation.ElenchusAtScale` is *Elenchus at Scale*);
+  a memorable line belongs in the subtitle.
+
 ### Exports
 
 - Chapters are `chapters/NN-slug.md`, read in file-name order; each starts with exactly one `#`
@@ -99,8 +125,10 @@ MindAttic.Export is found the same way: `$env:MINDATTIC_EXPORT`, else
   section); every `#` heading starts a new page and a contents entry. The title page and contents
   come from `export.json`.
 - Every export is a versioned bundle `<fileBaseName> V<N>.*` with `description.txt` and
-  `keywords.txt`; the previous bundle is archived into `Archives\v<N>\` (archive, never delete).
-  Versions are whole numbers assigned by MindAttic.Export.
+  `keywords.txt`, written to `exports/bundles/` in the repo (`outputDirectory`), never to a folder
+  outside it; each version is kept in `exports/bundles/Archives\v<N>\` (archive, never delete).
+  Versions are whole numbers assigned by MindAttic.Export. `fileBaseName` is the repo's name in
+  capitals (`ELENCHUS-AT-SCALE`) or its established initials (`SET`), never a promotional phrase.
 - Never hand-edit an export. Edit the chapters, export, then publish: the newest `.pdf`, `.docx`
   and `.md` are copied into `exports/` under the work's title with no version suffix, and the
   `.md` also to the Pages article (`Publish-Exports.ps1`, or `export.ps1 -Publish`).
