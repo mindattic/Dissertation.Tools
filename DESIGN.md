@@ -101,7 +101,9 @@ revised, not excused.
   that produced it: no ticket IDs, commit hashes, repo or script names, agent sessions or build
   history in the chapters. Where the method of writing must be disclosed, it is stated once, in the
   front matter's authorship statement, in general terms. A system studied as a case is described as a
-  system, by what it does, not by how this workspace runs it.
+  system, by what it does, not by how this workspace runs it. Identifiers a reader needs to reproduce
+  a measurement (record IDs, commit hashes, file names) may appear only in a data-availability
+  appendix, never in the argument.
 - **Factual, not dry.** Plain, precise prose. Interest is allowed where the evidence earns it: a
   striking result may be stated as striking; nothing is made striking that the evidence does not show.
 - **Evidence leads.** Evidence for and against a claim is given at equal weight; counter-evidence and
