@@ -21,12 +21,121 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-13. **Reciprocity toward machines, disclosure and consent notices: leads checked and new
+  sources (nightly pass).**
+  - **Karpus et al. (2021), checked; full text read in part.** Karpus, J., Krüger, A., Tovar Verba,
+    J., Bahrami, B., & Deroy, O. (2021). Algorithm exploitation: Humans are keen to exploit
+    benevolent AI. *iScience, 24*(6), Article 102679. (The DOI 10.1016/j.isci.2021.102679 is as
+    printed in the article; it has not been resolved through Crossref.) PMCID PMC8219775, PMID
+    34189440. URL read: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219775/fullTextXML.
+    About the first third of the article was read verbatim: the front matter, the abstract, the
+    highlights, Experiments 1-8 and the description of Experiment 9. The rest came back only as a
+    summary. There were nine experiments: Trust (1), Prisoner's Dilemma (2), Chicken (3), Stag Hunt
+    (4), replications of Trust and Chicken (5-8) and a new Reciprocity game (9). The verbatim sample
+    sizes are 403, 201, 204 and 205 for Experiments 1-4, and 422 (Trust) and 214 (Chicken) for
+    Experiments 5-8. Participants were told the AI "was being developed to reason similarly to
+    humans". Verbatim results:
+    - **Trust (Exp. 1).** Second movers returned cooperation to a human 75% of the time and to an
+      AI 34% of the time (χ²(1) = 26.077, p = .000000164). They had expected about the same
+      cooperation from each (79% from humans, 83% from AI; χ² = 0.452, p = .501).
+    - **Prisoner's Dilemma (Exp. 2).** Cooperation was 49% with humans and 36% with AI
+      (χ² = 3.673, p = .028).
+    - **Chicken (Exp. 3).** Cooperation was 69% with humans and 56% with AI (χ² = 3.818,
+      p = .025), although participants expected cooperation from both at similar rates (67% and
+      70%).
+    - **Stag Hunt (Exp. 4).** Cooperation was 86% with humans and 80% with AI, not significant
+      (χ² = 1.181, p = .139). The authors attribute the remaining gap to lower confidence in
+      predicting the AI.
+    - Most tests were one-tailed Pearson chi-square.
+    - **Not yet verified:** the platform (MTurk, US) and N = 326 for Experiment 9; the
+      Experiment 9 reciprocation figures (43% to humans, 22% to AI); the guilt test (W = 813); the
+      limitations; and the Discussion sentence "Having unconditionally fair and cooperative machines
+      may therefore fall short". All of these come from the summary only. The verbatim highlight
+      reads: "People feel guilty when they exploit humans but not when they exploit AI agents."
+    - The finding agrees in direction with Ishowo-Oloko et al. (2019). In Karpus, though, people
+      *expected* the AI to cooperate and still returned less, so the gap is not simply a matter of
+      distrust. **SET:** the reciprocity condition cannot be written as a duty only of the
+      synthetic party (*hypothesis*, for SET to argue).
+  - **Ishowo-Oloko et al. (2019), checked; abstract read on a secondary page; DOI confirmed.**
+    Ishowo-Oloko, F., Bonnefon, J.-F., Soroye, Z., Crandall, J., Rahwan, I., & Rahwan, T. (2019).
+    Behavioural evidence for a transparency-efficiency tradeoff in human-machine cooperation.
+    *Nature Machine Intelligence, 1*(11), 517-521. https://doi.org/10.1038/s42256-019-0113-5 (the
+    DOI resolves to this title in Crossref; the last author is Talal Rahwan, ORCID
+    0000-0003-0070-0667). URLs read: https://api.crossref.org/works/10.1038/s42256-019-0113-5
+    (metadata) and https://ideas.repec.org/p/hal/journl/hal-04121730.html (abstract). The abstract
+    reports a repeated prisoner's dilemma in which the partner's nature was crossed with what
+    participants were told. Bots induced more cooperation than humans, but disclosing a bot's
+    true nature removed that advantage. Participants did not drop their prior bias against bots
+    even after the bots had shown cooperative behaviour. The authors call for standards on how much
+    efficiency may be given up to make machines transparent about being non-human. Neither author
+    copy could be read (tse-fr.eu reset the connection; publications.ut-capitole.fr timed out;
+    hal.science refused the request). N, the number of rounds and the effect sizes remain unread.
+    **SET:** this is the strongest evidence so far that a disclosure norm has a cost. It is also
+    abstract-level, so for now SET may state the direction of the effect but not its size.
+  - **Utz et al. (2019), new; full text read in part; DOI confirmed.** Utz, C., Degeling, M.,
+    Fahl, S., Schaub, F., & Holz, T. (2019). (Un)informed consent: Studying GDPR consent notices in
+    the field. In *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications
+    Security* (pp. 973-990). Association for Computing Machinery.
+    https://doi.org/10.1145/3319535.3354212. URLs read: https://arxiv.org/abs/1909.02638,
+    https://ar5iv.labs.arxiv.org/html/1909.02638 (verbatim through the Experiment 3 setup; the
+    results came back only as a summary) and Crossref. The field experiments ran on one
+    German-language e-commerce website with 82,890 unique visitors, between subjects:
+    - Experiment 1 tested notice position (n = 14,135).
+    - Experiment 2 tested the type of choice (none, confirmation, binary, category or vendor), with
+      and without nudging or pre-selection (n = 36,530).
+    - Experiment 3 tested technical against non-technical wording and the presence of a
+      privacy-policy link (n = 32,225).
+    Verbatim from the abstract: users "are more likely to interact with a notice shown in the lower
+    (left) part of the screen"; more users accept tracking under a binary choice than under
+    per-category or per-vendor choices; and nudging "has a large effect on the choices users make".
+    From the introduction (verbatim): under a true opt-in, "less than 0.1 %" of visitors allowed
+    cookies for all purposes. Per-condition interaction and acceptance rates (for example 37.1%
+    interaction bottom-left) come from the summary only and are unverified. The summary also gives
+    Experiment 2 as 36,395 in one place. **SET and BOV:** this is field-scale evidence, with far
+    more users than Nouwens's 40, that the form of a consent request largely decides its outcome.
+    When consent is truly opt-in, almost no one grants it (*hypothesis* for SET: consent obtained
+    through defaults and layout records the design rather than the person's will).
+  - **Crandall et al. (2018), new; abstract read; DOI confirmed.** Crandall, J. W., Oudah, M.,
+    Tennom, Ishowo-Oloko, F., Abdallah, S., Bonnefon, J.-F., Cebrian, M., Shariff, A., Goodrich,
+    M. A., & Rahwan, I. (2018). Cooperating with machines. *Nature Communications, 9*(1), Article
+    233. https://doi.org/10.1038/s41467-017-02597-8 (resolves in Crossref; CC BY 4.0; PMCID
+    PMC5770455). Crossref gives the third author as the single name "Tennom". URLs read: the Europe
+    PMC search API (abstract) and Crossref. The abstract frames human-machine cooperation as hard
+    where preferences are "neither fully aligned nor fully in conflict". It reports that a
+    reinforcement-learning algorithm combined with signalling (cheap talk) cooperated with people
+    and other algorithms "at levels that rival human cooperation" in two-player repeated stochastic
+    games. The full text was not reached (PMC served a CAPTCHA; nature.com redirected to a login).
+    Try https://europepmc.org/articles/PMC5770455 next, for the effect of signalling and for any
+    finding on whether people follow through on their own signals. **SET:** if communication is
+    what lets machine-human cooperation reach human levels, then the channel for stating terms is
+    part of fair exchange, not an addition to it (*hypothesis*).
+  - **Two reviews to read next (Record located; DOIs from OpenAlex; no abstract reached).**
+    Chugunova, M., & Sele, D. (2022). We and it: An interdisciplinary review of the experimental
+    evidence on how humans interact with machines. *Journal of Behavioral and Experimental
+    Economics, 99*, Article 101897 (DOI 10.1016/j.socec.2022.101897, from OpenAlex and a Crossref
+    query; not resolved directly). March, C. (2021). Strategic interactions between humans and
+    artificial intelligence: Lessons from experiments with computer players. *Journal of Economic
+    Psychology, 87*, Article 102426 (DOI 10.1016/j.joep.2021.102426, from OpenAlex only; Crossref
+    rate-limited the check). The OpenAlex record of each was read
+    (https://api.openalex.org/works/doi:10.1016/j.socec.2022.101897; an OpenAlex search for
+    March). Both are reviews of exactly SET's reciprocity question: how people behave toward
+    machine counterparts in economic games. They would let SET set Karpus and Ishowo-Oloko against
+    the wider literature rather than cite two studies alone. The working paper of March (CESifo WP
+    7926, at econstor.eu, handle 10419/214928) was downloaded, but its text could not be extracted.
+  - Taken together (*hypothesis*, for SET to argue): reciprocity between people and synthetic
+    parties fails on the human side even when the human expects good faith (Karpus). Disclosing that
+    a party is synthetic costs cooperation, and the bias does not wear off with experience
+    (Ishowo-Oloko). Signalling may restore cooperation (Crandall, abstract only). The outcome of a
+    consent request depends mostly on its design (Utz; Nouwens). A fair-exchange theory would then
+    need to treat disclosure, communication and consent design as conditions it must specify, not
+    as background.
+
 - 2026-12-12. **Reciprocity, disclosure and consent design: four new sources (nightly pass).**
   - Nouwens, M., Liccardi, I., Veale, M., Karger, D., & Kagal, L. (2020). Dark patterns after the
     GDPR: Scraping consent pop-ups and demonstrating their influence. In *Proceedings of the 2020
     CHI Conference on Human Factors in Computing Systems*. Association for Computing Machinery.
-    (Pages not yet seen; the DOI 10.1145/3313831.3376321 is from search results and has not been
-    resolved, so do not cite it yet.) **Full text read in part**: the abstract and Study 1 verbatim,
+    ~~(Pages not yet seen; the DOI 10.1145/3313831.3376321 is from search results and has not been
+    resolved, so do not cite it yet.)~~ **Settled 2026-12-13:** see the update below. **Full text read in part**: the abstract and Study 1 verbatim,
     and Study 2 only through a summary. URLs read: https://arxiv.org/abs/2001.02479 and
     https://ar5iv.labs.arxiv.org/html/2001.02479. Verbatim results: 680 of the top 10,000 UK
     websites ran one of the five most popular consent platforms and could be scraped; "only 11.8%
@@ -40,6 +149,20 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     layout of the exit option alone moves consent rates by about a fifth. Whether that makes such
     consent unfree is for SET to argue (*hypothesis*). Also serves BOV, since the cost of a choice
     depends on where it sits as well as on how many words state it (*hypothesis*).
+    **Update 2026-12-13 (reference confirmed; Study 2 results still from a summary):** Crossref
+    (https://api.crossref.org/works/10.1145/3313831.3376321) resolves the DOI to this title, with
+    pages 1-13 and the same five authors. The full reference is now: Nouwens, M., Liccardi, I.,
+    Veale, M., Karger, D., & Kagal, L. (2020). Dark patterns after the GDPR: Scraping consent
+    pop-ups and demonstrating their influence. In *Proceedings of the 2020 CHI Conference on Human
+    Factors in Computing Systems* (pp. 1-13). Association for Computing Machinery.
+    https://doi.org/10.1145/3313831.3376321. The Study 2 design was read verbatim on ar5iv: a browser
+    plug-in injected notices into the pages participants visited; there were "two counter-balanced
+    experiments, evaluating a total of 8 different interfaces"; Experiment 1 was a 2x2 Latin square
+    (barrier or banner, crossed with Accept all + Reject all or Accept all only); Experiment 2 was a
+    1x4 Latin square over the granularity of first-page controls. The results and limitations again
+    came back only as a summary. That summary's 95% CI for the banner condition (0.163 to 0.230) does
+    not contain its own estimate (0.231), which is a further reason to read Study 2 and Table 2 in
+    the PDF before quoting any per-condition figure.
   - Bakos, Y., Marotta-Wurgler, F., & Trossen, D. R. (2014). Does anyone read the fine print?
     Consumer attention to standard-form contracts. *The Journal of Legal Studies, 43*(1), 1-35.
     (End page and DOI 10.1086/674424 are from RePEc and search results; neither has been confirmed
@@ -51,6 +174,11 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     not the cost of reaching them. Reading-time figures are not in the abstract; get them from the
     full text. This is field data that agrees with Obar & Oeldorf-Hirsch (2020, laboratory), and it
     serves **SET** (nominal consent) and BOV.
+    **Update 2026-12-13 (still abstract level):** the 2009 working-paper version (NET Institute
+    Working Paper 09-04) is open at
+    https://archive.nyu.edu/bitstream/2451/29503/2/Bakos_Marotta-Wurgler_Trossen_09-04.pdf. The file
+    was downloaded, but its compressed text could not be extracted in this pass, so the reading times
+    are still unread.
   - Ishowo-Oloko, F., Bonnefon, J.-F., Soroye, Z., Crandall, J., Rahwan, I., & Rahwan, T. (2019).
     Behavioural evidence for a transparency-efficiency tradeoff in human-machine cooperation.
     *Nature Machine Intelligence, 1*, 517-521. (Volume and pages are from a search summary; the DOI
@@ -65,16 +193,21 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     exchange efficiency, so a disclosure norm has a measurable price (*hypothesis*: whether
     that price justifies anything is a normative question SET must argue, and on this evidence
     disclosure is not free).
+    **Update 2026-12-13 (abstract read, secondary page; DOI confirmed):** Crossref resolves the DOI to
+    this title and confirms volume 1, issue 11, pages 517-521. Its last author is *Talal* Rahwan,
+    not Tahal. See Section 0, 2026-12-13.
   - Karpus, J., Krüger, A., Tovar Verba, J., Bahrami, B., & Deroy, O. (2021). Algorithm
     exploitation: Humans are keen to exploit benevolent AI. *iScience, 24*(6), 102679.
     (Bibliographic details are from search results; the DOI 10.1016/j.isci.2021.102679 has not been
     resolved.) **Record located** only, from the DOAJ and PMC listings: the fetch of PMC8219775 was
     blocked by a CAPTCHA. Search summaries describe nine experiments using classic social dilemmas
     and a new Reciprocity game, in which people expected an AI partner to cooperate about as much
-    as a human but returned less to it and exploited it more. **Unverified**; the next pass should
-    read the full text through Europe PMC (PMC8219775) or the open PDF at pure.mpg.de. If it holds,
+    as a human but returned less to it and exploited it more. ~~**Unverified**; the next pass should
+    read the full text through Europe PMC (PMC8219775) or the open PDF at pure.mpg.de.~~ If it holds,
     it is the most direct evidence yet for **SET's reciprocity condition**: humans may under-reciprocate
     to synthetic parties, the reverse of the usual worry (*hypothesis*).
+    **Update 2026-12-13: Full text read in part; the claim holds for Experiments 1-4.** See Section
+    0, 2026-12-13, for the figures and the parts that are still unverified.
   - Taken together (*hypothesis*, for SET to argue): consent to synthetic systems is shaped by
     interface design (Nouwens) and goes largely unread (Bakos; Obar & Oeldorf-Hirsch);
     disclosing synthetic identity may lower cooperation (Ishowo-Oloko); and reciprocity toward
@@ -329,10 +462,23 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
-- 2026-12-12. **Lead to open next (SET):** the full text of Karpus et al. (2021) through Europe PMC
+- 2026-12-13. **Leads to open next (SET first):**
+  - The rest of Karpus et al. (2021): Experiment 9, the guilt test, the Discussion and the
+    limitations. Read the PMC HTML in sections, since the XML returns only its first third.
+  - The Ishowo-Oloko et al. (2019) full text, for N, rounds and effect sizes. Retry the author copy
+    at tse-fr.eu, or get it through a library.
+  - Crandall et al. (2018) at https://europepmc.org/articles/PMC5770455.
+  - The abstracts or full texts of Chugunova & Sele (2022) and March (2021).
+  - The Utz et al. (2019) results section, and Nouwens et al. (2020) Study 2 with Table 2, both
+    from the PDFs.
+  - Text extraction from the Bakos et al. working paper (NYU archive PDF), which needs a working
+    PDF-to-text step.
+- 2026-12-12. ~~**Lead to open next (SET):** the full text of Karpus et al. (2021) through Europe PMC
   (PMC8219775) or pure.mpg.de, and the Ishowo-Oloko et al. (2019) paper itself, since only its
   press release has been read (see Section 0, 2026-12-12). Also the Bakos et al. (2014) full text,
-  for reading times.
+  for reading times.~~ **Settled in part 2026-12-13:** Karpus was read in part, the Ishowo-Oloko
+  abstract was read and its DOI confirmed, and Bakos is still at abstract level (Section 0,
+  2026-12-13). The remaining work is carried into the 2026-12-13 lead above.
 - 2026-12-11. Unchecked leads: ~~Reder & Anderson, "Effects of spacing and embellishment on memory
   for the main points of a text" (elaboration question)~~; Sundararajan & Adesope (2020)
   seductive-details meta-analysis effect sizes; Rey (2012) seductive details d = 0.30 retention /
@@ -351,11 +497,22 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
   over 68 effects. That figure conflicts with the g = -0.41 reported through Tislar & Steelman, so
   **neither may be cited** until the results section has been read. No primary page was opened in
   this pass.
+  **Update 2026-12-13 (Record located; DOI confirmed):** Crossref
+  (https://api.crossref.org/works/10.1007/s10648-020-09522-4) resolves the DOI to this title, by
+  NarayanKripa Sundararajan and Olusola Adesope, in *Educational Psychology Review, 32*(3),
+  707-734. Neither OpenAlex nor Crossref carries an abstract, and Springer redirected to a login.
+  The g = -0.33 against g = -0.41 conflict is unresolved, and neither figure may be cited.
   **Rey (2012), update 2026-12-12 (still unchecked):** no abstract or publisher page was found, so
   the DOI is unknown. One secondary report (Instructional Science, 2023, doi page not opened)
   describes the effect as small to moderate across about 35 years of research, and says Rey found
-  it stronger with limited study time than with unlimited time. Searching ScienceDirect
-  (*Educational Research Review*) is the next step.
+  it stronger with limited study time than with unlimited time. ~~Searching ScienceDirect
+  (*Educational Research Review*) is the next step.~~
+  **Update 2026-12-13 (Record located; DOI found and confirmed):** Rey, G. D. (2012). A review of
+  research and a meta-analysis of the seductive detail effect. *Educational Research Review, 7*(3),
+  216-237. https://doi.org/10.1016/j.edurev.2012.05.003 (a Crossref bibliographic search matched
+  this DOI, and the Crossref record for it gives this title and the single author Günter Daniel
+  Rey). No abstract is carried by Crossref or OpenAlex. The d = 0.30 and d = 0.48 figures and the
+  study-time moderator remain unverified.
 - 2026-12-11. Fuzzy-trace theory (Reyna & Brainerd, 1995): the claim that gist outlasts verbatim
   traces could not be verified from anything opened. Retry with Brainerd & Reyna (2002).
   **Update 2026-12-12 (Record located):** Brainerd, C. J., & Reyna, V. F. (2002). Fuzzy-trace
