@@ -21,6 +21,204 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-14. **Disclosure cost measured, consent design settled from full texts, and the human side
+  of honesty toward machines (nightly pass).**
+  - **Ishowo-Oloko et al. (2019), settled: full text read.** Reference as confirmed on 2026-12-13
+    (*Nature Machine Intelligence, 1*(11), 517-521, https://doi.org/10.1038/s42256-019-0113-5).
+    URL read: https://jfbonnefon.github.io/publication/nmi19/nmi19.pdf (the published article and its
+    Reporting Summary, pp. 517-521 plus 5 pages). Verbatim findings, with locators:
+    - **Design (pp. 517-518).** "A total of 698 human participants were recruited through the
+      crowd-sourcing platform MTurk." Of 350 who played a human, 170 were told the truth and 180 were
+      told the partner was a bot; of 348 who played a bot, 188 were told the truth and 160 were told
+      it was human. "Each participant played at least 50 rounds" of a repeated prisoner's dilemma;
+      the bot was the reinforcement-learning algorithm S++. The Reporting Summary gives the sample as
+      MTurk members in the US and Canada, 10 participants (20 data points with their partners)
+      excluded for failing a recall check, and 56 drop-outs.
+    - **Results (pp. 518-519).** Participants who played bots "cooperated slightly more (46%)" than
+      those who played humans "(41%)". Table 1: the coefficient for a purported human partner was
+      0.13 ± 0.15 in round 1 (n.s.), 0.47 ± 0.16 in round 2 (P < 0.01) and 0.40 ± 0.16 in round 3
+      (P < 0.05). Over all rounds, a multilevel binomial regression found "a significant effect of
+      purported partner (z=−3.5, P<0.001)"; "No other effects were detected as significant" apart
+      from round and its interaction with the true partner, so the bias did not shrink over rounds.
+      Once a bot's nature was revealed, "cooperation rates dropped"; "The magnitude of this effect
+      was about ten percentage points." Cooperation correlated with profit (r = 0.52 with humans,
+      r = 0.58 with bots, both P < 0.001).
+    - **Debiasing failed (p. 519).** 190 participants were told "Data suggest that people are better
+      off if they treat the bot as if it were a human." They "behaved essentially the same as if
+      they had not received the debiasing information".
+    - **The authors' consent argument (p. 520), verbatim.** "Ultimately, this choice must be made by
+      the very people they interact with, otherwise it would violate fundamental values of autonomy,
+      respect and dignity". And: "Once one knows their partner is a machine, there is no un-knowing
+      that fact: it would make no sense for a machine to ask its partner for the permission to pass
+      as human. Accordingly, people must agree on a policy to let machines deceive them in some
+      circumstances, without asking them for informed consent when it happens."
+    - **Limits (p. 519).** The result "is restricted to one form of transparency (that is, a
+      disclosure about non-human nature), and one form of efficiency (that is, cooperation in a
+      social dilemma)".
+    - **A discrepancy to note.** The article's data-availability statement gives the OSF deposit
+      https://doi.org/10.17605/OSF.IO/AK3TF; its Reporting Summary says the data are "available from
+      the corresponding author upon request". The OSF link has not been opened.
+    - **SET:** the disclosure cost now has a size (about ten percentage points of cooperation) and a
+      persistence finding (no recovery over 50 rounds; a one-line debiasing message did nothing).
+      The paper also argues, in its own words, that consent to undisclosed machine partners can only
+      be given at the level of policy, never case by case. That is a direct argument SET must meet:
+      whether consent to a rule can stand in for consent to an exchange (*hypothesis*, for SET to
+      argue).
+  - **Luo et al. (2019), new; abstract read; DOI confirmed.** Luo, X., Tong, S., Fang, Z., & Qu, Z.
+    (2019). Frontiers: Machines vs. humans: The impact of artificial intelligence chatbot disclosure
+    on customer purchases. *Marketing Science, 38*(6), 937-947.
+    https://doi.org/10.1287/mksc.2019.1192 (Crossref resolves the DOI to this title and these four
+    authors but carries no volume or pages; volume, issue and pages are from RePEc). URLs read:
+    https://api.crossref.org/works/10.1287/mksc.2019.1192 and
+    https://ideas.repec.org/a/inm/ormksc/v38y2019i6p937-947.html (abstract; the key sentences were
+    seen verbatim, the rest only in paraphrase). A field experiment with "more than 6,200 customers"
+    randomised to outbound sales calls from chatbots or human workers: "undisclosed chatbots are as
+    effective as proficient workers", and "a disclosure of chatbot identity before the
+    machine–customer conversation reduces purchase rates by more than 79.7%". Late disclosure and
+    prior experience with AI reportedly soften the effect. The abstract does not say whether 79.7% is
+    a relative or an absolute drop, nor what the baseline rate was; the publisher PDF refused the
+    fetch (HTTP 403). **SET:** a field-scale, commercial counterpart to Ishowo-Oloko: disclosure
+    costs the synthetic party the exchange itself, not only cooperation in a game. The size may not
+    be quoted beyond the abstract's wording until the full text is read.
+  - **Cohn et al. (2022), new; abstract read; DOI confirmed.** Cohn, A., Gesche, T., & Maréchal,
+    M. A. (2022). Honesty in the digital age. *Management Science, 68*(2), 827-845.
+    https://doi.org/10.1287/mnsc.2021.3985. URLs read:
+    https://api.crossref.org/works/10.1287/mnsc.2021.3985 (publisher abstract) and
+    https://api.openalex.org/works/doi:10.1287/mnsc.2021.3985 (matching reconstruction). Verbatim:
+    "We conducted two experiments with a total of 848 subjects" and "individuals cheat about three
+    times more when they interact with a machine rather than a person". In paraphrase from the same
+    abstract: the effect held whether or not the machine had human features, and in the second
+    experiment dishonest people chose to deal with a machine when given the chance to cheat. The
+    per-experiment N and the cheating measure have not been read. **SET:** together with Karpus
+    (2021), evidence that the human party's obligations weaken when the counterpart is a machine:
+    people return less (Karpus) and lie more (Cohn). The reciprocity condition cannot assume good
+    faith from the human side (*hypothesis*).
+  - **Crandall et al. (2018), checked further: preprint main text read.** URLs read:
+    https://arxiv.org/abs/1703.06207 (arXiv v5, 21 February 2018, journal reference *Nature
+    Communications, 9*, Article 233) and https://ar5iv.labs.arxiv.org/html/1703.06207, which
+    describes itself as "an incomplete pre-print" of the published paper. The text below was quoted
+    verbatim by the fetch; the Supplementary Information (round counts, tests) and the figure values
+    were not read. Three user studies "involved 220 participants, who played in a total of 472
+    games"; the culminating study had "66 volunteer participants" playing Chicken, an Alternator Game
+    and the Prisoner's Dilemma through "a computer interface that hid the identity of their partner".
+    Cheap talk: "When cheap talk was not permitted, Human-Human and Human-S# pairings did not
+    frequently result in cooperative relationships", and "the presence of cheap talk doubled the
+    proportion of mutual cooperation experienced by these two pairings". On follow-through: "a
+    sizable portion of our participants failed to keep some of their verbal commitments", while S#
+    "typically carries out the plans it proposes". On detection: "many participants were unable to
+    distinguish S# from a human player". Stated limit: "Our studies of human-S# partnerships were
+    limited to five repeated games." **SET:** the signalling hypothesis of 2026-12-13 now rests on
+    the main text, not only the abstract: a channel for stating terms doubled mutual cooperation, and
+    the party that broke its stated terms was more often the human (*hypothesis* for SET's
+    reciprocity and communication conditions; the published version must be checked against the
+    preprint before citation).
+  - **Utz et al. (2019), settled: full text read** (arXiv v2, 22 October 2019, 18 pp.; downloaded
+    from https://arxiv.org/pdf/1909.02638). Locators are to that version.
+    - Experiment 1 (p. 8): "the notices shown at the bottom-left position received the most
+      interactions, 37.1 % of visitors interacted with them"; the small bars at the top or bottom
+      "resulted in low interaction (2.9 % and 9.6 %, respectively)"; position had the largest effect
+      size (Cramér's V = .31).
+    - Experiment 2 (pp. 9-10): nudging against choice, CV = .50. Highlighting "Accept" on a
+      confirmation-only notice raised acceptance from 39.2% to 50.8% on mobile and from 21.1% to
+      26.9% on desktop. Pre-selected categories or vendors "led around 30 % of mobile users and 10 %
+      of desktop users to accept all third parties"; under opt-in, "only a small fraction (< 0.1 %)
+      allowed all third parties". Table 2 (p. 10), category notices: 0.16% accepted with none
+      pre-selected (n = 1,239) against 83.55% with all pre-selected (n = 1,380). External validation
+      against 3 million consent-provider logs gave 5.59% against 98.84%. Median time to decide was
+      4-5 s for simple notices and 7-8 s for category or vendor notices.
+    - Experiment 3 (p. 10): technical wording ("cookies") raised the rate of choosing (χ², p < .01;
+      CV = .08). "Presence of the privacy policy link had no significant effect (p<.08)". The
+      paper's own discussion (§4.4.1) nevertheless says "more visitors decline the use of cookies if
+      a privacy policy is linked". The two statements sit uneasily together; cite the test, not the
+      discussion sentence.
+    - **The Experiment 2 N is settled as an inconsistency in the paper itself.** §4.1 (p. 8) gives
+      the cleaned dataset as "36,530 in Experiment 2"; §4.3 (p. 9) says "In Experiment 2 there were
+      36,395 participants in total". Cite 36,530 (it sums with the other two to 82,890) and note the
+      discrepancy.
+    - Survey (p. 11; Appendix B): 110 responses. Of 94 who answered what "Decline" does, 28 (29.8%)
+      expected the site to block them; 44 of 61 who clicked a notice did so because it distracted
+      them from the site.
+    - Limits (p. 13): one German-language e-commerce site; "it seems our sample is more inclined
+      towards rejecting cookies". The study measured visitors without prior consent, which the
+      authors justify by ecological validity (§3.5, p. 7).
+    - **SET:** the opt-in figure is now verified at the source: under privacy-by-default, fewer than
+      1 in 1,000 visitors consented to all purposes, against about 30% (mobile) under pre-selection.
+      A large share of recorded "consent" is therefore produced by the default, not by the person
+      (*hypothesis*, for SET to argue).
+  - **Nouwens et al. (2020), settled: full text read** (arXiv v1, 8 January 2020, 13 pp.; downloaded
+    from https://arxiv.org/pdf/2001.02479). Locators are to that version.
+    - Study 2 sample (p. 7): 48 finished, 8 removed, 40 analysed; US residents; mean age 26.1; 30
+      with a university degree; recruited through an author's personal network and a university
+      mailing list; paid $50.
+    - Removing "reject all" from the first page (pp. 8-9): barrier notices, slope 0.220
+      (p < 0.001; 95% CI 0.149 to 0.290; R² = 0.117); banner notices, slope 0.231 (p < 0.001;
+      R² = 0.135), with the CI printed as "0.163 and 0.230". **The CI that excludes its own estimate
+      is printed in the paper**, not introduced by a summary; treat the banner CI as a probable
+      misprint and check the CHI version before quoting it.
+    - Notification style (p. 8): two regressions, not one. With both buttons, "F(1,279) = 0.000,
+      p = 1"; with accept only, p = 0.702, slope 0.013 (95% CI −0.052 to 0.077). The earlier
+      apparent contradiction came from a summary that merged them. The banner, though, was "ignored
+      3.6 times more often than the barrier" (106 against 28 instances; the paper says 133 in total,
+      which does not match 134).
+    - Table 2 (p. 9), granularity against bulk only: Purposes −0.088 (−0.151 to −0.024); Vendors
+      −0.200 (−0.263 to −0.137); Purposes + Vendors −0.119 (−0.182 to −0.056); 640 observations;
+      R² = 0.062.
+    - Specificity (p. 8): "only 17 answers out of 1280 (1.3%) represent a participant consenting to
+      a specific selection of purposes or vendors"; 93.1% of interactions stayed on the first page.
+      The authors: "anything not immediately visible to the user, anything requiring interaction to
+      access, might as well not exist."
+    - After seeing their own record, 25 participants said their answers did not match their ideal
+      settings; the most common reason given was the interface design (p. 9).
+    - Limitations (p. 10), verbatim: "The participant sample is by no means representative of the
+      general population in the United States"; condition order "might not be controlled for".
+    - Study 1 (pp. 5-6): vendor descriptions averaged 7,985 words, "roughly 31.9 minutes of
+      reading"; median 315 vendors; 50.1% of sites had no "reject all" button.
+    - **SET and BOV:** consent recorded through these interfaces is almost never specific (1.3%),
+      and the people who gave it mostly disowned it on reflection. A consent condition stated in
+      terms of what a person clicked would not capture what they wanted (*hypothesis*).
+  - **Chugunova & Sele (2022) and March (2021), checked; references confirmed, abstracts still
+    missing.** Crossref resolves 10.1016/j.socec.2022.101897 to Chugunova, M., & Sele, D. (2022), *We
+    and it: An interdisciplinary review of the experimental evidence on how humans interact with
+    machines*, *Journal of Behavioral and Experimental Economics, 99*, Article 101897; and
+    10.1016/j.joep.2021.102426 to March, C. (2021), *Strategic interactions between humans and
+    artificial intelligence: Lessons from experiments with computer players*, *Journal of Economic
+    Psychology, 87*, Article 102426. Neither Crossref, OpenAlex nor Semantic Scholar carries an
+    abstract for either; SSRN refused the request. **March's working paper, abstract read:** March,
+    C. (2019). *The behavioral economics of artificial intelligence: Lessons from experiments with
+    computer players* (CESifo Working Paper No. 7926), at https://www.econstor.eu/handle/10419/214928.
+    Verbatim: "I review 90 experimental studies using computer players"; "humans act more selfishly
+    and more rational in the presence of computer players"; "they are often able to exploit these
+    players"; "Still, many open questions prevail." The journal version has a different title and
+    may differ in content; cite the working paper for these words, not the journal article.
+  - **Karpus et al. (2021), no progress.** The Europe PMC XML again returned only its first third
+    verbatim; europepmc.org and cell.com returned HTTP 403 and PMC served a CAPTCHA. A summary of the
+    rest repeated the unverified figures and added a test for Experiment 9 (χ² = 5.205, p = .011 for
+    22% reciprocation to the AI), which is also summary-only. Nothing in the 2026-12-13 "not yet
+    verified" list has moved.
+  - **Sanfey et al. (2003), new; abstract read; a reputation claim not borne out by the abstract.**
+    Sanfey, A. G., Rilling, J. K., Aronson, J. A., Nystrom, L. E., & Cohen, J. D. (2003). The neural
+    basis of economic decision-making in the Ultimatum Game. *Science, 300*(5626), 1755-1758.
+    https://doi.org/10.1126/science.1082976 (confirmed in Crossref). URLs read: Crossref and the
+    Europe PMC search API. The abstract reports fMRI of players responding "to fair and unfair
+    proposals" (anterior insula and dorsolateral prefrontal activation). It says nothing about a
+    computer partner. The study is often cited for lower rejection of unfair offers from a computer
+    than from a human; **that claim is not in the abstract and must not be cited from this paper
+    until the full text is read.**
+  - **New lead from Ishowo-Oloko's introduction (Record located, through a citing article only).**
+    The 2019 paper cites, for the claim that people "break promises made to a computer more easily
+    than promises made to a human", Kiesler, S., Sproull, L., & [third author] (1996). A prisoner's
+    dilemma experiment on cooperation with people and human-like computers. *Journal of Personality
+    and Social Psychology, 70*(1), 47-65. Ishowo-Oloko's reference list prints the third author as
+    "Miller, J."; that has not been checked against Crossref and should be before use.
+  - Taken together (*hypothesis*, for SET to argue): disclosure that a party is synthetic has a
+    measured price in a game (about ten points of cooperation, persistent, not removed by a debiasing
+    message) and in the field (purchases, abstract only). The human party is the less reliable one in
+    several designs: it returns less (Karpus), lies more (Cohn), and breaks its own stated plans
+    more often than the machine (Crandall, preprint). Consent recorded through interfaces mostly
+    follows the default (Utz) and is rarely specific (Nouwens). And one of the disclosure papers
+    itself argues that consent to undisclosed machines can only be given by policy. A fair-exchange
+    theory would need to say what consent at the level of policy can and cannot license.
+
 - 2026-12-13. **Reciprocity toward machines, disclosure and consent notices: leads checked and new
   sources (nightly pass).**
   - **Karpus et al. (2021), checked; full text read in part.** Karpus, J., Krüger, A., Tovar Verba,
@@ -69,9 +267,11 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     even after the bots had shown cooperative behaviour. The authors call for standards on how much
     efficiency may be given up to make machines transparent about being non-human. Neither author
     copy could be read (tse-fr.eu reset the connection; publications.ut-capitole.fr timed out;
-    hal.science refused the request). N, the number of rounds and the effect sizes remain unread.
-    **SET:** this is the strongest evidence so far that a disclosure norm has a cost. It is also
-    abstract-level, so for now SET may state the direction of the effect but not its size.
+    hal.science refused the request). ~~N, the number of rounds and the effect sizes remain unread.~~
+    **SET:** this is the strongest evidence so far that a disclosure norm has a cost. ~~It is also
+    abstract-level, so for now SET may state the direction of the effect but not its size.~~
+    **Settled 2026-12-14 (full text read):** N = 698, at least 50 rounds, an effect of about ten
+    percentage points; see Section 0, 2026-12-14.
   - **Utz et al. (2019), new; full text read in part; DOI confirmed.** Utz, C., Degeling, M.,
     Fahl, S., Schaub, F., & Holz, T. (2019). (Un)informed consent: Studying GDPR consent notices in
     the field. In *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications
@@ -89,9 +289,11 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     (left) part of the screen"; more users accept tracking under a binary choice than under
     per-category or per-vendor choices; and nudging "has a large effect on the choices users make".
     From the introduction (verbatim): under a true opt-in, "less than 0.1 %" of visitors allowed
-    cookies for all purposes. Per-condition interaction and acceptance rates (for example 37.1%
+    cookies for all purposes. ~~Per-condition interaction and acceptance rates (for example 37.1%
     interaction bottom-left) come from the summary only and are unverified. The summary also gives
-    Experiment 2 as 36,395 in one place. **SET and BOV:** this is field-scale evidence, with far
+    Experiment 2 as 36,395 in one place.~~ **Settled 2026-12-14 (full text read):** 37.1% is
+    verified (p. 8), and the paper itself prints both 36,530 (§4.1) and 36,395 (§4.3); see Section
+    0, 2026-12-14. **SET and BOV:** this is field-scale evidence, with far
     more users than Nouwens's 40, that the form of a consent request largely decides its outcome.
     When consent is truly opt-in, almost no one grants it (*hypothesis* for SET: consent obtained
     through defaults and layout records the design rather than the person's will).
@@ -105,8 +307,11 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     reinforcement-learning algorithm combined with signalling (cheap talk) cooperated with people
     and other algorithms "at levels that rival human cooperation" in two-player repeated stochastic
     games. The full text was not reached (PMC served a CAPTCHA; nature.com redirected to a login).
-    Try https://europepmc.org/articles/PMC5770455 next, for the effect of signalling and for any
-    finding on whether people follow through on their own signals. **SET:** if communication is
+    ~~Try https://europepmc.org/articles/PMC5770455 next, for the effect of signalling and for any
+    finding on whether people follow through on their own signals.~~ **Update 2026-12-14:** Europe
+    PMC timed out or refused again, but the arXiv preprint's main text was read: cheap talk doubled
+    mutual cooperation, and many humans failed to keep their verbal commitments; see Section 0,
+    2026-12-14. **SET:** if communication is
     what lets machine-human cooperation reach human levels, then the channel for stating terms is
     part of fair exchange, not an addition to it (*hypothesis*).
   - **Two reviews to read next (Record located; DOIs from OpenAlex; no abstract reached).**
@@ -122,6 +327,9 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     machine counterparts in economic games. They would let SET set Karpus and Ishowo-Oloko against
     the wider literature rather than cite two studies alone. The working paper of March (CESifo WP
     7926, at econstor.eu, handle 10419/214928) was downloaded, but its text could not be extracted.
+    **Update 2026-12-14:** both DOIs now resolve in Crossref to these titles, volumes and article
+    numbers; no abstract exists in any index for either journal version; the March working-paper
+    abstract was read (Section 0, 2026-12-14).
   - Taken together (*hypothesis*, for SET to argue): reciprocity between people and synthetic
     parties fails on the human side even when the human expects good faith (Karpus). Disclosing that
     a party is synthetic costs cooperation, and the bias does not wear off with experience
@@ -163,6 +371,10 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     came back only as a summary. That summary's 95% CI for the banner condition (0.163 to 0.230) does
     not contain its own estimate (0.231), which is a further reason to read Study 2 and Table 2 in
     the PDF before quoting any per-condition figure.
+    **Settled 2026-12-14 (full text read, arXiv v1):** Study 2 and Table 2 were read in the PDF. The
+    per-condition figures above (22.0 and 23.1 pp; −8.8 to −20.0 pp) and the limitations are
+    verified. The banner CI of 0.163 to 0.230 is printed that way in the paper itself (p. 9), so it
+    is the authors' probable misprint, not the summary's. See Section 0, 2026-12-14.
   - Bakos, Y., Marotta-Wurgler, F., & Trossen, D. R. (2014). Does anyone read the fine print?
     Consumer attention to standard-form contracts. *The Journal of Legal Studies, 43*(1), 1-35.
     (End page and DOI 10.1086/674424 are from RePEc and search results; neither has been confirmed
@@ -462,17 +674,41 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-14. **Leads to open next (SET first):**
+  - Karpus et al. (2021), Experiment 9, the guilt test, the Discussion and the limitations. Europe
+    PMC, PMC and cell.com all failed on 2026-12-14. Try the open PDF at pure.mpg.de, or download the
+    PMC PDF and read it locally, as worked for Utz, Nouwens and Ishowo-Oloko.
+  - Luo et al. (2019) full text: what the 79.7% is a percentage of, the late-disclosure result and
+    the limitations. Look for an author or SSRN copy (the INFORMS PDF returned 403).
+  - Cohn et al. (2022) full text or working paper (University of Zurich ECON Working Paper No. 280,
+    per OpenAlex; SSRN 3198158): per-experiment N and the cheating measure.
+  - Crandall et al. (2018): the published version and its Supplementary Information, for figure
+    values (Fig. 2a, 2e) and round counts, and to check the preprint against it.
+  - Kiesler et al. (1996), JPSP 70(1), 47-65: confirm the authors in Crossref, then the abstract.
+  - The Ishowo-Oloko OSF deposit (https://doi.org/10.17605/OSF.IO/AK3TF), to settle the
+    data-availability discrepancy.
+  - The CHI version of Nouwens et al. (2020), to check the banner CI.
+  - Chugunova & Sele (2022): a working-paper copy with an abstract (the ETH Zurich PDF returned only
+    a title page; SSRN refused).
+  - Sanfey et al. (2003) full text, if SET wants the computer-partner Ultimatum result.
+  - Bakos et al. (2014) reading times: download the NYU working-paper PDF through the web fetch and
+    read it locally, as above.
 - 2026-12-13. **Leads to open next (SET first):**
   - The rest of Karpus et al. (2021): Experiment 9, the guilt test, the Discussion and the
     limitations. Read the PMC HTML in sections, since the XML returns only its first third.
-  - The Ishowo-Oloko et al. (2019) full text, for N, rounds and effect sizes. Retry the author copy
-    at tse-fr.eu, or get it through a library.
-  - Crandall et al. (2018) at https://europepmc.org/articles/PMC5770455.
-  - The abstracts or full texts of Chugunova & Sele (2022) and March (2021).
-  - The Utz et al. (2019) results section, and Nouwens et al. (2020) Study 2 with Table 2, both
-    from the PDFs.
+    (Still open 2026-12-14; carried forward.)
+  - ~~The Ishowo-Oloko et al. (2019) full text, for N, rounds and effect sizes. Retry the author copy
+    at tse-fr.eu, or get it through a library.~~ **Settled 2026-12-14:** read in full from the
+    author's PDF.
+  - ~~Crandall et al. (2018) at https://europepmc.org/articles/PMC5770455.~~ **Settled in part
+    2026-12-14:** preprint main text read; SI and published version carried forward.
+  - ~~The abstracts or full texts of Chugunova & Sele (2022) and March (2021).~~ **Settled in part
+    2026-12-14:** both references confirmed; March's working-paper abstract read; Chugunova & Sele
+    carried forward.
+  - ~~The Utz et al. (2019) results section, and Nouwens et al. (2020) Study 2 with Table 2, both
+    from the PDFs.~~ **Settled 2026-12-14:** both read in full from the arXiv PDFs.
   - Text extraction from the Bakos et al. working paper (NYU archive PDF), which needs a working
-    PDF-to-text step.
+    PDF-to-text step. (Not attempted 2026-12-14; carried forward.)
 - 2026-12-12. ~~**Lead to open next (SET):** the full text of Karpus et al. (2021) through Europe PMC
   (PMC8219775) or pure.mpg.de, and the Ishowo-Oloko et al. (2019) paper itself, since only its
   press release has been read (see Section 0, 2026-12-12). Also the Bakos et al. (2014) full text,
