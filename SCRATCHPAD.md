@@ -21,6 +21,152 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-15. **Guilt toward machines, a cross-cultural limit, and six leads checked (nightly
+  pass).** All pages this pass were read through a web-fetch tool. Some publisher text came back
+  only as short verbatim excerpts with the rest paraphrased, and the levels below say so. No PDF
+  could be turned into text locally this pass, so there are no page locators for Karpus (2021).
+  - **Karpus et al. (2021), Experiment 9 and the guilt test settled verbatim; methods and
+    limitations still open.** URL read: https://pmc.ncbi.nlm.nih.gov/articles/PMC8219775/ (HTML;
+    the first ~40% came back verbatim, up to partway through the Discussion; the rest was summary
+    only). Locators are section names, because the HTML has no page numbers. philarchive.org and
+    pure.mpg.de returned HTTP 403. The LMU repository PDF
+    (https://epub.ub.uni-muenchen.de/91978/) downloaded but could not be turned into text.
+    - **Experiment 9 (section "Experiment 9 (Reciprocity)"), verbatim:** "In experiment 9, 326
+      participants played the Reciprocity game"; "when interacting with AI, all participants were
+      assigned to the role of player one". Player one's defection at the third decision (d3) is "a
+      pure act of exploitation". With a human co-player, "the majority of player one participants
+      (86%) chose to cooperate at d1, more than half of player two participants (55%) responded
+      kindly at d2, and, finally, nearly half of player one participants (43%) chose to cooperate
+      at d3." With the AI, "the majority of player one participants (91%) also chose to cooperate
+      at d1. However, at d3, significantly fewer player one participants (22%) reciprocated with the
+      AI agent" (χ²(1) = 5.205, p = 0.011). The Figure 3 caption gives the test as a one-tailed
+      Pearson chi-square.
+    - **Guilt (same section), verbatim:** player one participants who defected at d3 "felt
+      significantly less guilty about having exploited a kind AI agent vs. human (W = 813,
+      p = 0.0003; unpaired two-samples Wilcoxon two-tailed test for difference in the reported
+      feeling of guilt; Figure S4)". The question wording, the scale and the Figure S4 values were
+      not read.
+    - **Discussion, verbatim:** "replicated across 9 experiments using 5 different economic games,
+      we observed that humans were less inclined to cooperate with AI agents than with anonymous
+      humans when it was individually but not mutually advantageous to defect", and "Algorithm
+      exploitation proved to be the main drive."
+    - **Still summary-only:** the sample source (reported as US MTurk, 1,975 completed of 5,618
+      logins) and the limitations (money means nothing to an AI co-player; an MTurk sample may not
+      generalise). The DOI 10.1016/j.isci.2021.102679 is printed on both the PMC and the LMU pages.
+      It has still not been resolved through Crossref.
+    - **SET:** the people who exploited a kind machine say they felt less guilt about it, and the
+      gap appears exactly where defection is pure exploitation (d3), not where it is
+      self-protection. That fits a reading in which the moral pull of reciprocity weakens toward a
+      synthetic party, not trust (*hypothesis*, for SET's reciprocity condition).
+  - **Kiesler et al. (1996), settled: Record located and abstract read; third author corrected.**
+    Kiesler, S., Sproull, L., & Waters, K. (1996). A prisoner's dilemma experiment on cooperation
+    with people and human-like computers. *Journal of Personality and Social Psychology, 70*(1),
+    47-65. https://doi.org/10.1037/0022-3514.70.1.47 (Crossref record gives this title, these three
+    authors and these details; PMID 8558408). URLs read:
+    https://api.crossref.org/works/10.1037/0022-3514.70.1.47, the OpenAlex search record and the
+    Europe PMC search API (abstract). **The third author is Keith Waters, not "Miller, J."** as
+    printed in Ishowo-Oloko et al.'s reference list. Crossref, OpenAlex and Europe PMC all agree.
+    Abstract, short verbatim excerpts: "They kept their promises as much with a text-only computer
+    as with a person, but less with a more human-like computer." and "Participants broke their
+    promises to a computer more than to a person." (The rest of the abstract was read only in
+    paraphrase: a prisoner's dilemma against a confederate or a computer partner.) **SET:** a
+    30-year-old precedent for the 2019-2021 results. Promises to machines are kept less, and
+    making the machine more human-like did not restore them. That bears on whether human-likeness
+    can buy reciprocity (*hypothesis*).
+  - **Ishowo-Oloko OSF deposit, checked: the deposit exists and holds code and data files.** URLs
+    read: https://api.osf.io/v2/nodes/ak3tf/, .../files/osfstorage/ and .../contributors/ (the
+    HTML page https://osf.io/ak3tf/ returned an empty shell). The project is public, titled
+    "Machine learning algorithms in the Prisoner's Dilemma" (not the article's title). It was
+    created 2017-08-02 and modified 2020-12-31. It has six contributors, including Ishowo-Oloko,
+    Crandall, Bonnefon and both Rahwans. Its files are `code_data_Figure1.zip`, `..._Figure2.zip`,
+    `..._Figure3.zip`, `code_data_Table1.zip`, `codeForRunningExperiments.zip` (21.5 MB) and two
+    PNGs, all dated 2017-2019. The zips were not opened. **The data-availability discrepancy of
+    2026-12-14 is settled in part:** the article's OSF statement points to a real public deposit
+    whose file names match its figures and table. The Reporting Summary's "upon request" line
+    looks out of date, but it is not wrong. **A new name discrepancy:** OSF lists a contributor
+    "Zakariyah Shoroye", while the reference used on this pad prints "Soroye, Z." Check the
+    article byline before citing.
+  - **Cohn et al. (2022), checked; the abstract's numbers differ between versions.** URLs read:
+    https://econpapers.repec.org/paper/zureconwp/280.htm (UZH ECON WP 280, "Date: 2018-02, Revised
+    2020-12") and https://econpapers.repec.org/RePEc:ces:ceswps:_6996 (CESifo WP 6996, 2018). The
+    CESifo PDF returned a bot-challenge page, and the ZORA PDF is reported dead. Verbatim, Zurich
+    record: "We conducted two experiments with a total of 848 subjects" and "individuals cheat
+    about three times more when they interact with a machine rather than a person". Verbatim,
+    CESifo record: "We conducted two experiments with 866 subjects" and "individuals cheat
+    significantly more". **The "three times" figure and N = 848 belong to the revised version (and
+    the published abstract read on 2026-12-14). The 2018 CESifo version says 866 and
+    "significantly".** Cite the published article's wording only. Per-experiment N and the
+    cheating measure are still unread.
+  - **Luo et al. (2019), checked; no progress on what 79.7% is a percentage of.** URLs read:
+    onwork.edu.au excerpt pages for p. 938 and p. 945, the INFORMS press release and the Temple
+    Fox School news page. SSRN 3435635 returned HTTP 403. New verbatim excerpts: p. 938, undisclosed
+    chatbots "can outperform the paid underdogs by five times in purchase rates"; p. 945, "the
+    disclosure of chatbot machine identity reduces purchase rates substantially" and "customers
+    tend to purchase less and even terminate the calls early". **Discrepancies:** the INFORMS
+    release says "targeted 6,000 customers" against the abstract's "more than 6,200". The p. 938
+    excerpt says "five times", while the RePEc abstract summary and the INFORMS headline say four.
+    The base of the 79.7%, the baseline rates and the late-disclosure size are still unknown.
+    Quote only the abstract's own words.
+  - **Nouwens et al. (2020), checked; CHI version not reachable.** Crossref
+    (https://api.crossref.org/works/10.1145/3313831.3376321) gives *Proceedings of the 2020 CHI
+    Conference on Human Factors in Computing Systems*, pp. 1-13, same five authors. arXiv has only
+    v1 (8 January 2020; comment "To appear in the Proceedings of CHI '20"), so no later arXiv
+    version corrects the banner CI. ACM DL and UCL Discovery returned 403, and MIT DSpace returned
+    429. The banner CI stays flagged as a probable misprint.
+  - **De Melo et al. (2016), new; abstract read in excerpt; DOI confirmed.** De Melo, C., Marsella,
+    S., & Gratch, J. (2016). People do not feel guilty about exploiting machines. *ACM Transactions
+    on Computer-Human Interaction, 23*(2), 1-17. https://doi.org/10.1145/2890495 (Crossref and
+    OpenAlex records; Crossref gives pages 1-17 and no article number). URLs read:
+    https://api.crossref.org/works/10.1145/2890495 (abstract) and the author's abstract page at
+    khoury.northeastern.edu (citation only). Verbatim excerpt: "people felt considerably less guilt
+    with machines than with humans". The rest was read only in paraphrase: two experiments on guilt
+    and envy in economic games with machine and human counterparts, with the authors arguing this
+    leads people to exploit machines more. Designs, N and measures are unread. **SET:** an
+    independent, earlier measurement of the guilt asymmetry Karpus (2021) reports (Wilcoxon,
+    p = 0.0003).
+  - **Karpus et al. (2025), new; abstract read in excerpt; DOI confirmed.** Karpus, J., Shirai, R.,
+    Tovar Verba, J., Schulte, R., Weigert, M., Bahrami, B., Watanabe, K., & Deroy, O. (2025). Human
+    cooperation with artificial agents varies across countries. *Scientific Reports, 15*(1), Article
+    10000. https://doi.org/10.1038/s41598-025-92977-8 (Crossref; issued 2025-03-22). URLs read: the
+    Crossref record (abstract) and the LMU press release
+    (https://www.lmu.de/en/newsroom/news-overview/news/philosophy-cultural-differences-in-exploitation-of-artificial-agents-dfc8b7b0.html).
+    Verbatim excerpts: "participants in Japan exhibited equivalent levels of cooperation with both
+    types of co-player" and "people in the United States felt bad about exploiting humans, but not
+    machines". The comparison is the United States against Japan. N, games and tests are unread.
+    **SET (and counter-evidence to weigh at equal weight):** the exploitation and guilt gap of
+    Karpus (2021) and De Melo (2016) is not universal. (Karpus 2021's sample is reported, in summary
+    only, as US MTurk; De Melo 2016's sample is unread.) A reciprocity condition grounded in those results may describe a cultural
+    norm, not a fixed feature of human-machine exchange (*hypothesis*).
+  - **Mozafari et al. (2022), new; abstract read in excerpt; DOI confirmed.** Mozafari, N., Weiger,
+    W. H., & Hammerschmidt, M. (2022). Trust me, I'm a bot – repercussions of chatbot disclosure in
+    different service frontline settings. *Journal of Service Management, 33*(2), 221-245.
+    https://doi.org/10.1108/JOSM-10-2020-0380 (Crossref; online 2021-06-17). URL read: the Crossref
+    search API record (structured abstract). Verbatim excerpts: disclosure has "a negative indirect
+    effect on customer retention through mitigated trust", and in one setting it "even elicits a
+    positive effect on retention". In paraphrase: two experiments varying service criticality and
+    outcome. The harm appears in high-criticality services, and after a service failure that the
+    bot resolves, disclosure is not harmful. **SET:** a boundary on Luo (2019) and Ishowo-Oloko
+    (2019). The cost of disclosure depends on context, so a disclosure duty does not always cost
+    the synthetic party the exchange (*hypothesis*).
+  - **Dietvorst et al. (2015), new; abstract read (OpenAlex reconstruction, excerpts); DOI not yet
+    confirmed in Crossref.** Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Algorithm
+    aversion: People erroneously avoid algorithms after seeing them err. *Journal of Experimental
+    Psychology: General, 144*(1), 114-126. (OpenAlex gives DOI 10.1037/xge0000033 and PMID
+    25401381; a Crossref search did not return the article itself, so the DOI is unconfirmed.) URL
+    read: the OpenAlex search record. Verbatim excerpts from the reconstructed abstract: "people
+    are especially averse to algorithmic forecasters after seeing them perform" and "Participants
+    who saw the algorithm perform were less confident in it". In paraphrase: five studies; the
+    aversion held even when the algorithm had outperformed the human. **SET:** the mirror image of
+    algorithm exploitation. People withhold reliance from an algorithm after one error, yet
+    exploit a benevolent one. Both are asymmetries in how the human side treats a synthetic
+    counterparty (*hypothesis*).
+  - Taken together (*hypothesis*, for SET to argue): the guilt asymmetry now has two independent
+    measurements (De Melo 2016, abstract; Karpus 2021, verbatim test), and the promise-breaking
+    asymmetry dates to 1996 (Kiesler). Against these, Japan shows no gap (Karpus 2025), and
+    disclosure costs vary with service context (Mozafari 2022). SET should present the human
+    side's weaker obligations toward machines as a well-replicated Western finding, not as a
+    universal fact.
+
 - 2026-12-14. **Disclosure cost measured, consent design settled from full texts, and the human side
   of honesty toward machines (nightly pass).**
   - **Ishowo-Oloko et al. (2019), settled: full text read.** Reference as confirmed on 2026-12-13
@@ -245,11 +391,14 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
       (χ² = 1.181, p = .139). The authors attribute the remaining gap to lower confidence in
       predicting the AI.
     - Most tests were one-tailed Pearson chi-square.
-    - **Not yet verified:** the platform (MTurk, US) and N = 326 for Experiment 9; the
-      Experiment 9 reciprocation figures (43% to humans, 22% to AI); the guilt test (W = 813); the
+    - **Not yet verified:** the platform (MTurk, US) and ~~N = 326 for Experiment 9; the
+      Experiment 9 reciprocation figures (43% to humans, 22% to AI); the guilt test (W = 813);~~ the
       limitations; and the Discussion sentence "Having unconditionally fair and cooperative machines
       may therefore fall short". All of these come from the summary only. The verbatim highlight
       reads: "People feel guilty when they exploit humans but not when they exploit AI agents."
+      **Correction 2026-12-15:** N = 326, the 43% and 22% figures and the guilt test (W = 813,
+      p = 0.0003) have now been read verbatim on the PMC HTML page (Section 0, 2026-12-15). The
+      platform, the limitations and the "fall short" sentence are still summary-only.
     - The finding agrees in direction with Ishowo-Oloko et al. (2019). In Karpus, though, people
       *expected* the AI to cooperate and still returned less, so the gap is not simply a matter of
       distrust. **SET:** the reciprocity condition cannot be written as a duty only of the
@@ -674,20 +823,45 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-15. **Leads to open next (SET first):**
+  - Karpus et al. (2021): the Methods (sample source), the limitations and Figure S4, with page
+    locators. The LMU PDF (https://epub.ub.uni-muenchen.de/91978/1/) downloads but needs a working
+    local PDF-to-text step; this session could not run one.
+  - Cohn et al. (2022): the ifo mirror of the CESifo PDF (https://www.ifo.de/DocDL/cesifo1_wp6996.pdf,
+    untried) for per-experiment N, subject pools and the cheating measure. Note which version is
+    read (2018: N = 866; revised 2020: N = 848).
+  - The Ishowo-Oloko byline: "Soroye, Z." or "Shoroye, Z."? Check the published article.
+  - De Melo et al. (2016) and Karpus et al. (2025): full texts (designs, N, guilt measures).
+    *Scientific Reports* is open access.
+  - Dietvorst et al. (2015): confirm DOI 10.1037/xge0000033 in Crossref.
+  - The Nouwens CHI version through MIT DSpace (https://dspace.mit.edu/handle/1721.1/129999; 429
+    on 2026-12-15, retry later).
+  - Luo et al. (2019): still needs the full text; the INFORMS press-token link
+    (https://pubsonline.informs.org/stoken/default+domain/PR-09-19/full/10.1287/mksc.2019.1192) is
+    untried.
 - 2026-12-14. **Leads to open next (SET first):**
-  - Karpus et al. (2021), Experiment 9, the guilt test, the Discussion and the limitations. Europe
+  - ~~Karpus et al. (2021), Experiment 9, the guilt test, the Discussion and the limitations. Europe
     PMC, PMC and cell.com all failed on 2026-12-14. Try the open PDF at pure.mpg.de, or download the
-    PMC PDF and read it locally, as worked for Utz, Nouwens and Ishowo-Oloko.
+    PMC PDF and read it locally, as worked for Utz, Nouwens and Ishowo-Oloko.~~ **Settled in part
+    2026-12-15:** Experiment 9, the guilt test and the Discussion's opening were read verbatim on
+    the PMC HTML page. The limitations were carried forward.
   - Luo et al. (2019) full text: what the 79.7% is a percentage of, the late-disclosure result and
-    the limitations. Look for an author or SSRN copy (the INFORMS PDF returned 403).
-  - Cohn et al. (2022) full text or working paper (University of Zurich ECON Working Paper No. 280,
-    per OpenAlex; SSRN 3198158): per-experiment N and the cheating measure.
+    the limitations. Look for an author or SSRN copy (the INFORMS PDF returned 403). (Checked
+    2026-12-15: SSRN 403; excerpts only; carried forward.)
+  - ~~Cohn et al. (2022) full text or working paper (University of Zurich ECON Working Paper No. 280,
+    per OpenAlex; SSRN 3198158): per-experiment N and the cheating measure.~~ **Settled in part
+    2026-12-15:** both working-paper abstracts read; they differ (866 against 848). The full text
+    was carried forward.
   - Crandall et al. (2018): the published version and its Supplementary Information, for figure
-    values (Fig. 2a, 2e) and round counts, and to check the preprint against it.
-  - Kiesler et al. (1996), JPSP 70(1), 47-65: confirm the authors in Crossref, then the abstract.
-  - The Ishowo-Oloko OSF deposit (https://doi.org/10.17605/OSF.IO/AK3TF), to settle the
-    data-availability discrepancy.
-  - The CHI version of Nouwens et al. (2020), to check the banner CI.
+    values (Fig. 2a, 2e) and round counts, and to check the preprint against it. (Not attempted
+    2026-12-15; carried forward.)
+  - ~~Kiesler et al. (1996), JPSP 70(1), 47-65: confirm the authors in Crossref, then the abstract.~~
+    **Settled 2026-12-15:** Kiesler, Sproull & Waters; DOI confirmed; abstract read.
+  - ~~The Ishowo-Oloko OSF deposit (https://doi.org/10.17605/OSF.IO/AK3TF), to settle the
+    data-availability discrepancy.~~ **Settled in part 2026-12-15:** a public deposit with code
+    and data zips per figure (contents not opened).
+  - The CHI version of Nouwens et al. (2020), to check the banner CI. (Checked 2026-12-15: no
+    arXiv v2; ACM and UCL 403; carried forward.)
   - Chugunova & Sele (2022): a working-paper copy with an abstract (the ETH Zurich PDF returned only
     a title page; SSRN refused).
   - Sanfey et al. (2003) full text, if SET wants the computer-partner Ultimatum result.
