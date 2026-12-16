@@ -21,6 +21,197 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-16. **The Japan null is underpowered, Karpus (2021) methods settled, and four new
+  human-machine game studies (nightly pass).** All pages this pass were read through a web-fetch
+  tool. Publisher and PMC text came back verbatim for roughly the first 40,000 characters of each
+  page, with the rest only as a summary, and the levels below say which part each point comes from.
+  Quotes from these pages were capped at short fragments, so longer passages are given in
+  paraphrase and marked as such. Local PDF-to-text extraction was not available this pass. HTML
+  pages have no page numbers, so locators are section headings.
+  - **Karpus et al. (2021), methods and limitations settled (full text read, Europe PMC XML).** URL
+    read: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8219775/fullTextXML (two windows; the
+    Methods, the Limitations subsection and the Discussion were in the verbatim part).
+    - **Sample (STAR Methods, "Experimental model and subject details"; paraphrase of verbatim
+      text):** Amazon Mechanical Turk, US users only, more than 100 approved HITs and an approval
+      rate above 90%; games run in LIONESS Lab. 1,975 of 5,618 who logged in completed: 2,713 (48%)
+      failed comprehension tests, 927 (17%) dropped out or were not matched, and 3 in Experiment 9
+      were excluded for logging in twice (2,713 + 927 + 3 + 1,975 = 5,618). Completers' mean age
+      35.4 (SD 10.5). Pay: $0.50 plus a bonus of up to $2.00. The per-experiment counts in Results
+      (403, 201, 204, 205, 422 + 214, 326) sum to 1,975; that sum is this pad's arithmetic, not a
+      figure the paper prints. Experiment 9 added a language-based bot test, and its drop-out rate
+      was 70% against 43% for Experiments 1-8. **The US MTurk sample, previously known only in
+      summary, is now read at source.**
+    - **Guilt measure ("Method details"), verbatim:** participants were asked to "indicate how
+      happy, relieved, victorious, angry, guilty, and disappointed they felt about the outcome" on
+      "a seven-level Likert scale ranging from 0 ("not at all") to 6 ("very")". The methods apply
+      this to all experiments. Figure S4 (the per-condition values) is in the supplement and was
+      not read.
+    - **Limitations ("Limitations of the study"; paraphrase):** results from monetary economic
+      games need further work before they are extended to real-world interaction ("serve as proof
+      of concept", verbatim); the study did not test AI whose payoffs go to a particular third-party
+      human; MTurk workers show in-group bias, so the findings should be replicated outside that
+      population.
+    - **Discussion (paraphrase, with short verbatim fragments):** the authors found no "generalized
+      pessimism toward AI", since expected cooperation from AI and humans was similar. They rule out
+      a wish to outperform machines, out-group treatment and (in Data S4) more deliberative
+      reasoning. Their proposed account: a machine is seen as a utility maximiser, so its
+      cooperation does "not constitute a 'reciprocal' sacrifice of interests"; they say this needs
+      testing. They warn that passing AI off as human might raise cooperation but could make people
+      treat other humans more exploitatively, and that assurances of benevolent AI could invite
+      exploitation: "The fault, in such a case, would not be in our algorithms but in ourselves."
+    - **SET:** the authors' own account of the gap is a theory of reciprocity: a return is owed for
+      a sacrifice, and a machine is not seen as sacrificing anything. That is the question SET's
+      reciprocity condition must answer directly: whether a synthetic party can incur a cost that
+      the human side recognises as a sacrifice (*hypothesis*, for SET to argue).
+  - **Karpus et al. (2025), settled: full text read (PMC).** Reference as given on 2026-12-15.
+    Byline (PMC rendering): Jurgis Karpus, Risako Shirai, Julia Tovar Verba, Rickmer Schulte,
+    Maximilian Weigert, Bahador Bahrami, Katsumi Watanabe, Ophelia Deroy; received 29 January 2025,
+    accepted 4 March 2025. URL read: https://pmc.ncbi.nlm.nih.gov/articles/PMC11929925/ (nature.com
+    redirected to a login page). The verbatim part covered everything below; the author
+    contributions onward came back only as summary.
+    - **Design ("Overview of games"; "Further details concerning methodology").** Verbatim: "We
+      recruited 600 participants in Japan", "from the online labour market Yahoo! Crowdsourcing
+      Japan", to play "the one-shot Trust and Prisoner's Dilemma economic games", and "We informed
+      the participants of the type of their co-player (human or AI)." In paraphrase: 1,163 logged
+      in; 217 (19%) failed comprehension tests and 346 (30%) left or were not matched; Japan Trust
+      n = 397, Prisoner's Dilemma n = 203. The US comparison is an earlier dataset of 604 (Trust 403,
+      Prisoner's Dilemma 201). Those counts equal Karpus (2021) Experiments 1 and 2; that the US
+      data are those experiments is this pad's inference from the matching counts.
+    - **Trust game ("Results"; numbers read verbatim, sentences partly paraphrased).** Player two
+      cooperated with AI in 56% of cases in Japan against 34% in the US (χ²(1) = 7.606, p = 0.006,
+      OR = 2.51, 95% CI [1.3, 4.87], two-sided). Within the US: 34% with AI against 75% with
+      humans (χ²(1) = 26.077, p = 2 × 10⁻⁷, one-sided). Within Japan: 56% against 66%
+      (χ²(1) = 1.525, p = 0.109, one-sided, not significant).
+    - **Prisoner's Dilemma.** Japan 41% with humans and 42% with AI; US 49% and 36%
+      (χ²(1) = 3.673, p = 0.028, one-sided). Pooled logistic regression, country × co-player
+      interaction: exp(B) = 2.756, 95% CI [1.308, 5.834], p = 0.008.
+    - **Guilt ("Emotions in the Trust and the Prisoner's Dilemma games", labelled exploratory).**
+      Same 0-6 scale and six emotions as Karpus (2021). Verbatim: "Defectors who exploited their AI
+      co-player in Japan reported feeling significantly more guilty." Japan M = 2.5 (SD 1.7)
+      against US M = 0.7 (SD 1.4), W = 4297.5, p = 7 × 10⁻¹⁰, rank-biserial r = 0.57, Holm-adjusted
+      across six emotions. The country × co-player interaction in an ordinal regression was
+      exp(B) = 3.039, p = 0.031, but with demographic controls exp(B) = 2.572, p = 0.072, **not
+      significant**.
+    - **Limitations ("Limitations"), verbatim:** "Our post-hoc power analysis revealed that our
+      study had 23% power to detect the effect size", and the emotion link is "thus far
+      correlational". In paraphrase: culture is measured only as country of residence; language and
+      economic differences may explain the results. The Discussion's account (Japanese
+      participants' stronger negative feelings about exploiting cooperative AI, tied to beliefs that
+      robots can feel) is labelled speculation by the authors.
+    - **SET (counter-evidence weighed both ways):** the cross-country difference is real at the
+      source (p = 0.006 in the Trust game; p = 0.008 for the pooled interaction), but the Japan
+      within-country null (no significant gap between AI and human co-players) comes from a study
+      the authors themselves put at 23% power. "Japan shows no gap" (2026-12-15 entry) is therefore
+      too strong: the correct statement is that the gap is significantly smaller in Japan and was
+      not detected there. The guilt interaction also loses significance with controls. SET may
+      present the exploitation gap as varying by country, not as absent anywhere (*hypothesis*).
+  - **Ishowo-Oloko byline, settled at record level: "Soroye".** URL read:
+    https://api.crossref.org/works/10.1038/s42256-019-0113-5. The publisher-deposited record lists
+    the six authors as Fatimah Ishowo-Oloko, Jean-François Bonnefon, Zakariyah Soroye, Jacob
+    Crandall, Iyad Rahwan and Talal Rahwan; *Nature Machine Intelligence, 1*(11), 517-521; issued
+    2019-11-12. The nature.com page redirected to a login, so the printed byline was not seen
+    again. The OSF contributor spelling "Shoroye" is the outlier; cite "Soroye, Z.", as the
+    reference already does.
+  - **Dietvorst et al. (2015), DOI confirmed.** URL read:
+    https://api.crossref.org/works/10.1037/xge0000033. Crossref resolves it to "Algorithm aversion:
+    People erroneously avoid algorithms after seeing them err.", Berkeley J. Dietvorst, Joseph P.
+    Simmons and Cade Massey, *Journal of Experimental Psychology: General, 144*(1), 114-126, 2015.
+    No abstract in the record. Full reference: Dietvorst, B. J., Simmons, J. P., & Massey, C.
+    (2015). Algorithm aversion: People erroneously avoid algorithms after seeing them err. *Journal
+    of Experimental Psychology: General, 144*(1), 114-126. https://doi.org/10.1037/xge0000033. The
+    verification level stays at abstract read (OpenAlex reconstruction, 2026-12-15).
+  - **De Melo et al. (2016), record rechecked.** URL read:
+    https://api.crossref.org/works/10.1145/2890495. Volume 23, issue 2, pages 1-17, no article
+    number; issued 2016-05-11. The full text was not sought this pass.
+  - **Cohn et al. (2022), not settled.** The ifo mirror (https://www.ifo.de/DocDL/cesifo1_wp6996.pdf)
+    returned HTTP 200 and a real PDF, whose embedded metadata names Cohn, Gesche and Maréchal and
+    "Honesty in the Digital Age". The fetch tool returned only compressed PDF bytes, and no local
+    text step was available, so nothing from the body was read. The 2018 version's per-experiment N
+    and cheating measure are still open.
+  - **Luo et al. (2019) and Nouwens et al. (2020), not settled.** The INFORMS press-token link
+    returned HTTP 403; MIT DSpace returned HTTP 429 again; the ACM full-text HTML returned 403.
+  - **Barak & Costa-Gomes (2025), new; preprint read in part (arXiv HTML v1).** Barak, D., &
+    Costa-Gomes, M. (2025). *Humans expect rationality and cooperation from LLM opponents in
+    strategic games* (arXiv:2505.11011) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2505.11011
+    (arXiv-assigned DOI, shown on the abstract page; not resolved separately; no journal version
+    shown). URLs read: https://arxiv.org/abs/2505.11011 and https://arxiv.org/html/2505.11011v1
+    (verbatim through part of Section 5.3; Sections 6-7 and the appendices only as summary). The
+    abstract calls it "the first controlled monetarily-incentivised laboratory experiment" of its
+    kind and uses "a within-subject design". 72 University of Edinburgh students played a 3-player
+    p-beauty contest (p = 2/3) against humans and, separately, against two LLMs. Verbatim, Section
+    4.3: subjects "were explicitly told that their two opponents are Chat-GPT (developed by OpenAI)
+    and Claude (developed by Anthropic)". Mean choice was 29 against humans and 23 against LLMs
+    (Wilcoxon signed-rank, p = 0.004, N = 72), and zero choices rose from 4.2% to 15.3% (p = 0.024).
+    **Counter-evidence in the paper itself:** verbatim, "the above results may be 'muddled' by
+    introspective learning", and without the session where the task order differed the difference
+    is 4.1 points, p = 0.153 (N = 54), not significant. **Caution:** the HTML doubles digits in
+    places ("7272" for 72), so every number must be checked against the PDF before it is cited.
+    **SET:** people expected the LLMs both to reason well and to cooperate, and changed their own
+    play on that expectation. What the human side expects of a synthetic party shapes the exchange
+    before any act of the machine (*hypothesis*).
+  - **Jiang et al. (2025), new; preprint read in part (arXiv HTML v2); results summary-only.**
+    Jiang, G., Yang, S., Wang, Y., & Hui, P. (2025). *When trust collides: Decoding human-LLM
+    cooperation dynamics through the Prisoner's Dilemma* (arXiv:2503.07320v2) [Preprint]. arXiv.
+    https://doi.org/10.48550/arXiv.2503.07320 (arXiv-assigned; v2 revised 28 May 2025). URLs read:
+    https://arxiv.org/abs/2503.07320 and https://arxiv.org/html/2503.07320v2 (verbatim through
+    Section 3.2.2; the results and limitations only as summary). Design, verbatim: 30 participants,
+    each playing three 50-round repeated Prisoner's Dilemma sessions; "Before each session,
+    participants were informed about the identities of their opponents" (a human, a rule-based
+    agent or an LLM). Every condition was in fact played by the same LLM agent (Table 1), so the
+    only manipulation was the declared identity. Abstract, verbatim: "significant effects of
+    declared agent identity on most cooperation-related behaviors." The summary-only figures
+    (cooperation .540 human, .475 rule-based, .477 LLM; F = 3.40, p = .040) may not be cited until
+    the results are read verbatim. Small sample; the purported-human condition involved deception.
+    **SET:** a within-subject replication, with an LLM partner, of the Ishowo-Oloko design: the
+    label alone moved cooperation. With N = 30 it supports, but cannot size, the disclosure cost.
+  - **Anwar & Georgalos (2026), new; preprint read in part (arXiv HTML v1, superseded).** Anwar,
+    C. M. S., & Georgalos, K. (2026). *Playing against the machine: Cooperation, communication, and
+    strategy heterogeneity in repeated Prisoner's Dilemma* (arXiv:2603.15852) [Preprint]. arXiv.
+    https://doi.org/10.48550/arXiv.2603.15852 (arXiv-assigned). URLs read:
+    https://arxiv.org/abs/2603.15852 (lists v3 of 21 October 2026) and
+    https://arxiv.org/html/2603.15852v1 (body of v1 only; verbatim to Section 4.1). **Version
+    mismatch:** v1 reports a lab experiment with n = 126 and two chat treatments; the v3 abstract
+    reports n = 234, three AI conditions plus a human-human treatment, and "pre-play chat raises
+    cooperation from 49% to 84%". Only v1's body was read. v1 design, verbatim: "The instructions
+    explicitly stated that participants would be interacting with an AI chatbot"; indefinitely
+    repeated Prisoner's Dilemma (continuation probability 0.80), Lancaster lab, paid, pre-registered
+    (OSF e4rz8); the AI was a pinned GPT-5.2 snapshot. v1 Table 1: overall cooperation with the AI
+    0.812 (pre-play chat) and 0.832 (repeated chat), against 0.768 and 0.872 in a human-human
+    benchmark; in late rounds humans reached 0.940 and 0.988 with each other but stayed near 0.82
+    with the AI. **An inconsistency in v1 itself:** Section 4.1 says the human-AI rate was higher in
+    the repeated treatment, while Table 1 shows the human-human rate higher (0.872 against 0.832).
+    Verbatim (Introduction): cooperation against AI "plateaus at around 82%" and repeated
+    communication "has no detectable effect in the human-AI setting". **SET:** with a disclosed
+    LLM partner that can talk, cooperation starts higher than with humans but does not build into
+    the near-full cooperation that human pairs reach. Talk does not grow trust in the machine the
+    way it does between people. This bears on the Crandall (2018) signalling hypothesis, where cheap
+    talk doubled mutual cooperation (*hypothesis*; cite v3 only after reading its body).
+  - **De Melo et al. (2019), new; full text read in part (PMC).** De Melo, C. M., Marsella, S., &
+    Gratch, J. (2019). Human cooperation when acting through autonomous machines. *Proceedings of
+    the National Academy of Sciences, 116*(9), 3482-3487. https://doi.org/10.1073/pnas.1817656116
+    (DOI as printed on the PMC page; PMID 30808742; not yet resolved through Crossref). URL read:
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC6397531/ (verbatim through part of Experiment 3; the
+    rest only as summary). Abstract fragments, verbatim: "acting through machines changes the way
+    people solve these social dilemmas" and "participants program their autonomous vehicles to act
+    more cooperatively than if they were driving themselves". Design: MTurk, n-person Prisoner's
+    Dilemma framed as air-conditioner use in vehicles; verbatim, "participants always engaged with a
+    computer script that simulated the other participants". Experiment 1 (N = 98): programming
+    M = 0.64 against direct play M = 0.47, t(96) = 2.33, P = 0.022. Experiment 2 (N = 334):
+    0.58 against 0.46, F(1,326) = 8.56, P = 0.004, mediated by lower salience of short-term reward
+    (indirect effect 0.063, P = 0.03). Experiment 2b (N = 351): F(1,343) = 4.59, P = 0.033.
+    Experiment 3 (N = 339): main effect only a trend, F(1,331) = 2.64, P = 0.105. **SET:** the
+    other direction of exchange. When people set the terms for a machine that acts for them, they
+    choose more cooperative terms than they play themselves. A consent given in advance, as a
+    standing rule for an agent, may be more cooperative than a choice made in the moment
+    (*hypothesis*; it bears on Ishowo-Oloko's argument for consent at the level of policy).
+  - Taken together (*hypothesis*, for SET to argue): the human side's weaker reciprocity toward
+    machines is now read at source in a US MTurk sample (Karpus 2021) and is significantly smaller
+    in Japan (Karpus 2025), whose null is underpowered. Declared identity alone moves cooperation
+    with an LLM (Jiang 2025), and human trust in a talking LLM partner plateaus below human-human
+    levels (Anwar & Georgalos 2026, v1). Against these, people who act through machines set more
+    cooperative terms than they play (De Melo 2019). SET's consent and reciprocity conditions may
+    be easier to meet when the human sets terms in advance than when the human plays in the moment.
+
 - 2026-12-15. **Guilt toward machines, a cross-cultural limit, and six leads checked (nightly
   pass).** All pages this pass were read through a web-fetch tool. Some publisher text came back
   only as short verbatim excerpts with the rest paraphrased, and the levels below say so. No PDF
@@ -54,6 +245,8 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
       logins) and the limitations (money means nothing to an AI co-player; an MTurk sample may not
       generalise). The DOI 10.1016/j.isci.2021.102679 is printed on both the PMC and the LMU pages.
       It has still not been resolved through Crossref.
+      **Settled 2026-12-16:** the sample source, exclusions and limitations were read at source in
+      the Europe PMC full-text XML (see the 2026-12-16 entry). Figure S4 is still unread.
     - **SET:** the people who exploited a kind machine say they felt less guilt about it, and the
       gap appears exactly where defection is pure exploitation (d3), not where it is
       self-protection. That fits a reading in which the moral pull of reciprocity weakens toward a
@@ -86,6 +279,7 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     looks out of date, but it is not wrong. **A new name discrepancy:** OSF lists a contributor
     "Zakariyah Shoroye", while the reference used on this pad prints "Soroye, Z." Check the
     article byline before citing.
+    **Settled 2026-12-16 (record level):** the Crossref record gives "Soroye".
   - **Cohn et al. (2022), checked; the abstract's numbers differ between versions.** URLs read:
     https://econpapers.repec.org/paper/zureconwp/280.htm (UZH ECON WP 280, "Date: 2018-02, Revised
     2020-12") and https://econpapers.repec.org/RePEc:ces:ceswps:_6996 (CESifo WP 6996, 2018). The
@@ -166,6 +360,10 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     disclosure costs vary with service context (Mozafari 2022). SET should present the human
     side's weaker obligations toward machines as a well-replicated Western finding, not as a
     universal fact.
+    **Correction 2026-12-16:** "Japan shows no gap" is too strong. The full text gives the Japan
+    within-country difference as not significant in a study the authors put at 23% power, and the
+    guilt interaction is not significant with demographic controls. Read: the gap is significantly
+    smaller in Japan and was not detected there (see the 2026-12-16 entry).
 
 - 2026-12-14. **Disclosure cost measured, consent design settled from full texts, and the human side
   of honesty toward machines (nightly pass).**
@@ -823,22 +1021,43 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-16. **Leads to open next (SET first):**
+  - Cohn et al. (2022): the ifo PDF fetches (HTTP 200) but needs a local PDF-to-text step
+    (`pdftotext` is installed with Git for Windows but needs approval in an unattended run). Ask the
+    owner to allow it, or find an HTML copy.
+  - Anwar & Georgalos (2026): read the v3 body (https://arxiv.org/pdf/2603.15852v3), since only
+    v1 was read and the design changed between versions.
+  - Barak & Costa-Gomes (2025) and Jiang et al. (2025): the PDFs, to check the doubled-digit
+    numbers (Barak) and to read the results and limitations verbatim (Jiang).
+  - De Melo et al. (2019): resolve DOI 10.1073/pnas.1817656116 through Crossref; read Experiment 4
+    and the Discussion.
+  - De Melo, Gratch & Krueger (2021), *iScience, 24*(3), 102228,
+    https://doi.org/10.1016/j.isci.2021.102228 (Record located on PMC7901281; DOI not resolved):
+    people affected by COVID-19 were reportedly equally altruistic toward machines and humans in a
+    dictator game (N = 186, MTurk). A boundary on the exploitation gap; read before use.
+  - Karpus et al. (2021) Figure S4 and De Melo et al. (2016) full text; Luo (2019) and Nouwens
+    (2020) carried forward (403 and 429 again).
 - 2026-12-15. **Leads to open next (SET first):**
-  - Karpus et al. (2021): the Methods (sample source), the limitations and Figure S4, with page
+  - ~~Karpus et al. (2021): the Methods (sample source), the limitations and Figure S4, with page
     locators. The LMU PDF (https://epub.ub.uni-muenchen.de/91978/1/) downloads but needs a working
-    local PDF-to-text step; this session could not run one.
+    local PDF-to-text step; this session could not run one.~~ **Settled in part 2026-12-16:**
+    Methods and limitations read in the Europe PMC XML; Figure S4 carried forward.
   - Cohn et al. (2022): the ifo mirror of the CESifo PDF (https://www.ifo.de/DocDL/cesifo1_wp6996.pdf,
     untried) for per-experiment N, subject pools and the cheating measure. Note which version is
-    read (2018: N = 866; revised 2020: N = 848).
-  - The Ishowo-Oloko byline: "Soroye, Z." or "Shoroye, Z."? Check the published article.
-  - De Melo et al. (2016) and Karpus et al. (2025): full texts (designs, N, guilt measures).
-    *Scientific Reports* is open access.
-  - Dietvorst et al. (2015): confirm DOI 10.1037/xge0000033 in Crossref.
+    read (2018: N = 866; revised 2020: N = 848). (Tried 2026-12-16: PDF fetched, text not
+    extractable; carried forward.)
+  - ~~The Ishowo-Oloko byline: "Soroye, Z." or "Shoroye, Z."? Check the published article.~~
+    **Settled 2026-12-16:** Crossref gives "Soroye".
+  - De Melo et al. (2016) and ~~Karpus et al. (2025)~~: full texts (designs, N, guilt measures).
+    *Scientific Reports* is open access. **Karpus (2025) settled 2026-12-16** (full text on PMC);
+    De Melo (2016) carried forward.
+  - ~~Dietvorst et al. (2015): confirm DOI 10.1037/xge0000033 in Crossref.~~ **Settled
+    2026-12-16:** confirmed.
   - The Nouwens CHI version through MIT DSpace (https://dspace.mit.edu/handle/1721.1/129999; 429
-    on 2026-12-15, retry later).
+    on 2026-12-15, retry later). (429 again 2026-12-16.)
   - Luo et al. (2019): still needs the full text; the INFORMS press-token link
     (https://pubsonline.informs.org/stoken/default+domain/PR-09-19/full/10.1287/mksc.2019.1192) is
-    untried.
+    untried. (Tried 2026-12-16: HTTP 403.)
 - 2026-12-14. **Leads to open next (SET first):**
   - ~~Karpus et al. (2021), Experiment 9, the guilt test, the Discussion and the limitations. Europe
     PMC, PMC and cell.com all failed on 2026-12-14. Try the open PDF at pure.mpg.de, or download the
