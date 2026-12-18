@@ -21,6 +21,99 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-18. **A disclosure-cost study at scale, the machine-payoff confound, and six leads
+  rechecked at search level (nightly pass).** **No page was opened this pass.** Direct fetches
+  (curl, PowerShell) needed approval that an unattended run cannot give, and the page-reading
+  agent was blocked by a usage cap. Everything below comes from web-search result summaries, which
+  are written by the search tool and are neither verbatim nor the authors' words. Every item here
+  is therefore at **Record located** at most. No number below may be cited, and no lead in Section
+  5 is struck through on the strength of this pass. URLs are the records the search surfaced, not
+  pages read.
+  - **De Melo, Gratch & Krueger (2021), still Record located.** The search summary agrees with the
+    2026-12-16 lead: the title is "Heuristic thinking and altruism toward machines in people
+    impacted by COVID-19", in *iScience, 24*(3). It describes a dictator game with human and
+    machine partners, with COVID-19 impact measured on a PTSD scale, and reports that the
+    impacted group gave equally to machines and humans. The summary says this was mediated by
+    heuristic thinking and faith in technology. Records: https://pmc.ncbi.nlm.nih.gov/articles/PMC7901281
+    and https://doaj.org/article/c2fff680995a4ede9e7a6706bb211726. The DOI 10.1016/j.isci.2021.102228
+    is still unresolved. **SET:** if confirmed, this is a state-dependent boundary on the
+    exploitation gap: under stress or threat, people may stop discounting the machine as a
+    partner (*hypothesis*).
+  - **De Melo, Marsella & Gratch (2019), DOI and pagination agree across records; not resolved
+    through Crossref.** ADS (https://ui.adsabs.harvard.edu/abs/2019PNAS..116.3482D/abstract) and
+    PMC6397531 give *PNAS, 116*(9), 3482-3487, with 10.1073/pnas.1817656116. A press summary
+    (army.mil) gives 1,225 participants in total. That figure is secondary only and has not been
+    checked against the four experiments' Ns already read (98 + 334 + 351 + 339 = 1,122, which
+    leaves Experiment 4 at about 103 if the total is right; this is this pad's arithmetic).
+    Experiment 4 and the Discussion are still unread.
+  - **Anwar & Georgalos (2026), v3 not read.** The search summaries describe only v1 (n = 126,
+    GPT-5.2, human-human benchmark from Dvorak & Fehrler, 2024, n = 108). The v3 figure "49% to
+    84%" did not appear in any result. The version mismatch stands, and v1's body is still the
+    only text read.
+  - **Jiang et al. (2025), new: a published version reported.** Search results (a researchr.org
+    bibtex record, https://researchr.org/publication/JiangYWH26/bibtex, and an AAAI AIES download
+    link, https://ojs.aaai.org/index.php/AIES/article/download/43327/50887/47433) point to two
+    other versions. One is reportedly in the *International Journal of Human-Computer Studies*
+    (2026) as "When trust collides: Exploring human-LLM cooperation intention through the
+    prisoner's dilemma". The other is an AIES proceedings paper. Neither record has been opened.
+    Volume, pages and DOI are unknown, and which version to cite is open. The cooperation rates
+    were not in any result.
+  - **Barak & Costa-Gomes (2025), unchanged.** The search summary adds one claim to check: of the
+    subjects who chose zero, "36%" reportedly expected the LLMs to cooperate. It is secondary, and
+    the doubled-digit problem in the HTML makes the PDF essential. A Schneier on Security post
+    (April 2026) discusses the paper. It is commentary, not a source.
+  - **Karpus et al. (2021), Figure S4: not attempted** (the supplement needs a page fetch).
+  - **Dvorak et al. (2025), new; Record located, summary only.** Dvorak, F., Stumpf, R., Fehrler,
+    S., & Fischbacher, U. (2025). Adverse reactions to the use of large language models in social
+    interactions. *PNAS Nexus, 4*(4), pgaf112. https://doi.org/10.1093/pnasnexus/pgaf112 (DOI and
+    article number from the search summary of the PMC record PMC11997303; issue number not
+    confirmed; DOI not resolved). Records: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11997303/,
+    https://kops.uni-konstanz.de/entities/publication/3d4fb17e-b852-496f-ba56-1982394b1c39, and
+    PsyPost coverage (2026-03-26). **Author list unsettled:** one result put a fifth author on a
+    University of Bremen page that is, by its URL, about Mars agriculture. That is probably a
+    search mix-up, but check the byline. As summarised: a preregistered online experiment with
+    N = 3,552 (UK online pools, per PsyPost) and five one-shot games (Ultimatum, binary Trust,
+    Prisoner's Dilemma, Stag Hunt, Coordination). ChatGPT took over a partner's decision, either
+    openly at random or by the partner's choice (delegation reportedly about 40%). When players
+    knew the LLM decided, fairness, trust, trustworthiness, cooperation and coordination fell,
+    even though payoffs went to the real person the LLM played for. **No adverse reaction
+    appeared when players were unsure whether a human or an LLM decided.** **SET:** this is the
+    strongest candidate so far for the disclosure cost at scale. It also speaks to the Karpus
+    (2021) limitation, because here a human did receive the machine's payoff. The "uncertain, no
+    penalty" result is the central tension for SET's consent condition: disclosure, which consent
+    requires, is what triggers the penalty (*hypothesis*; read the full text, including whether
+    the uncertainty condition involved deception, before use). Cross-link: Fehrler is a coauthor
+    of the human-human benchmark used by Anwar & Georgalos.
+  - **Von Schenk et al. (2023/2025), new; Record located, summary only.** von Schenk, A.,
+    Klockmann, V., & Köbis, N. (2025). Social preferences toward humans and machines: A
+    systematic experiment on the role of machine payoffs. *Perspectives on Psychological
+    Science*. https://doi.org/10.1177/17456916231194949 (DOI from the SAGE result; online first
+    2023 per the summary; volume, issue and pages not found in the volume-20 listings checked by
+    the search; DOI not resolved). Open copy: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11720266/;
+    SSRN preprint https://dx.doi.org/10.2139/ssrn.4145868. As summarised: an online experiment
+    with N = 1,198 varied what happens to a machine's earnings. Social preferences and reciprocity
+    toward the machine were stronger when a human received its payoff and weak when no payoff
+    information was given. A follow-up (N = 150) suggested that people form beliefs about machine
+    payoffs in a self-serving way. The paper also reviews how earlier studies handled machine
+    payoffs (token players, no information, earnings not paid out). **SET:** this is a direct
+    candidate answer to the Karpus (2021) limitation and to their "no reciprocal sacrifice"
+    account. If reciprocity toward a machine rises once a human stands behind its payoff, the
+    exploitation gap is partly about who bears the loss, not about the machine as such
+    (*hypothesis*). It cuts against Dvorak et al. (2025), where a human did bear the payoff and
+    the penalty remained. Both must be read in full before SET weighs them.
+  - **Purcell et al. (2025), new; unconfirmed lead.** One summary (from an NN/g review,
+    https://www.nngroup.com/articles/disclose-ai-paced/) describes a trust-game study by Zoe Purcell
+    and colleagues in which messages labelled as AI-assisted did not reduce money sent or rated
+    trustworthiness. A PMC record titled "Writing with AI boosts trust-building efficiency"
+    (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12765382/) surfaced, but a second search could
+    not tie it to these authors or to *iScience*. Treat the authors, venue and title as **Unchecked
+    lead**. **SET:** if confirmed, this bounds Dvorak et al.: disclosed AI *assistance* to a human
+    sender may carry no penalty where disclosed AI *substitution* does (*hypothesis*).
+  - Taken together (*hypothesis*, at summary level only): the disclosure cost may depend on what
+    the machine does (decides, or assists a human who decides) and on who bears the payoff. SET's
+    consent condition may then be met more cheaply for assistive than for substitutive synthetic
+    parties.
+
 - 2026-12-16. **The Japan null is underpowered, Karpus (2021) methods settled, and four new
   human-machine game studies (nightly pass).** All pages this pass were read through a web-fetch
   tool. Publisher and PMC text came back verbatim for roughly the first 40,000 characters of each
@@ -1021,6 +1114,17 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-18. **Leads to open next (SET first).** This pass could not open any page (see Section 0,
+  2026-12-18). A run that can fetch pages should take these first:
+  - Dvorak et al. (2025), PMC11997303: the byline, issue, design of the uncertainty condition
+    (deception or not), the effect sizes per game, and the limitations.
+  - von Schenk et al. (2025), PMC11720266: the volume, issue and pages, the payoff conditions,
+    and the reciprocity results with statistics.
+  - The Purcell et al. trust-game study: confirm the authors, title and venue (try PMC12765382).
+  - Jiang et al.: find the IJHCS and AIES versions, and decide which to cite.
+  - Everything in the 2026-12-16 list below, all still open. De Melo (2019) and De Melo, Gratch &
+    Krueger (2021) are now consistent across records but still not resolved through Crossref or
+    read.
 - 2026-12-16. **Leads to open next (SET first):**
   - Cohn et al. (2022): the ifo PDF fetches (HTTP 200) but needs a local PDF-to-text step
     (`pdftotext` is installed with Git for Windows but needs approval in an unattended run). Ask the
