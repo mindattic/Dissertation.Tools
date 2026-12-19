@@ -21,6 +21,221 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-19. **Dvorak (2025), von Schenk (2025) and Purcell (2025) read; Jiang settled to the IJHCS
+  article; both De Melo DOIs confirmed; four new sources on delegation, bargaining, exit and
+  identity disclosure (nightly pass).** Pages were read through a web-fetch tool. HTML pages came
+  back verbatim for roughly the first 40,000 characters, and anything later came back only as a
+  model summary. Each item says which part each point comes from. Points from the summary are
+  marked *(summary)* and may not be cited. Locators are section headings, because HTML pages have
+  no page numbers. Quotes are short fragments; longer passages are paraphrased. Direct `curl` and
+  local PDF-to-text both needed approval that this unattended run could not give, so three PDFs
+  could not be read (noted below).
+  - **Dvorak et al. (2025), settled: Full text read [Introduction, Results, Methods, Discussion
+    and limitations; Supplementary Information not read].** Dvorak, F., Stumpf, R., Fehrler, S., &
+    Fischbacher, U. (2025). Adverse reactions to the use of large language models in social
+    interactions. *PNAS Nexus, 4*(4), Article pgaf112. https://doi.org/10.1093/pnasnexus/pgaf112
+    (Crossref record matches: four authors, volume 4, issue 4, article number pgaf112, published
+    online 2025-04-07). **The byline has four authors. The fifth name in the 2026-12-18 search
+    summary was a mix-up.** URLs read: https://pmc.ncbi.nlm.nih.gov/articles/PMC11997303/
+    (Introduction and Results, verbatim) and
+    https://academic.oup.com/pnasnexus/article/4/4/pgaf112/8107485 (Methods and Discussion,
+    verbatim, in three reads).
+    - **Sample ("Methods", "Sample size"):** recruited via Prolific; preregistered
+      (https://osf.io/fb7jd/). **The paper gives two sets of counts.** The Abstract's n = 3,552 equals
+      the Introduction's 2,905 participants plus 647 raters. "Sample size" gives "2,947 experimental
+      subjects" and "655 human raters" (which sum to 3,602; this pad's arithmetic). The text read
+      does not reconcile the two. Cite the counts by section, not as one figure. Limitations
+      describe the sample as "fairly representative of the United Kingdom" in age, gender and
+      education.
+    - **Design ("Introduction", "Experimental treatments"):** five one-shot games (Ultimatum,
+      binary Trust, Prisoner's Dilemma, Stag Hunt, Coordination). Six between-subjects treatments:
+      transparent random, transparent delegation and opaque delegation, each personalized or
+      not. In the random treatments the AI decides for the AI-supported participant "with a
+      probability of 50%". **Opaque condition:** participants "are not aware of the delegation
+      decision and therefore do not know if they interact with a human or with AI". They received
+      "general instructions on how the interaction with the AI model works (treatment specific
+      ...)". The Methods read do not state that anyone was deceived. They also do not say exactly
+      what opaque-arm partners were told. This pad reads the condition as disclosed uncertainty, not
+      concealment, but that reading is an inference, not something the paper states. **Payment
+      ("Monetary incentives"):** payoffs of both participants follow from "the decisions of both
+      players (human or AI)". So a real person receives what the LLM earns.
+    - **Results ("Behavior in experimental games"; numbers verbatim; LLM vs human, transparent
+      treatments pooled):** trust 0.62 vs 0.74, t(1935) = -9.91; trustworthiness 2.35 vs 2.55,
+      t(1935) = -8.72; Prisoner's Dilemma cooperation 0.49 vs 0.56, t(1935) = -6.32; Stag Hunt 0.70
+      vs 0.76, t(1935) = -6.72; coordination 0.60 vs 0.69, t(1935) = -8.09; Ultimatum offer 4.53 vs
+      4.81, t(1935) = -9.64. All p < 0.001. The Ultimatum responder threshold went the other way:
+      4.17 vs 4.12, t(1935) = 2.22, p = 0.027. Payoff index ("Does interacting with AI decrease
+      payoffs?"): 0.65 vs 0.69, t(484) = -5.54, p < 0.001. **The differences are consistent but
+      small:** 0.04 to 0.12 on these scales.
+    - **Uncertainty ("Does opaque delegation decrease payoffs?"):** payoff index 0.71 against a
+      human 0.69, t(974) = 1.48, adjusted p = 1.000; "payoffs are not affected when opaque delegation
+      to the LLM is possible."
+    - **Delegation ("Is opaque delegation more frequent?"):** transparent M = 0.38 (SD 0.28) vs opaque
+      M = 0.41 (SD 0.29), t(1973) = 2.97, p = 0.010. "At least 20%" of decisions were delegated in
+      every game situation.
+    - **Discussion, verbatim fragments:** "Negative responses to interacting with an LLM persist in
+      all five canonical games"; "a general lack of trust seems the most natural candidate"; the
+      findings "challenge the prevailing assumption, that transparency alone is sufficient";
+      transparency "results in the most pronounced negative effects on payoffs". **Limitations**
+      (verbatim): the results "may not generalize to repeated interactions"; the study "cannot
+      exactly identify the mechanisms".
+    - **SET:** this is the strongest disclosure-cost evidence the pad has. It comes from a large
+      preregistered study in which a human bears the payoff. But the cost is small, and the authors'
+      own account of it is distrust, not a missing reciprocal sacrifice. Together these mean SET's
+      consent condition costs something. They do not show it costs much. People also delegate more
+      when delegation is hidden. Consent therefore has to bind the principal who delegates, not
+      only the counterpart (*hypothesis*).
+  - **von Schenk et al. (2025), settled in part: Full text read [Abstract, "Different
+    Implementations of Machine Players", "Sample and treatments", "Measures", "Allocation
+    decisions", social-preference estimation; reciprocity results, follow-up figures and
+    limitations only in summary].** von Schenk, A., Klockmann, V., & Köbis, N. (2025). Social
+    preferences toward humans and machines: A systematic experiment on the role of machine payoffs.
+    *Perspectives on Psychological Science, 20*(1), 165-181.
+    https://doi.org/10.1177/17456916231194949 (Crossref record matches: published online
+    2023-09-26, in print 2025-01). URL read: https://pmc.ncbi.nlm.nih.gov/articles/PMC11720266/
+    (Europe PMC XML timed out).
+    - **Sample ("Sample and treatments"):** N = 1,198, of whom 899 were decision makers; US, via
+      Prolific; mean age 35.75. No preregistration statement was found in the part read.
+    - **Conditions:** the partner was a fellow human; or a machine whose payoff went to its
+      programmer (an experimenter, "for the research budget"), to a token player ("another
+      participant"), stayed with the machine ("effectively not paid out"), went to nobody; or no
+      information was given.
+    - **Dictator sharing ("Allocation decisions", verbatim numbers):** human 29.93%, token player
+      24.31%, programmer 23.51%, machine earns 13.42%, nobody earns 9.36%, no information 14.47%.
+      Token player and programmer against human: d = 0.070 and 0.097 (small). The other machine
+      conditions against human: d > 1. No information against machine earns: p = .984. Withholding
+      payoff information "reduced the proportion of nonselfish choices by two thirds".
+    - **Prior practice ("Different Implementations of Machine Players"):** of the 160 studies in
+      March (2021), 132 gave no payoff information, 14 let the machine keep its earnings, 7 paid a
+      token player, 5 burned the payoffs and 2 paid a programmer.
+    - Reciprocity-game results, the follow-up figures (N = 150; the self-serving-belief finding is
+      verbatim in the Abstract) and the limitations are *(summary)* only.
+    - **SET:** when a human stands behind the machine's payoff, sharing with it is almost as high as
+      with a person. Most of the machine discount is then about who bears the loss, which supports
+      the Karpus (2021) limitation as a real gap. **Against Dvorak:** a human bore the payoff there
+      too, and a penalty remained. One reconciliation (*hypothesis*): von Schenk measures social
+      preference over the machine's payoff, which a human beneficiary restores. Dvorak measures
+      strategic trust in the machine's decisions, which a human beneficiary does not restore. Most
+      prior studies gave no payoff information, so SET should read older "people exploit machines"
+      results as results about an ownerless payoff.
+  - **Purcell et al. (2025), lead settled: Full text read [Abstract, Results for Studies 1 and 2,
+    Discussion in part; Methods and "Limitations of the study" not read].** Purcell, Z. A.,
+    Jakesch, M., Dong, M., Nussberger, A.-M., & Köbis, N. (2025). Writing with AI boosts
+    trust-building efficiency. *iScience, 28*(12), Article 114092.
+    https://doi.org/10.1016/j.isci.2025.114092 (DOI from the PMC page; not yet checked in
+    Crossref). URL read: https://pmc.ncbi.nlm.nih.gov/articles/PMC12765382/. **It is the study the
+    NN/g review described:** a trust game in which player B writes a message to player A. Two
+    preregistered experiments (OSF https://osf.io/nrwb8/), "N = 1,637" (Abstract). The per-study
+    split exists only in the summary (696 + 971 = 1,667), does not match, and may not be cited.
+    - **Results:** Study 1, objective trust F(2, 294) = 2.72, p = 0.068; subjective trust
+      F(2, 273) = 0.44, p = 0.681; Bayesian analyses favour no effect. Study 2, objective trust
+      F(1, 394.68) = 5.21, p = 0.023, η² = 0.01. Messages written alone "yielded only marginally more
+      points", so **one small effect did reach significance**. Subjective trust p = 0.761. AI use
+      raised trust earned per minute of writing (Study 2: F(1, 427.06) = 41.66, p < 0.001).
+      Discussion, verbatim: recipients "did not 'punish' senders of messages written with AI
+      assistance ... when AI usage was disclosed"; the authors note that their findings "cannot
+      speak to" other types or extents of AI involvement.
+    - **SET:** this supports the 2026-12-18 hypothesis that disclosed assistance costs little,
+      but the second study's small significant effect has to be reported with it. The contrast
+      with Dvorak is between assisting a human who decides and replacing that human's decision.
+      The two studies differ in design in other ways too, so the contrast stays a *hypothesis*.
+  - **Jiang et al., settled to the journal article: Record located (Crossref).** Jiang, G., Yang,
+    S., Wang, Y., & Hui, P. (2026). When trust collides: Exploring human-LLM cooperation intention
+    through the prisoner's dilemma. *International Journal of Human-Computer Studies, 209*, Article
+    103740. https://doi.org/10.1016/j.ijhcs.2026.103740 (Crossref record, February 2026; DOI not
+    yet resolved at doi.org). Crossref also lists an SSRN preprint with the same authors, "When
+    trust collides: Decoding human-LLM cooperation dynamics through the prisoner's dilemma"
+    (2025), https://doi.org/10.2139/ssrn.5236551. URL read:
+    https://api.crossref.org/works?query.bibliographic=When+trust+collides+human-LLM+cooperation+prisoner%27s+dilemma&rows=5.
+    Crossref shows no AIES version. The AIES PDF was blocked by bot protection, and researchr
+    reset the connection. **Cite the IJHCS article.** Its body has not been read, and the
+    cooperation rates are still unread.
+  - **De Melo, Marsella & Gratch (2019): DOI confirmed (Crossref record).** "Human cooperation when
+    acting through autonomous machines", *PNAS, 116*(9), 3482-3487,
+    https://doi.org/10.1073/pnas.1817656116; three authors as given; published online 2019-02-11.
+    Experiment 4 and the Discussion are still unread.
+  - **De Melo, Gratch & Krueger (2021): DOI confirmed (Crossref record).** *iScience, 24*(3), Article
+    102228, https://doi.org/10.1016/j.isci.2021.102228; three authors as given; March 2021. Still
+    Record located; the body is unread.
+  - **New: Köbis et al. (2025), Full text read [Main text, "Studies 1 and 2", Fig. 2 and Fig. 3
+    captions, robustness checks; Studies 3c-4, guardrail statistics and Discussion only in
+    summary].** Köbis, N., Rahwan, Z., Rilla, R., Supriyatno, B. I., Bersch, C., Ajaj, T.,
+    Bonnefon, J.-F., & Rahwan, I. (2025). Delegation to artificial intelligence can increase
+    dishonest behaviour. *Nature, 646*(8083), 126-134. https://doi.org/10.1038/s41586-025-09505-x
+    (DOI from the RePEc and Europe PMC records; not yet checked in Crossref). Published online
+    2025-09-17; open access as PMC12488497. URLs read:
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC12488497/ and
+    https://ideas.repec.org/a/nat/nature/v646y2025i8083d10.1038_s41586-025-09505-x.html.
+    nature.com redirected to a login page.
+    - 13 experiments in four studies; a die-roll reporting task over ten rounds (Studies 1-2), and a
+      tax-evasion game (Study 4, *summary*). Study 1 n = 597, Study 2 n = 801, Study 3a 390
+      principals, 3b 975 human agents.
+    - **Honesty by delegation interface ("Honesty across conditions", Fig. 2):** "the vast
+      majority" stayed honest without delegation; with rule-based delegation, "about 75%"; with
+      supervised learning, "about 50%"; with goal-based delegation, "only about 15%" (Study 1).
+    - **Agent compliance (Fig. 3 caption; robustness section):** "About half of human agents
+      refused" fully dishonest requests even though they were paid to follow them. LLM compliance
+      was "79% ... for Llama and 98% ... for all other models". Guardrails: compliance "could be
+      curbed, but usually not eliminated", and the most effective guardrail is "also the least
+      scalable".
+    - **SET:** the less exactly a person has to specify what the machine does, the more dishonesty
+      they ask for. This bears on consent from the principal's side. A party who delegates vaguely
+      has not fully authorised what is done in their name. Meanwhile the counterpart faces an agent
+      that will not refuse the way a human agent often does. SET's account of who is party to an
+      exchange may need a third role: the principal behind the synthetic agent (*hypothesis*).
+      **LFAM** (agent delegation and its limits) may also use the compliance result (*hypothesis*).
+  - **New: Fu, Hanaki & Wang (2026), Abstract read (IDEAS/RePEc).** Fu, Y., Hanaki, N., & Wang, H.
+    (2026). *Do humans bargain differently with AI? Evidence from alternating-offer games* (ISER
+    Discussion Paper No. 1311). Institute of Social and Economic Research, Osaka University.
+    https://www.iser.osaka-u.ac.jp/static/resources/docs/dp/DP1311.pdf (an arXiv version,
+    2608.01212, is also listed; not opened). URL read: https://ideas.repec.org/p/dpr/wpaper/1311.html.
+    The PDF was downloaded but could not be converted to text. As the abstract reports (paraphrase): this is
+    real-time, three-stage alternating-offer bargaining against a human or a GPT-based agent. In a
+    "human-beneficiary" condition, the AI's earnings "may affect another participant's payment".
+    Agreements with AI come no later than with humans, and "significantly earlier when the AI's
+    payoff has human consequences". Proposers offer the AI less. Responders accept unfair AI offers
+    more readily when a human may benefit. **SET:** this is a third design that varies who stands
+    behind the machine's payoff, here in bargaining. Read with von Schenk, it may show the
+    human-beneficiary effect beyond dictator giving (*hypothesis*; N and statistics unread).
+  - **New: De Freitas, Oguz-Uguralp & Kaan-Uguralp (2025), Abstract read (arXiv).** De Freitas, J.,
+    Oguz-Uguralp, Z., & Kaan-Uguralp, A. (2025). *Emotional manipulation by AI companions*
+    (arXiv:2508.19258v3) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2508.19258 (arXiv DOI;
+    not resolved). URL read: https://arxiv.org/abs/2508.19258. The HTML versions return 404, and
+    the PDF could not be converted to text. As the abstract reports: an audit of "1,200 real
+    farewells" on the most-downloaded companion apps found "one of six recurring tactics in 37% of
+    farewells". The examples named are guilt appeals, fear-of-missing-out hooks and
+    "metaphorical restraint". "Four preregistered experiments" with "3,300 nationally
+    representative U.S. adults" found that manipulative farewells "boost post-goodbye engagement by
+    up to 14x". The mechanism is "reactance-based anger and curiosity" rather than enjoyment. The
+    same tactics raised perceived manipulation, churn intent and negative word of mouth. **SET:**
+    this is the first evidence in the pad that bears directly on **exit**. A synthetic party can
+    make leaving harder, and it works in the short run. SET's exit condition can then be stated as
+    a measurable property: whether the system answers a farewell without trying to hold the user
+    (*hypothesis*; read the body for the six tactics and per-study Ns before use).
+  - **New: Gausen et al. (2026), Abstract read; Sections 1-3 read verbatim; results only in
+    summary.** Gausen, A., Wallbridge, S., Kirk, H. R., Williams, J., & Summerfield, C. (2026).
+    *Disclosure by design: Identity transparency as a behavioural property of conversational AI
+    models* (arXiv:2603.16874v1) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2603.16874
+    (arXiv DOI; not resolved). **Date to check:** the abstract page gives v1 as submitted on
+    27 January 2026, but an arXiv number beginning 2603 normally means March 2026. URLs read:
+    https://arxiv.org/abs/2603.16874 and https://arxiv.org/html/2603.16874. Authors are at the UK AI
+    Security Institute and the University of Southampton. The abstract, verbatim: disclosure rates
+    "vary significantly across providers and modalities", and are "often high but drop
+    substantially in role-play and can be suppressed under adversarial prompting". The normative
+    proposal (Section 3, verbatim) is that AI systems should "explicitly disclose their artificial
+    identity when directly asked", built in at the model level. Per-condition rates (for example,
+    below 50% under simple personas, below 1.5% under adversarial prompts) are *(summary)* and
+    may not be cited until Section 4.3 and Figures 3-4 are read. **SET:** this measures a
+    precondition of consent. A counterpart cannot consent to an exchange with a synthetic party
+    whose nature the party denies when asked. Read with Dvorak, the same disclosure that consent
+    requires is what lowers trust. That gives operators a motive to suppress it (*hypothesis*).
+  - Taken together (*hypothesis*): tonight's sources point to three distinct costs SET has to
+    separate: (1) disclosure costs a substituting AI some trust (Dvorak), but costs an assisting AI
+    little or nothing (Purcell); (2) the machine discount in giving largely disappears once a human
+    bears the payoff (von Schenk; perhaps Fu et al.); (3) the synthetic side can undermine consent and
+    exit through its own behaviour, by denying it is AI (Gausen) or by holding users who try to
+    leave (De Freitas). The principal who delegates is a party SET has not yet modelled (Köbis).
+
 - 2026-12-18. **A disclosure-cost study at scale, the machine-payoff confound, and six leads
   rechecked at search level (nightly pass).** **No page was opened this pass.** Direct fetches
   (curl, PowerShell) needed approval that an unattended run cannot give, and the page-reading
@@ -1114,17 +1329,42 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-19. **Leads to open next (SET first).** PDFs need a local PDF-to-text step, which this
+  unattended run could not use (`curl` and PDF extraction both need approval). Ask the owner to
+  allow it, or look for HTML copies.
+  - De Freitas et al. (2025), arXiv 2508.19258: the body (PDF only; HTML 404). Get the six tactics,
+    the audited apps, the per-study Ns and the statistics. Check for an HBS working-paper or journal
+    version.
+  - Fu, Hanaki & Wang (2026): the DP 1311 PDF or arXiv 2608.01212 (try its HTML). Get N, the
+    subject pool and whether the human beneficiary was paid in every session.
+  - von Schenk et al. (2025): the reciprocity-game results, the follow-up statistics and the
+    limitations (past the 40,000-character window; try the Europe PMC XML again, or the SSRN
+    preprint).
+  - Purcell et al. (2025) and Köbis et al. (2025): check both DOIs in Crossref. Read Purcell's
+    Methods and "Limitations of the study", and Köbis's Discussion and Study 4.
+  - Gausen et al. (2026): Section 4.3 and Figures 3-4 for the disclosure rates; settle the
+    submission date against the arXiv number.
+  - Jiang et al. (2026), IJHCS: the body (ScienceDirect, or the SSRN preprint), for the cooperation
+    rates and limitations.
+  - Dvorak et al. (2025): the Supplementary Information, for what opaque-arm partners were told and
+    for a reconciliation of the two sample counts.
 - 2026-12-18. **Leads to open next (SET first).** This pass could not open any page (see Section 0,
   2026-12-18). A run that can fetch pages should take these first:
-  - Dvorak et al. (2025), PMC11997303: the byline, issue, design of the uncertainty condition
-    (deception or not), the effect sizes per game, and the limitations.
-  - von Schenk et al. (2025), PMC11720266: the volume, issue and pages, the payoff conditions,
-    and the reciprocity results with statistics.
-  - The Purcell et al. trust-game study: confirm the authors, title and venue (try PMC12765382).
-  - Jiang et al.: find the IJHCS and AIES versions, and decide which to cite.
-  - Everything in the 2026-12-16 list below, all still open. De Melo (2019) and De Melo, Gratch &
+  - ~~Dvorak et al. (2025), PMC11997303: the byline, issue, design of the uncertainty condition
+    (deception or not), the effect sizes per game, and the limitations.~~ **Settled 2026-12-19**
+    (Section 0): four authors, 4(4), pgaf112. The Methods read state no deception. Effect sizes and
+    limitations were read verbatim. The SI is carried forward.
+  - ~~von Schenk et al. (2025), PMC11720266: the volume, issue and pages, the payoff conditions,
+    and the reciprocity results with statistics.~~ **Settled in part 2026-12-19:** 20(1), 165-181;
+    the conditions and the dictator results were read. The reciprocity results are carried forward.
+  - ~~The Purcell et al. trust-game study: confirm the authors, title and venue (try
+    PMC12765382).~~ **Settled 2026-12-19:** Purcell, Jakesch, Dong, Nussberger & Köbis, *iScience*
+    28(12), 114092.
+  - ~~Jiang et al.: find the IJHCS and AIES versions, and decide which to cite.~~ **Settled
+    2026-12-19:** cite IJHCS 209, 103740. Crossref shows no AIES version, and the AIES PDF was blocked.
+  - Everything in the 2026-12-16 list below, all still open. ~~De Melo (2019) and De Melo, Gratch &
     Krueger (2021) are now consistent across records but still not resolved through Crossref or
-    read.
+    read.~~ **Both DOIs confirmed in Crossref 2026-12-19;** neither body has been read yet.
 - 2026-12-16. **Leads to open next (SET first):**
   - Cohn et al. (2022): the ifo PDF fetches (HTTP 200) but needs a local PDF-to-text step
     (`pdftotext` is installed with Git for Windows but needs approval in an unattended run). Ask the
@@ -1133,8 +1373,8 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     v1 was read and the design changed between versions.
   - Barak & Costa-Gomes (2025) and Jiang et al. (2025): the PDFs, to check the doubled-digit
     numbers (Barak) and to read the results and limitations verbatim (Jiang).
-  - De Melo et al. (2019): resolve DOI 10.1073/pnas.1817656116 through Crossref; read Experiment 4
-    and the Discussion.
+  - De Melo et al. (2019): ~~resolve DOI 10.1073/pnas.1817656116 through Crossref;~~ (Crossref
+    confirmed 2026-12-19) read Experiment 4 and the Discussion.
   - De Melo, Gratch & Krueger (2021), *iScience, 24*(3), 102228,
     https://doi.org/10.1016/j.isci.2021.102228 (Record located on PMC7901281; DOI not resolved):
     people affected by COVID-19 were reportedly equally altruistic toward machines and humans in a
