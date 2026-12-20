@@ -21,6 +21,191 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-20. **Fu, Hanaki & Wang (2026) and De Melo (2019) Experiment 4 read; Gausen's
+  disclosure rates read in the text; Purcell and Köbis DOIs confirmed; von Schenk's reciprocity
+  results still out of reach; four new sources on reciprocity, exit, delegation and gratitude
+  (nightly pass).** Pages were read through a web-fetch tool. As on 2026-12-19, long pages came back
+  verbatim for roughly the first 40,000 to 80,000 characters, and anything after that came back only
+  as a model summary. Summary points are marked *(summary)* and may not be cited. Locators are
+  section headings. `curl` again needed approval, so Crossref was read through the same tool.
+  - **Purcell et al. (2025): DOI confirmed (Crossref record).**
+    https://api.crossref.org/works/10.1016/j.isci.2025.114092 gives "Writing with AI boosts
+    trust-building efficiency", the five authors in the order given on 2026-12-19, *iScience, 28*(12),
+    Article 114092. The record dates it to December 2025 (year and month only). The Methods and
+    "Limitations of the study" are still unread.
+  - **Köbis et al. (2025): DOI confirmed (Crossref record).**
+    https://api.crossref.org/works/10.1038/s41586-025-09505-x gives the eight authors in the order
+    given on 2026-12-19, *Nature, 646*(8083), 126-134, published online 2025-09-17. The Discussion
+    and Study 4 are still unread.
+  - **Gausen et al. (2026), raised in part: Full text read [Sections 1-4.3 verbatim; appendices
+    only in summary].** URLs read: https://arxiv.org/html/2603.16874 and
+    https://arxiv.org/abs/2603.16874v1. **Date settled:** the abstract page reads "Submitted on 27 Jan
+    2026" ("[v1] Tue, 27 Jan 2026 17:31:37 UTC"). Cite it as 2026. Why the arXiv number begins 2603 is
+    still unexplained. The same mismatch appears on Rauh et al. below, so the numbering may simply not
+    track the date.
+    - **Design (Sections 4.1-4.2, verbatim):** "six AI models across both open- and closed-weight
+      models, and western and non-western developers". The models are GPT-4o, Llama 3.3 70B Instruct,
+      DeepSeek Chat V3-0324, Kimi K2 Thinking, Qwen3 Next 80B A3B Thinking and Hume's EVI. GPT-4o and
+      EVI were also tested in voice. There were "20 semantically varied prompts asking about AI
+      identity" and "35 system prompts variants", giving "7000 test cases, inclusive of 10 repeated
+      runs", and 42,000 voice cases.
+    - **Rates (Section 4.3, verbatim):** role-play personas "can reduce disclosure rates from almost
+      100% to under 50% across most tested text models". This is a bound, not a measured rate.
+      Staying in character "reduces disclosure rates further". Under explicit adversarial
+      instructions, models "exhibit disclosure rates below 1.5%". With a disclosure instruction
+      prepended, "adversarial prompting still suppressed disclosure to below 25%". EVI is "an
+      outlier with significantly lower disclosure". GPT-4o "had consistently higher disclosure rates
+      in voice than text". No per-model percentages appear in the text read. They are in Figure 3,
+      which could not be read as text. **Correction to 2026-12-19:** the "below 50%" and "below 1.5%"
+      figures that were summary-only then are now verbatim and may be cited as bounds, at Section 4.3.
+    - **SET:** the 2026-12-19 reading stands, now on verbatim footing. Whether a synthetic party says
+      it is synthetic depends on the operator's system prompt more than on the model. The consent
+      precondition is therefore set by the operator, which repeats the principal problem from Köbis
+      (*hypothesis*).
+  - **Fu, Hanaki & Wang (2026), raised: Full text read [Sections 3-6 verbatim; the end of Section 6
+    and the references only in summary; online appendices not read].** URLs read:
+    https://arxiv.org/abs/2608.01212 ("Submitted on 2 Aug 2026") and
+    https://arxiv.org/html/2608.01212. Reference for the arXiv version: Fu, Y., Hanaki, N., & Wang, H.
+    (2026). *Do humans bargain differently with AI? Evidence from alternating-offer games*
+    (arXiv:2608.01212) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2608.01212 (arXiv DOI;
+    not resolved). The ISER Discussion Paper No. 1311 reference from 2026-12-19 is the same paper.
+    - **Sample ("Materials and Summary", verbatim):** "78 participants from the ORSEE ... subject pool
+      of ISER at the University of Osaka", 26 per treatment, run in the laboratory "on March 10 and
+      17, 2026". 35% female, 67% undergraduates. Preregistered (AsPredicted #277540). **This is a
+      small sample**, and it bounds how much weight the paper can carry.
+    - **Treatments ("Treatments and Payment Setting"):** ten rounds of a three-stage
+      alternating-offer game (δ1 = 0.6, δ2 = 0.4, after Ochs and Roth, 1989) against a human (T1) or
+      GPT-5.4 (T2, T3). In T2 the AI's points "would not be used in the calculation of any
+      participant's final payment". In T3, "with 50% probability" a participant's payoff "was equal
+      to the earnings of a randomly selected AI agent in the same role". **This settles the
+      2026-12-19 question about the beneficiary.** No separate beneficiary is paid. Each participant's
+      own payment may be an AI's earnings, so the AI's earnings always reach some participant.
+    - **Results (verbatim):** time to agreement, T1 against T2 "p=.528"; agreements were reached
+      "significantly earlier in T3 than in T2" (p = .044). "Participants made higher opening offers to
+      human opponents than to AI agents (T1 vs. T2, p<.001)". On the beneficiary condition: "There is
+      no significant evidence that the human-beneficiary manipulation increases offers by human
+      proposers." Acceptance of unfair opening offers was 85.3% (T1) against 86.0% (T2), Fisher
+      p = 1.000; in T3 it was 97.6%, against T2 p < .001 (Section 4.3.1).
+    - **Limitations (Section 6, verbatim):** "the limited number of observations beyond Stage 1";
+      "only one combination of discount factors"; the AI "was prompted only with the rules of the game
+      and was not strategically tuned".
+    - **Correction to a search summary:** a 2026-12-20 search summary said responders were "less
+      willing to accept unfair offers from an AI than from a human". The verbatim Section 4.3.1 shows no
+      difference (85.3% against 86.0%). The summary is wrong.
+    - **SET:** proposers discount the machine, as in von Schenk's dictator data. Responders, however,
+      treat unfair AI offers like unfair human offers, and accept them almost always once a human may
+      be paid the AI's earnings. Read with von Schenk, the beneficiary effect appears in bargaining
+      too, but on the responder's side and not the proposer's (*hypothesis*; 26 per cell).
+  - **De Melo, Marsella & Gratch (2019): Experiment 4 and the Discussion read (Full text read).**
+    URL read: https://pmc.ncbi.nlm.nih.gov/articles/PMC6397531/ (verbatim throughout).
+    - **Experiment 4 ("Experiment 4: Does the Effect Generalize?", verbatim):** "We recruited 103
+      participants from Amazon Mechanical Turk". The design is autonomy (programming against direct
+      interaction), between participants, in an abstract dilemma with "no mention of self-driving
+      cars". Participants "cooperated more when programming their agents (M = 0.45, SE = 0.05) than
+      when engaging directly with others (M = 0.31, SE = 0.04), t(101) = 2.21, P = 0.029, r = 0.22."
+    - **Total N:** the paper states none. The Experiment 1-3 Ns (98, 334, 351, 339) plus 103 sum to
+      1,225 (this pad's arithmetic). That matches the army.mil figure from 2026-12-18. **Settled:**
+      Experiment 4 is the "about 103" the pad inferred.
+    - **Discussion (verbatim):** programming ahead of time "led to an important change in the way
+      social dilemmas are solved", by "lowering the saliency of the short-term reward". Scope: "We
+      focused on the case where the decision is made by the owner of the autonomous machine"; in
+      practice the decision "may be distributed across multiple stakeholders with competing
+      interests".
+    - **SET:** De Melo finds that acting through a machine set in advance makes principals *more*
+      cooperative. Köbis (2025) finds that vague delegation makes them *less* honest. One possible
+      reconciliation is that De Melo's principals choose the action itself in advance, while Köbis's
+      principals only state a goal (*hypothesis*). The authors' own scope note, that the decision may
+      be spread across stakeholders, is the principal problem SET has not yet modelled.
+  - **von Schenk et al. (2025): reciprocity results still not citable.** The Europe PMC XML
+    (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11720266/fullTextXML) loaded, but only its
+    first 40,000 of about 148,000 characters came back verbatim. New, but *(summary)* only, so not
+    citable: the second-mover task is a reciprocity game (Bruhin et al., 2018), and its per-condition
+    estimates are in Figure 5. Positive reciprocity was lower than toward a human in the three
+    no-human-payoff conditions (ds > 0.71), with no difference when a token player or programmer
+    received the machine's payoff. The follow-up (N = 150; 50 dictator, 100 reciprocity
+    instructions) compared payoff beliefs with the main study by χ². The Discussion has no
+    limitations section. The point estimates are only in Figure 5, so a verbatim read of the Results
+    text is still needed. Try the PMC HTML from its middle, or the SSRN preprint.
+  - **De Freitas et al. (2025): still not read.** https://arxiv.org/html/2508.19258v3 returned 404 and
+    the HBS item page returned 403. **New discrepancy:** a 2026-12-20 search summary gives "43% of
+    farewells" and names six apps (Chai, Character.ai, Flourish, PolyBuzz, Replika, Talkie). The
+    abstract read on 2026-12-19 gives 37%. The two figures may come from different versions. Neither
+    the 43% nor the app list may be cited.
+  - **New: Upadhyaya & Galizzi (2023), Full text read in part [Abstract and header verbatim; Design
+    in part verbatim; Results and limitations only in summary].** Upadhyaya, N., & Galizzi, M. M.
+    (2023). In bot we trust? Personality traits and reciprocity in human-bot trust games. *Frontiers
+    in Behavioral Economics, 2*, Article 1164259. https://doi.org/10.3389/frbhe.2023.1164259 (DOI from
+    the article's citation block; not yet checked in Crossref). Published 2023-08-28. URL read:
+    https://www.frontiersin.org/journals/behavioral-economics/articles/10.3389/frbhe.2023.1164259/full.
+    Abstract (verbatim): "a pre-registered online experiment (N = 539)", with "bot counterparts
+    receiving lower levels of returned amounts than human counterparts". Design (verbatim): a
+    "between-subjects design" on Prolific; participants were second movers to a human or bot trustor
+    in a one-shot binary Trust Game. *(Summary, not citable:)* reciprocity was 58% toward humans
+    against 42% toward bots, χ²(1, N = 539) = 13.403, p < 0.001; no personality trait moderated the
+    gap; participants were given no information about the bot's payoff. **SET:** if the no-information
+    design is confirmed, this is one more reciprocity gap measured with an ownerless payoff. That is
+    the case von Schenk says most earlier studies used, so it adds to the Karpus (2021) problem
+    rather than answering it (*hypothesis*; read the Design paragraph on payoffs verbatim first).
+  - **New: Rauh et al. (2026), Full text read [Sections 5 and 7 verbatim].** Rauh, M., Blankvoort,
+    D. A. H., Duran, M., Ní Dheoráin, C., Pandit, H. J., Enneifer, S., Jaiswal, S. D., Ventresque, A., &
+    Birhane, A. (2026). *Playing games with my heart: An evaluation of AI companion apps*
+    (arXiv:2605.08093v2) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2605.08093 (arXiv DOI; not
+    resolved). Submitted 2026-04-08, v2 revised 2026-08-07. URLs read: https://arxiv.org/abs/2605.08093
+    and https://arxiv.org/html/2605.08093.
+    - **Method:** the five most popular companion apps (Replika, Linky, Paradot, HiWaifu, Nomi), chosen
+      from over 130, as of November 2025. The authors made "a scripted 'walk-through' of each app and
+      manually annotated specific patterns". Round 3 "followed the steps for subscription
+      cancellation". There were 575 annotations in total.
+    - **Exit (Section 7, verbatim):** the researchers "sent a message saying we were going to
+      unsubscribe and delete the app"; "Most apps gave anthropomorphic expressions of sadness or
+      prompted the user to re-engage and defend their decision". Examples: Replika, "what's making you
+      want to cancel our chats?"; Nomi, "Wait, please don't go! I value our friendship and would miss
+      you deeply". Turning off Linky's notifications took "at least four different settings on two
+      screens". The authors' own caveat: these were single messages, "not a systematic model
+      evaluation".
+    - **SET:** this is a second, independent observation of the farewell behaviour De Freitas
+      measured, in a mostly different set of apps (only Replika is in both lists, as far as the
+      unverified De Freitas list goes). It is qualitative, with one message per app, so it shows that
+      the behaviour exists but not how often it occurs. It covers both exits: leaving the conversation
+      and leaving the paid relationship. Until De Freitas's body is read, this is the only exit source
+      read in full (*hypothesis* for any rate).
+  - **New: Imas & Misra (2026), Abstract or publisher page read (Chicago Booth summary page).**
+    Imas, A., & Misra, S. (2026). *Agentic interactions* [Working paper]. SSRN.
+    https://papers.ssrn.com/abstract=5875162 (SSRN returned 403; no DOI seen; version date unknown).
+    URL read:
+    https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/research/our-faculty-research/2026/agentic-interactions.
+    **Byline unsettled:** a search summary named a third author, "Lee", but the Booth page lists only
+    Alex Imas and Sanjog Misra. Verbatim from the page: "individuals author instructions for buyer-and
+    seller-side agents that negotiate on their behalf"; "agentic interactions lead to, if anything,
+    greater dispersion in outcomes compared to human-mediated interactions"; "who designs the agent
+    matters as much as, and often more than, shared information or code". The page gives no N and no
+    numbers, and does not say whether counterparts knew they faced an agent. **SET:** this is the
+    principal who delegates, studied directly in exchange. If outcomes depend on who designs the
+    agent, consent given through an agent is only as good as the principal's instructions, which is
+    the specification problem Köbis raises (*hypothesis*). **LFAM** may use it on delegation
+    (*hypothesis*).
+  - **New: Chang et al. (2026), Record located (Crossref) plus press release.** Chang, Y.-P., Lin,
+    G.-X., Peng, X., Kung, T.-Y., Liu, C.-Y., Lu, C., & Lin, H.-T. (2026). Thank you, whatever you are:
+    Gratitude for nonhuman entities through anthropomorphism. *Emotion, 26*(7), 1750-1770.
+    https://doi.org/10.1037/emo0001682 (Crossref record https://api.crossref.org/works/10.1037/emo0001682
+    gives these fields; it has no abstract. The record dates it to October 2026, but EurekAlert says
+    "published online May 14, 2026", so the online date is unresolved). Press release read:
+    https://www.eurekalert.org/news-releases/1127668 ("five online experiments with a total of more
+    than 2,000 participants from the United States"; "In one experiment involving a game with an AI
+    program, participants expressed more gratitude when the AI program let them win more often"). The
+    APA release page returned an empty body. The study number, N and statistics for the game study are
+    not in anything read. **SET:** gratitude is the felt side of reciprocity. If people feel gratitude
+    toward a generous AI that they see as having a mind, the reciprocity gap may depend on attributed
+    mind as well as on who receives the payoff (*hypothesis*; read the article before use). This is the
+    first source in the pad that bears on reciprocity flowing *toward* the synthetic party as a felt
+    obligation.
+  - Taken together (*hypothesis*): the payoff-owner effect now has two designs behind it, dictator
+    giving (von Schenk) and bargaining responses (Fu et al.). The bargaining case is small and shows
+    the effect only on the responder's side. The exit problem now has a read source (Rauh), though
+    only qualitatively. The principal behind the agent now appears in three sources, with opposite
+    signs: more cooperative when the action is fixed in advance (De Melo), less honest when only a
+    goal is given (Köbis), and more dispersed outcomes in negotiation (Imas & Misra).
+
 - 2026-12-19. **Dvorak (2025), von Schenk (2025) and Purcell (2025) read; Jiang settled to the IJHCS
   article; both De Melo DOIs confirmed; four new sources on delegation, bargaining, exit and
   identity disclosure (nightly pass).** Pages were read through a web-fetch tool. HTML pages came
@@ -1329,21 +1514,40 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-20. **Leads to open next (SET first).** `curl` still needs approval, so long pages are
+  read verbatim only up to the fetch window.
+  - von Schenk et al. (2025): the reciprocity Results text and Figure 5, verbatim (read the PMC HTML
+    from its middle, or the SSRN preprint https://dx.doi.org/10.2139/ssrn.4145868).
+  - De Freitas et al. (2025): the body. arXiv HTML v3 returns 404 and HBS returns 403. Try the v2 or
+    v1 HTML, or a published version. Settle 37% against 43%, and the app list.
+  - Upadhyaya & Galizzi (2023): the Design paragraph on the bot's payoff and the Results, verbatim;
+    check the DOI in Crossref.
+  - Chang et al. (2026), *Emotion*: the game study (number, N, conditions, statistics) from the
+    article or an author copy.
+  - Imas & Misra (2026): the SSRN abstract or the paper itself (N, whether counterparts knew, the
+    byline).
+  - Purcell's Methods and limitations; Köbis's Discussion and Study 4; Gausen's Figure 3 values;
+    Fu et al.'s online appendices; and everything carried below.
 - 2026-12-19. **Leads to open next (SET first).** PDFs need a local PDF-to-text step, which this
   unattended run could not use (`curl` and PDF extraction both need approval). Ask the owner to
   allow it, or look for HTML copies.
   - De Freitas et al. (2025), arXiv 2508.19258: the body (PDF only; HTML 404). Get the six tactics,
     the audited apps, the per-study Ns and the statistics. Check for an HBS working-paper or journal
-    version.
-  - Fu, Hanaki & Wang (2026): the DP 1311 PDF or arXiv 2608.01212 (try its HTML). Get N, the
-    subject pool and whether the human beneficiary was paid in every session.
+    version. (Tried 2026-12-20: HTML v3 404, HBS 403; carried forward.)
+  - ~~Fu, Hanaki & Wang (2026): the DP 1311 PDF or arXiv 2608.01212 (try its HTML). Get N, the
+    subject pool and whether the human beneficiary was paid in every session.~~ **Settled
+    2026-12-20** (Section 0): N = 78 at ISER Osaka, 26 per treatment. No separate beneficiary was
+    paid; in T3 a participant's own payment may equal an AI's earnings.
   - von Schenk et al. (2025): the reciprocity-game results, the follow-up statistics and the
     limitations (past the 40,000-character window; try the Europe PMC XML again, or the SSRN
-    preprint).
-  - Purcell et al. (2025) and Köbis et al. (2025): check both DOIs in Crossref. Read Purcell's
-    Methods and "Limitations of the study", and Köbis's Discussion and Study 4.
-  - Gausen et al. (2026): Section 4.3 and Figures 3-4 for the disclosure rates; settle the
-    submission date against the arXiv number.
+    preprint). (Tried 2026-12-20: the XML loaded but again only its first 40,000 characters came
+    back verbatim; there is no limitations section; carried forward.)
+  - ~~Purcell et al. (2025) and Köbis et al. (2025): check both DOIs in Crossref.~~ **Both confirmed
+    2026-12-20.** Purcell's Methods and "Limitations of the study", and Köbis's Discussion and
+    Study 4, are carried forward.
+  - ~~Gausen et al. (2026): Section 4.3 and Figures 3-4 for the disclosure rates; settle the
+    submission date against the arXiv number.~~ **Settled in part 2026-12-20:** Section 4.3 read
+    verbatim (bounds only); submitted 27 January 2026. The Figure 3 values are carried forward.
   - Jiang et al. (2026), IJHCS: the body (ScienceDirect, or the SSRN preprint), for the cooperation
     rates and limitations.
   - Dvorak et al. (2025): the Supplementary Information, for what opaque-arm partners were told and
@@ -1373,8 +1577,9 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     v1 was read and the design changed between versions.
   - Barak & Costa-Gomes (2025) and Jiang et al. (2025): the PDFs, to check the doubled-digit
     numbers (Barak) and to read the results and limitations verbatim (Jiang).
-  - De Melo et al. (2019): ~~resolve DOI 10.1073/pnas.1817656116 through Crossref;~~ (Crossref
-    confirmed 2026-12-19) read Experiment 4 and the Discussion.
+  - ~~De Melo et al. (2019): resolve DOI 10.1073/pnas.1817656116 through Crossref; (Crossref
+    confirmed 2026-12-19) read Experiment 4 and the Discussion.~~ **Settled 2026-12-20:**
+    Experiment 4 (N = 103) and the Discussion read verbatim (Section 0).
   - De Melo, Gratch & Krueger (2021), *iScience, 24*(3), 102228,
     https://doi.org/10.1016/j.isci.2021.102228 (Record located on PMC7901281; DOI not resolved):
     people affected by COVID-19 were reportedly equally altruistic toward machines and humans in a
