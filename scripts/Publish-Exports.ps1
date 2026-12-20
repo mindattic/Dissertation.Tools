@@ -7,11 +7,14 @@
     Finds the highest "<fileBaseName> V<N>.<ext>" in export.json's outputDirectory and copies each of
     academic.json's publish.formats to <publish.directory>\<publish.name>.<ext> (no version suffix),
     and the .md also to publish.pages when set. Never edits an export; never touches the archive.
+    Then replaces the paper's PDF on www.mindattic.com/dissertations/ (old file deleted, new one
+    uploaded and size-checked) so the site always carries the newest export; -NoWeb skips that.
+    publish.webName overrides the remote name; publish.webReplaces lists old remote names to delete.
 
 .EXAMPLE
     powershell -File Publish-Exports.ps1 -ProjectRoot D:\Projects\MyThesis
 #>
-param([Parameter(Mandatory)][string]$ProjectRoot)
+param([Parameter(Mandatory)][string]$ProjectRoot, [switch]$NoWeb)
 
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'Academic.Common.ps1')
@@ -74,4 +77,20 @@ if (($copied -contains 'md') -and $publish.PSObject.Properties['pages'] -and $pu
             Write-Warning "No GitHub origin found; skipped the Pages downloads line."
         }
     }
+}
+
+# Replace the published PDF on the website with this version (owner request 2026-12-11).
+if (-not $NoWeb -and ($copied -contains 'pdf')) {
+    $pdf = Join-Path $destDir "$($publish.name).pdf"
+    $webName = if ($publish.PSObject.Properties['webName'] -and $publish.webName) { $publish.webName } else { "$($publish.name).pdf" }
+    $old = @(); if ($publish.PSObject.Properties['webReplaces']) { $old = @($publish.webReplaces) }
+    & node (Join-Path $PSScriptRoot 'publish-web.js') $pdf $webName @old
+    if ($LASTEXITCODE -ne 0) { throw "Web publish failed for $webName (exit $LASTEXITCODE); the site still has the previous version." }
+    $url = 'https://www.mindattic.com/dissertations/' + [uri]::EscapeDataString($webName)
+    try {
+        $head = Invoke-WebRequest -Uri $url -Method Head -UseBasicParsing
+        $len = [long]$head.Headers['Content-Length']
+        if ($len -ne (Get-Item -LiteralPath $pdf).Length) { Write-Warning "Live size $len differs from local; a cache may still hold the old copy: $url" }
+        else { Write-Host "V$newest live -> $url" }
+    } catch { Write-Warning "Uploaded, but the live check failed: $url ($($_.Exception.Message))" }
 }
