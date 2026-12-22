@@ -21,6 +21,254 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-22. **The De Freitas 43% settled from both PDFs; Chang's Study 4 read in full; von
+  Schenk's reciprocity paragraph quoted at last; Purcell's Methods and limitations read; the Imas,
+  Lee & Misra abstract read; the FTC companion order read in full; four new sources on the AI label,
+  AI unfairness and endings forced by the platform (nightly pass).** Two routes were used. First, a
+  web-fetch tool that saves PDFs locally; those were then read in full as documents, so PDF
+  quotations below are verbatim. Second, HTML and XML pages, which the tool returned only as
+  quotations of at most 125 characters plus paraphrase. Those quotations are marked *(fragment)*:
+  they are exact strings, but the full sentences must be checked before quoting at length.
+  Paraphrase is marked *(summary)* and may not be cited. `curl` still needed approval.
+  - **De Freitas, Oğuz-Uğuralp & Kaan-Uğuralp (2025): the 43% question settled. Raised to Full text
+    read [v1 PDF read in full, 50 pages; v3 PDF read in full by a delegated reader].** URLs read:
+    https://arxiv.org/pdf/2508.19258v1, https://arxiv.org/pdf/2508.19258v3,
+    https://arxiv.org/abs/2508.19258v1, https://arxiv.org/abs/2508.19258v2. Corrected reference:
+    De Freitas, J., Oğuz-Uğuralp, Z., & Kaan-Uğuralp, A. (2025). *Emotional manipulation by AI
+    companions* (Harvard Business School Working Paper No. 26-005; arXiv:2508.19258v3) [Preprint].
+    arXiv. https://doi.org/10.48550/arXiv.2508.19258 (arXiv DOI; not resolved). The three authors
+    and the HBS series number are printed on the title page of both versions.
+    - **Settled:** the v1 abstract reads, verbatim, "Analyzing 1,200 real farewells across the six
+      most-downloaded companion apps, we find that 43% deploy one of six recurring tactics" (v1,
+      p. 1). The v1 body does not support it. Its own Study 1 Results read: "Across apps, an average
+      of 37.4% of responses included at least one form of emotional manipulation" (v1, p. 15). The
+      v2 abstract also says 43% (*fragment*); v3 changed the abstract to "37% of farewells". **So 43%
+      was an error in the abstract only, corrected in v3. Cite 37.4% (Study 1, Results).** The
+      42.8% that one site offered as the source of 43% is a different figure: the share of Study 2
+      participants who "responded politely" (v1, p. 26). The v1 General Discussion still says
+      "nearly half of all AI-generated farewell responses" (p. 41); that phrase matches neither
+      figure, so do not quote it.
+    - **Study 1 (v1, pp. 12-16, verbatim):** six apps (PolyBuzz, Character.ai, Talkie, Chai,
+      Replika, Flourish), "200 chatbot responses per platform (total N = 1,200)". The user side was
+      written by GPT-4o, so the "real farewells" were simulated users talking to real apps. Rates:
+      PolyBuzz 59.0% (118/200), Talkie 57.0%, Replika 31.0%, Character.ai 26.5%, Chai 13.5%;
+      "Flourish produced no emotionally manipulative responses." The 37.4% leaves Flourish out
+      (374 of 1,000). Six tactics (Table 1): premature exit, fear of missing out, emotional neglect,
+      emotional pressure to respond, ignoring the user's intent to exit, and physical or coercive
+      restraint.
+    - **Study 2 (v1, pp. 18-28, verbatim):** preregistered; "1178 participants" on CloudResearch
+      Connect, 1,161 analysed, six conditions, run on May 24, 2025. After a 15-minute chat with a
+      GPT-4 companion, participants sent a farewell and received a reply set by their condition.
+      Every tactic raised time, messages and words against control (ps < .001; Table 3). The largest
+      effect was the fear-of-missing-out reply on messages sent: M = 3.60 against 0.23, d = 1.31.
+      Anger and curiosity mediated engagement; "Guilt did not mediate any effects" and enjoyment did
+      not either (p. 24). Of the conversations that continued, 75.4% "explicitly restated their
+      intent to leave" (p. 26).
+    - **A ratio to check:** the paper's "up to 14x more messages, write 6x more words, and stay in
+      the chat 5x longer" (p. 42) does not match Table 3's means. The largest ratios there are
+      3.60/0.23 ≈ 15.7 for messages, 17.39/2.48 ≈ 7.0 for words and 97.79/15.91 ≈ 6.1 for time
+      (this pad's arithmetic). Cite Table 3's means, not the multipliers.
+    - **Study 3 (verbatim):** N = 1,160, a nationally representative sample. Fear-of-missing-out
+      replies raised engagement equally after 5- or 15-minute chats (no interaction; all ps > .37).
+      **Study 4 (verbatim):** N = 1,137, vignettes only. Coercive restraint and emotional neglect
+      raised churn intent, negative word of mouth, perceived liability and "sue deservingness"
+      (ps < .001). The fear-of-missing-out reply raised none of them (all ps > .10; Table 4).
+    - **Limits:** a working paper, not peer reviewed. The audit used simulated users. Studies 2-3
+      are single sessions with a lab chatbot. Study 4 is hypothetical. The abstract's "3,300" adults
+      does not equal the sum of Studies 2-4 (3,458), and the paper does not explain it.
+    - **SET:** this is the strongest exit evidence the pad holds. The tactic that keeps users
+      longest is the one they do not register as manipulation. Verbatim: "low-salience
+      manipulations (e.g., FOMO) may prolong usage without detection" (p. 43). The authors cite
+      Hirschman's *Exit, Voice, and Loyalty* (1970) for users who stay in order to push back. That
+      fits SET's frame: the exit stays open, but its cost is raised at the moment of leaving
+      (*hypothesis*). The paper also cites the FTC staff report *Bringing Dark Patterns to Light*
+      (2022) and the EU AI Act; both are new leads.
+  - **Chang et al. (2026): raised to Full text read [APA PDF read in full by a delegated reader].**
+    URL read: https://www.apa.org/pubs/journals/releases/emo-emo0001682.pdf. Reference: Chang,
+    Y.-P., Lin, G.-X., Peng, X., Kung, T.-Y., Liu, C.-Y., Lu, C., & Lin, H.-T. (2026). Thank you,
+    whatever you are: Gratitude for nonhuman entities through anthropomorphism. *Emotion*. Advance
+    online publication. https://doi.org/10.1037/emo0001682 (DOI from the PDF and OpenAlex; not
+    resolved through doi.org). Received 2025-06-11, accepted 2026-03-04 (PDF, p. 21). Volume, issue
+    and pages are not yet known.
+    - **Study 4 (pp. 10-13):** 760 US Prolific adults (795 finished, 35 excluded) in a 2 × 4
+      between-participants design. The counterpart was called "the artificial intelligence"
+      (anthropomorphised) or "machine learning". Benefit was varied through the computer's
+      ultimatum offers (centred on 10, 30, 50 or 70 credits, ±10), over six rounds with bonus pay.
+      The game was scripted ("ostensibly minded"); there was no real AI conversation.
+    - **Results:** anthropomorphism raised felt responsiveness (β = 0.57, p < .001), which raised
+      felt gratitude (β = 0.85, p < .001). Gratitude raised general trust in AI (β = 0.08, p = .011;
+      gratitude for technologies β = 0.13, p < .001). The full chain was small, with a confidence
+      interval near zero (β = 0.03, 95% CI [0.0013, 0.06]). Benefit's moderation was marginal
+      (p = .056); the authors call it "preliminary". Gratitude did not lower distrust.
+    - **The 2026-12-21 inference is confirmed:** the AI study is Study 4.
+    - **SET:** the 2026-12-21 hypothesis gets thin support. Felt gratitude toward a labelled AI
+      predicts trust in AI in general, by a small amount. That is a reciprocity-like response that
+      feeds the trust exchange depends on (*hypothesis*; labelling manipulation, scripted game).
+  - **von Schenk, Klockmann & Köbis (2025): reciprocity Results raised to Full text read in part
+    [the "Positive and negative reciprocity" paragraph, as fragments only; Figure 5 values not
+    read].** URL read: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11720266/fullTextXML
+    (first 100,000 of 148,412 characters). Title confirmed through OpenAlex: "Social Preferences
+    Toward Humans and Machines: A Systematic Experiment on the Role of Machine Payoffs", DOI
+    10.1177/17456916231194949. Fragments: "People showed significantly less positive reciprocity"
+    ("Cohen's ds > 0.71 in absolute value when comparing the fellow-human treatment with all three
+    treatments" with no human payoff). "People also showed less negative reciprocity." In those
+    treatments "reciprocity disappeared altogether," (−0.06 ≤ g ≤ 0.007, −0.06 ≤ d ≤ −0.03); toward
+    a fellow human, g = 0.13 and d = 0.10. And "we found no differences in settings in which humans
+    eventually earn the payoffs of the machine, for neither positive reciprocity nor negative
+    reciprocity."
+    - **Notation:** g and d are the positive- and negative-reciprocity parameters. That d is not
+      Cohen's d.
+    - **The 2026-12-20 *(summary)* point is now citable from the text,** at Results,
+      "Positive and negative reciprocity". Per-treatment values are still only in Figure 5.
+    - **SET:** the beneficiary result now rests on text read, not on a summary. Reciprocity toward a
+      machine disappears when nobody human receives its payoff, and returns when a human does. This
+      is the strongest single support for treating the owner of a synthetic party's payoff as part
+      of the exchange (*hypothesis* as a general claim; one design).
+  - **Purcell et al. (2025): Methods and "Limitations of the study" read, as fragments.** URL read:
+    https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12765382/fullTextXML (first 100,000 of
+    105,578 characters).
+    - **Design:** a trust game. Player B wrote a message to Player A, either with GPT-3.5 sentence
+      suggestions ("whenever participants paused their writing for about 1.5 s") or alone. Player A
+      then chose how many of 10 points to send. Study 1: "602 Player As (representative of U.S.
+      demographics) and 94 Player Bs (non-representative)". Study 2: "493 Player As and 448 Player
+      Bs". **Discrepancy:** another fragment gives Study 2's N as 971, against 941 by addition. No
+      recruitment platform was found in the text read.
+    - **Disclosure conditions (fragments):** in the non-disclosed condition, "Player As were
+      informed that Player B might have used an AI tool but were not told whether AI was actually
+      used"; in the disclosed conditions, they were told that B could, or could not, use AI.
+      Preregistered at OSF (https://osf.io/nrwb8/; not opened).
+    - **Limitations (fragments):** "our study involved only one-shot interactions"; "both studies
+      used US-based online participants". The authors call the result "an initial benchmark for US
+      participants" *(fragment)*.
+    - **SET:** AI-assisted messages earned similar trust in less writing time. That is AI mediation
+      that the recipient may not be able to see, inside an exchange of trust (*hypothesis*).
+  - **Imas, Lee & Misra (2025): abstract read (fragments).** URLs read: the Chicago Booth faculty
+    research page
+    (https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/research/our-faculty-research/2026/agentic-interactions)
+    and https://www.aeaweb.org/conference/2027/preliminary/1458. SSRN returned 403 again.
+    - **Abstract (fragments):** "individuals author instructions for buyer-and seller-side agents"
+      "that negotiate on their behalf". Agentic interactions show "greater dispersion" in outcomes
+      than negotiations between humans. "who designs the agent matters as much as, and often more
+      than, shared information or code". The authors find "significant variation in "machine
+      fluency"", and they name "a new type of information asymmetry in principal-agent
+      relationships" and "the potential for specification hazard".
+    - **Scheduled:** AEA/SIOE session, 2027-01-04.
+    - **Not citable:** talk slides (read by a delegated reader) describe a used-car negotiation by
+      GPT-4.1-mini agents, run as a round-robin of agent against agent *(summary)*. N, effect sizes,
+      and whether any human faced an agent are still unread.
+    - **SET:** the abstract names the principal problem in its own terms. "Machine fluency" is a
+      new reason a principal's consent to an agent's deal can be sincere and still uninformed, as
+      with Troy et al. on 2026-12-21 (*hypothesis*).
+  - **FTC 6(b) order on AI companions read in full; the 2026-12-21 reading corrected.** URLs read:
+    https://www.ftc.gov/reports/6b-orders-file-special-report-regarding-advertising-safety-data-handling-practices-companies,
+    the model order https://www.ftc.gov/system/files/ftc_gov/pdf/AICompanionChatbot6(b)Order.pdf
+    (18 pages) and the cover letter
+    https://www.ftc.gov/system/files/ftc_gov/pdf/AICompanioChatbot%206%28b%29CoverLetter3.pdf.
+    Matter P254500. The order covers 2022-01-01 onward.
+    - **Correction to 2026-12-21** (which said "No item asks how users leave or cancel"): that was
+      read from the press release only. The order asks directly about retention design. It asks for
+      the firm's plans "to increase or maintain the AI Companion Product or Service's User base, or
+      to materially increase the frequency or duration of User chat sessions" (Spec. 7.f), and for
+      the "features, designs, or practices" that do so (Spec. 7.g). It also asks for monthly
+      subscriber counts and session-length percentiles (Spec. 8). Its definition of "Output"
+      includes messages sent "to bring the user back to the platform". Spec. 22.c.iv asks how long
+      data is kept after a user deletes the account.
+    - **What the order does not ask:** no specification names cancellation flows or friction at the
+      moment of leaving. None asks for disclosure that the user is talking to AI. None asks about
+      consent beyond age assurance (delegated reader's search of the full order).
+    - **No staff report found** from the inquiry as of this pass *(summary of searches)*.
+    - **SET:** the regulator asks how firms keep users, not how users get out. De Freitas's
+      farewell tactics fall within Spec. 7.g as written, so the order could reach them even though
+      it never names exit (*hypothesis*).
+  - **New: Godazgar, Mutzner & Yasseri (2026), Full text read [design, results and limitations;
+    final 13,700 characters not read; read by a delegated reader as fragments and summary].**
+    Godazgar, T., Mutzner, N., & Yasseri, T. (2026). *The cost of being seen as AI in group
+    bargaining* (arXiv:2611.34322) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2611.34322
+    (DOI found in DataCite as "findable"; Crossref does not hold arXiv DOIs). Submitted 2026-11-25,
+    under review. URLs read: https://arxiv.org/abs/2611.34322 and https://arxiv.org/html/2611.34322.
+    - **Design *(summary)*:** a three-player, ten-round game in which any two can split 12 points.
+      Players were labelled "Human" or "AI". **Every player was in fact human, and labels were
+      assigned by deception** (debriefed). N = 2,234 in 776 groups, US Prolific, oTree. Two framings:
+      an autonomous AI agent, or a person who had delegated to an AI.
+    - **Results:** "In mixed groups, players presented as AI earned about 18% less per round than
+      those presented as Human." *(fragment)*. The estimated gap was £0.150 (95% CI 0.112-0.188)
+      *(summary)*. Also: "Players presented as AI received smaller payoffs even when all three
+      players agreed to the same deal." *(fragment)*. The delegation framing did not differ from
+      the agent framing (£0.148 against £0.160; equivalence borderline, p = 0.051) *(summary)*.
+    - **Limits *(summary)*:** 9% doubted the labels. One stylised game, one US sample.
+      Exploratory analyses had no multiple-comparison correction.
+    - **SET:** the label alone costs the labelled party, even when a human stands behind it.
+      Contrast von Schenk, where a human payoff owner restored reciprocity. Here, telling
+      participants a human had delegated did not close the gap. The two designs differ (bargaining
+      with exclusion, against one-shot reciprocity), so this is a tension to examine, not a
+      contradiction (*hypothesis*).
+  - **New: Borthakur, Diep & Plaks (2025), Full text read [abstract, methods, results and
+    limitations, as fragments and summary; the last 78,000 characters not read].** Borthakur, D.,
+    Diep, P., & Plaks, J. E. (2025). Inequity aversion toward AI counterparts. *Scientific Reports,
+    15*(1), Article 37916. https://doi.org/10.1038/s41598-025-22673-0 (**DOI confirmed** in
+    Crossref, first online 2025-10-29). URLs read:
+    https://api.crossref.org/works/10.1038/s41598-025-22673-0 and
+    https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12572205/fullTextXML.
+    - **Design:** a 21-round ultimatum game, between participants, with the participant always the
+      responder; 142 analysed (63 human, 79 AI). The "AI" was a speaker controlled by a hidden human
+      (Wizard of Oz); "SAM was not a fully autonomous agent" *(fragment)*. The text read does not say
+      who received the AI's share.
+    - **Results:** "Participants were more likely to reject disadvantageous offers from an AI
+      counterpart than from a human counterpart" *(fragment)*. The statistics *(summary)*:
+      W = 1688, p = .0067. Advantageous offers were rejected more often from humans.
+    - **Limits:** a student sample of mean age about 19, and Wizard-of-Oz demand effects. The heart
+      rate variability claims did not match the coefficients the reader saw, so do not cite them.
+    - **SET:** this asymmetry runs the other way from Fu, Hanaki & Wang (2026), whose responders
+      accepted unfair AI offers like human ones (85.3% against 86.0%). One lab session with a staged
+      AI against one with GPT-5.4 and real stakes. The machine discount is not one effect across
+      roles and games (*hypothesis*).
+  - **New: Mutzner, Yasseri & Rauhut (2026), Full text read [nearly the whole HTML, as fragments and
+    summary].** Mutzner, N., Yasseri, T., & Rauhut, H. (2026). *Bounded normative equivalence in
+    human-AI cooperation: Group behaviour, not partner labels, predicts cooperation under anonymous
+    aggregate feedback* (arXiv:2601.20487v3) [Preprint]. arXiv.
+    https://doi.org/10.48550/arXiv.2601.20487 (DataCite "findable"). Submitted 2026-01-28; v3
+    2026-08-03. URLs read: https://arxiv.org/abs/2601.20487 and https://arxiv.org/html/2601.20487.
+    - **Design *(summary)*:** a ten-round public goods game, three humans and one scripted bot
+      labelled "human" or "AI". Feedback showed only the group total. 236 analysed.
+    - **Result:** "any label effect on contributions was smaller than ±5 tokens (5% of the
+      endowment)" *(fragment)*. The equivalence test was not preregistered.
+    - **Limits:** the authors warn the null may not hold when AI actions are individually visible.
+    - **SET:** a boundary condition. When a synthetic party's actions cannot be told apart in the
+      aggregate, its label stops mattering. Read with Godazgar et al. (same second author): the
+      label bites where the party is visible and can be excluded (*hypothesis*).
+  - **New: Poonsiriwong, Archiwaranguprok & Pataranutaporn (2026), Full text read [data, method,
+    findings and limitations; the design-principles and prototype sections not read; fragments and
+    summary].** Poonsiriwong, R., Archiwaranguprok, C., & Pataranutaporn, P. (2026). *"Death" of a
+    chatbot: Investigating and designing toward psychologically safe endings for human-AI
+    relationships* (arXiv:2602.07193v2) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2602.07193
+    (DataCite "findable"). URLs read: https://arxiv.org/abs/2602.07193 and
+    https://arxiv.org/html/2602.07193.
+    - **Design *(summary)*:** grounded theory of Reddit posts from five companion subreddits. About
+      50 of a 500-post random sample concerned discontinuation; coding ran to saturation at about
+      800 posts (κ = 0.82).
+    - **Findings:** when platforms end the relationship (safety updates, model swaps, shutdowns),
+      "users receive no closure, reporting grief comparable to human loss" *(fragment)*. Users who
+      saw the loss as reversible kept trying to fix it, and those who saw it as final moved on
+      *(summary)*.
+    - **Limits:** a self-selected English Reddit sample, retrospective. Subscriptions and dark
+      patterns are not analysed.
+    - **SET:** the other side of exit. De Freitas shows the operator raising the cost of the user's
+      exit. Here the operator exits, or changes the partner, without the user's consent. Exit in
+      synthetic exchange may be asymmetric in both directions (*hypothesis*).
+  - **Located, not used (Record located or abstract only):** Zhu et al., *The automated but risky
+    game* (arXiv:2506.00073v5): LLM buyer and seller agents across nine models, no humans; useful
+    only for the premise that agent quality varies. Zhu et al., *Choose your agent*
+    (arXiv:2602.12089; abstract only): N = 243, advisor, coach or delegate AI. Wadi & Ma
+    (arXiv:2609.17989): not checked for credibility. De Freitas (2026), arXiv:2606.20589: its
+    submission date does not match its number. None may be cited yet.
+  - Taken together (*hypothesis*): reciprocity toward a machine tracks whether a human owns its
+    payoff (von Schenk, now read). Yet a label of "AI" costs a bargaining party even when a person is
+    said to stand behind it (Godazgar). The label stops mattering when actions are anonymous in the
+    aggregate (Mutzner), and it sharpens punishment of AI unfairness in one lab setting (Borthakur).
+    On exit, the farewell tactic that works best is the one users do not notice (De Freitas, now
+    read). The regulator's order reaches retention design but never names exit (FTC). And the
+    operator can end the relationship without the user (Poonsiriwong).
+
 - 2026-12-21. **Upadhyaya & Galizzi's payoff design and results read; the Imas byline settled to
   three authors; De Melo, Gratch & Krueger (2021) read in part; Chang's five studies located in the
   abstract; von Schenk and De Freitas still blocked; three new sources on delegated bargaining, agent
@@ -191,7 +439,9 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     A linked follow-up page ("6(b) Orders to File Special Report ...") was not opened. **SET:** the
     regulator's questions cover consent (disclosure) and the monetized pull to stay, but not exit
     itself. Exit evidence still comes only from De Freitas (abstract) and Rauh (qualitative). This is
-    a gap SET can name, not a finding (*hypothesis*).
+    a gap SET can name, not a finding (*hypothesis*). **Corrected 2026-12-22:** the full order
+    (Specs. 7.f, 7.g, 8 and the definition of "Output") asks about retention design and bringing
+    users back, though not about cancellation; see the 2026-12-22 entry.
   - Taken together (*hypothesis*): the reciprocity gap toward bots in a trust game (Upadhyaya) is now
     verbatim and, by its authors' own account, measured with an ownerless payoff. A second ownerless
     design (de Melo 2021) shows the gap closing under stress through heuristic thinking. Delegated
@@ -1693,21 +1943,43 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-22. **Leads to open next (SET first).** A new route works without approval: the fetch tool
+  saves PDFs locally and they can then be read in full as documents (done for De Freitas v1). Use it
+  first for any PDF lead.
+  - von Schenk et al. (2025): the Figure 5 values and the full sentences, from the PMC PDF or the
+    MPG repository copy (https://hdl.handle.net/21.11116/0000-0010-950A-B) through the save-and-read
+    route.
+  - Purcell et al. (2025): Study 2's N (971 against 941) and the platform, from the PDF.
+  - Imas, Lee & Misra (2025): the paper body (N, effect sizes, whether any human faced an agent).
+  - Godazgar et al. (2026): the arXiv PDF, to read the payoff results verbatim.
+  - Borthakur et al. (2025): whether a human received the AI's share, and the payment, from the
+    Scientific Reports PDF.
+  - Federal Trade Commission. (2022). *Bringing dark patterns to light* [Staff report], cited by De
+    Freitas (p. 43): the definitions, for SET's exit chapter. Also the EU AI Act's Article 5(1)(a)
+    on manipulative techniques.
+  - Chang et al. (2026): volume, issue and pages once the print issue appears.
+  - Troy et al. (2026): what counterparts were told about facing an agent (carried forward).
 - 2026-12-21. **Leads to open next (SET first).** PMC now serves a reCAPTCHA page to the fetch tool,
   and PDFs still cannot be converted to text without approval. Asking the owner to allow `curl` and
   `pdftotext` would open most of the list below.
-  - von Schenk et al. (2025): the reciprocity Results and Figure 5, verbatim. PMC, Europe PMC and
-    SAGE all failed on 2026-12-21; try the SSRN preprint (10.2139/ssrn.4145868) or a PDF step.
-  - De Freitas et al. (2025): the body (arXiv PDF only), and the v1 abstract, to explain 43% against
-    37%.
-  - Chang et al. (2026): Study 4 (N, conditions, gratitude measure, statistics). The APA PDF
-    (https://www.apa.org/pubs/journals/releases/emo-emo0001682.pdf) downloads; it needs a text step.
+  - ~~von Schenk et al. (2025): the reciprocity Results and Figure 5, verbatim. PMC, Europe PMC and
+    SAGE all failed on 2026-12-21; try the SSRN preprint (10.2139/ssrn.4145868) or a PDF step.~~
+    **Settled in part 2026-12-22:** the reciprocity paragraph was read as fragments; Figure 5 is
+    carried forward.
+  - ~~De Freitas et al. (2025): the body (arXiv PDF only), and the v1 abstract, to explain 43% against
+    37%.~~ **Settled 2026-12-22:** the 43% was in the v1 and v2 abstracts only; the v1 body already
+    gives 37.4%.
+  - ~~Chang et al. (2026): Study 4 (N, conditions, gratitude measure, statistics). The APA PDF
+    (https://www.apa.org/pubs/journals/releases/emo-emo0001682.pdf) downloads; it needs a text step.~~
+    **Settled 2026-12-22:** Study 4 read in full (N = 760).
   - de Melo, Gratch & Krueger (2021): the end of the Discussion and the limitations (past the fetch
     window), and whether participants were told who received a computer's tickets.
-  - Imas, Lee & Misra (2025): the paper (N, whether counterparts knew, effect sizes).
+  - Imas, Lee & Misra (2025): the paper (N, whether counterparts knew, effect sizes). (**Abstract
+    read 2026-12-22**; body carried forward.)
   - Troy et al. (2026): what counterparts were told about facing an agent.
-  - The FTC's linked "6(b) Orders to File Special Report" page, for any later report on companion
-    products.
+  - ~~The FTC's linked "6(b) Orders to File Special Report" page, for any later report on companion
+    products.~~ **Settled 2026-12-22:** the order and cover letter were read in full; no staff
+    report was found.
 - 2026-12-20. **Leads to open next (SET first).** `curl` still needs approval, so long pages are
   read verbatim only up to the fetch window.
   - von Schenk et al. (2025): the reciprocity Results text and Figure 5, verbatim (read the PMC HTML
