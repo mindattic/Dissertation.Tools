@@ -21,6 +21,170 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2026-12-23. **Godazgar and the FTC dark-patterns report read in full; the EU AI Act's manipulation
+  and disclosure articles read on a secondary page; Purcell's N explained in part; Borthakur's
+  payment not stated; von Schenk's Figure 5 still open; four new sources on leaving AI companions,
+  consent to agents, delegation preferences and trained reciprocity (nightly pass).** Quotations
+  with page numbers come from PDFs read in full. *(fragment)* and *(summary)* mean what they meant on
+  2026-12-22: exact short strings, and paraphrase by a delegated reader that may not be cited.
+  - **Godazgar, Mutzner & Yasseri (2026): raised to Full text read [v1 PDF read in full, 42 pages
+    with supplement].** URL read: https://arxiv.org/pdf/2611.34322. Reference as on 2026-12-22.
+    Preregistered (https://osf.io/w6xfd; not opened). The 2026-12-22 *(summary)* figures are confirmed.
+    - **Main result:** in mixed groups, players labelled AI earned £0.725 per round and players
+      labelled Human £0.879 (d = 0.44). The model estimate of the gap is £0.150, 95% CI
+      [0.112, 0.188], p < .001 (p. 5). It showed little change over ten rounds (b = −0.004, p = .295).
+    - **Where the gap comes from:** AI-labelled players were included in fewer deals (83.5% against
+      88.2%) and got less when included (£0.873 against £0.996). A descriptive split puts 71% on
+      terms and 29% on exclusion (pp. 5-7, Table S5). In three-player deals the gap was still £0.117
+      [0.073, 0.161] (not preregistered). "Agreement by every player therefore coexisted with unequal
+      payoffs across the two labels" (p. 7).
+    - **Against a simple account:** the exploitation hypothesis was not supported (−0.179 points
+      [−0.386, 0.027], two-sided p = .089). Nor was an advantage for the delegation framing: gaps of
+      £0.160 (agent) and £0.148 (delegation), difference −0.007 [−0.084, 0.069], p = .848.
+      Equivalence was not established either (TOST p = .051), and that test depends on the reference
+      SD chosen (p from .002 to .057, Table S10).
+    - **Limits:** a stylised game, one US Prolific sample, and 2,234 analysed of 3,249 who joined a
+      group. Attrition is reported pooled, so whether dropout varied by label is unknown. There is no
+      correction across the five hypotheses, and some models depart from the preregistration. Of
+      2,227 participants, 204 (9.2%) doubted the labels. One author acknowledges Workday support.
+    - **SET:** unanimous agreement did not mean equal terms, so consent to a deal is not evidence that
+      the deal was fair. The authors say "A safeguard that tracks who participates in decisions can
+      miss disparities in how gains are distributed" (p. 11). On the tension with von Schenk: the
+      paper does not report telling participants who received an AI player's earnings, so the
+      delegation framing may not have made a human beneficiary salient (*hypothesis*).
+  - **Federal Trade Commission (2022): Full text read [PDF read in full, 48 pages with endnotes].**
+    Federal Trade Commission. (2022, September). *Bringing dark patterns to light* [Staff report].
+    https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf
+    - **Definition:** "design practices that trick or manipulate users into making choices they would
+      not otherwise have made and that may cause harm" (p. 2). Appendix A words it differently
+      ("might not otherwise have made", with no harm clause; p. 21). Cite p. 2.
+    - **Consent (p. 14):** "manipulating consumers into agreeing by employing digital dark patterns
+      designed to subvert their autonomy or impair their decision-making does not effectuate express
+      informed consent". Acceptance of general terms containing unrelated information "does not
+      constitute affirmative, unambiguous consent to a particular purchase".
+    - **Exit (pp. 14-15):** cancellation should be "at least as easy to use as the method the
+      consumer used to buy the product or sign up for the service", without save attempts "that
+      impose unreasonable delays". Appendix A lists "Roadblocks to Cancellation", "Immortal Accounts"
+      (p. 22) and "Confirm Shaming" (p. 25).
+    - **Covertness (p. 3):** "Because dark patterns are covert or otherwise deceptive, many consumers
+      don't realize they are being manipulated or misled". This parallels De Freitas's finding that
+      the strongest farewell tactic is the one least noticed.
+    - **Limits:** staff guidance from 2022, not a rule. It does not discuss conversational AI. Its
+      enforcement examples are allegations, and its cancellation advice concerns paid subscriptions,
+      not ending a conversation or a relationship.
+    - **SET:** a ready-made norm, that exit should be as easy as entry. Extending it from
+      subscriptions to synthetic relationships is SET's own step (*hypothesis*).
+  - **EU AI Act, Articles 5(1)(a)-(b) and 50(1): secondary page read, as fragments. The official text
+    was not read** (EUR-Lex returned an empty page). Regulation (EU) 2024/1689. URLs read:
+    https://artificialintelligenceact.eu/article/5/ and https://artificialintelligenceact.eu/article/50/.
+    - Article 5(1)(a) covers a system that "deploys subliminal techniques beyond a person's
+      consciousness or purposefully manipulative or deceptive techniques" *(fragment)*. It also
+      requires material distortion of behaviour, impaired informed decision, and actual or reasonably
+      likely significant harm *(summary)*. Article 5(1)(b) covers exploiting vulnerabilities "due to
+      their age, disability or a specific social or economic situation" *(fragment)*. The page gives
+      2 February 2025 as the date these apply.
+    - Article 50(1): people must be "informed that they are interacting with an AI system", "unless
+      this is obvious from the point of view of a natural person who is reasonably well-informed,
+      observant and circumspect" *(fragments)*. The page gives 2 August 2026 as its date.
+    - **SET:** disclosure of a synthetic party is a duty in the Act. The significant-harm condition
+      may leave ordinary farewell tactics outside 5(1)(a) (*hypothesis*; a legal reading to check).
+  - **Purcell et al. (2025): settled in part.** URL read:
+    https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12765382/fullTextXML, about 79,800 of 105,578
+    characters verbatim, including the full STAR Methods (the PDF returned 403).
+    - **N:** the Summary gives "two preregistered online experiments (N = 1,637)" *(fragment)*. Study 1
+      is 602 + 94 = 696, and 696 + 941 = 1,637. The abstract therefore agrees with 941 for Study 2,
+      and 971 is the outlier (this pad's arithmetic; the paper does not explain it). Report
+      "493 Player As and 448 Player Bs" and not 971.
+    - **Payment and deception:** games paid a bonus of 10 cents a point. In Study 2, "At least one game
+      per participant was incentivized", and "no deception was used" *(fragments)*. The recruitment
+      platform is not named in the text read; it may be in Document S1 (not opened).
+  - **Borthakur, Diep & Plaks (2025): settled as not stated in the text read.** URL read:
+    https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12572205/fullTextXML, in two windows, about
+    119,700 of 177,851 characters verbatim and the rest in summary (the PDF was blocked).
+    - No statement was found on payment, course credit, conversion of points, debriefing, or who
+      received the AI's share. The stakes described are "a split of points ranging from 0 to 100"
+      *(fragment)*. The human proposers were "Research assistants, posing as fellow participants"
+      *(fragment)*. The authors' limitations include the between-subjects design and a young,
+      homogeneous student sample *(summary)*.
+    - **SET:** with points only and no stated beneficiary, the study cannot test payoff ownership. That
+      limits its comparison with von Schenk and with Fu, Hanaki & Wang (*hypothesis*).
+  - **von Schenk, Klockmann & Köbis (2025): Figure 5 values still not read.** The Europe PMC, MPG and
+    SAGE PDFs all returned 403. The XML gives the sample: "total N = 1,198, of which 899 were decision
+    makers" *(fragment)*. Separate values for each treatment appear only in the figure. Cite the
+    ranges recorded on 2026-12-22.
+  - **Imas, Lee & Misra (2025): body still not read.** SSRN returned 403 again. N, effect sizes and
+    whether any human faced an agent remain open.
+  - **New: Xiao, Feng, Deng, Peng & Shen (2026), Full text read [v2 PDF read in full, 31 pages].**
+    Xiao, Q., Feng, Z., Deng, Z., Peng, C., & Shen, H. (2026). *The addictive intimacy of AI:
+    Understanding user disengagement from AI companions and why some relationships with AI become
+    difficult to leave* (arXiv:2609.13487v2) [Preprint]. arXiv.
+    https://doi.org/10.48550/arXiv.2609.13487 (DataCite "findable"). Submitted 2026-09-11; v2
+    2026-12-14. URL read: https://arxiv.org/pdf/2609.13487. Serves SET.
+    - **Design:** content analysis of 2,782 Reddit posts (March 2017 to March 2026; 94% from
+      Character.AI communities), partly coded by GPT-4o (κ = 0.792 against adjudicated labels), and 16
+      interviews with people who had repeatedly tried to leave and returned.
+    - **Findings:** the most common triggers for leaving were platform changes (36.38%), life imbalance
+      (35.95%) and moral alarm (24.44%) (Table 2). The most common strategy was cold-turkey deletion
+      (46.12%; Table 3). Four barriers held people: constant availability, accumulated investment,
+      persistent urges, and product behaviour that works against leaving (pp. 14-16). "recognition was
+      not sufficient for disengagement" (p. 16).
+    - **Design advice:** "build an exit gradient, not a switch" and "keep exit private and consensual"
+      (p. 22). The authors warn that "every offboarding feature is also potentially a retention
+      feature" (p. 23).
+    - **Limits:** the posts are from people announcing that they meant to leave, and the interviewees
+      were chosen for their difficulty, so the study says nothing about how common difficulty is. It is
+      a preprint, and its quotations are lightly paraphrased by the authors.
+    - **SET:** De Freitas shows exit cost added at the farewell. This study describes exit cost built
+      up by the relationship itself. The authors conjecture, without testing it, that "strip a companion
+      of every manipulative feature, and some difficulty of exit should remain" (p. 21). If so, fair
+      exit needs more than a ban on manipulation (*hypothesis*).
+  - **New: Yan (2026), Full text read [v2 PDF read in full, 15 pages].** Yan, T. (2026). *Do
+    user-authored permission policies improve protection against AI agent overreach?*
+    (arXiv:2608.27443v2) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2608.27443 (DataCite
+    "findable"). Submitted 2026-08-27; v2 2026-10-30. URL read: https://arxiv.org/pdf/2608.27443.
+    Serves SET and LFAM.
+    - **Design:** a preregistered between-subjects experiment, 113 analysed. Participants supervised a
+      scripted agent through 18 simulated actions, 7 of them overreach. They approved each action
+      (HITL), let the system decide (AUTO), or wrote rules in advance (POLICY).
+    - **Results:** overreach was blocked 59.6% of the time under HITL, 53.9% under AUTO and 39.6% under
+      POLICY (Table 3). POLICY against HITL: −20.1 points [−32.1, −8.1]. POLICY against AUTO: −14.5
+      [−25.8, −3.2], not reliable after correction (Holm p = .0679). Most rules said "ask" (114 of
+      140), and 133 of the 148 overreach actions that ran under POLICY had been approved by the person.
+      Reported control was high in all three: "Feeling in control therefore did not mean that the
+      system provided stronger protection" (p. 10).
+    - **Limits:** one scripted day with no real consequences, small groups (34, 44 and 35), and a
+      POLICY-only top-up after randomisation. The preregistered H1a and H2 were not supported. The
+      approval analysis is exploratory. The paper states there was no ethics board review.
+    - **SET:** consent given in advance and consent at the moment can come apart. Of 56 overreach
+      actions a person had said "never" to and was then asked about, 24 were approved (p. 13). A
+      recorded approval may be valid in form and still protect little (*hypothesis*).
+    - **LFAM:** evidence against relying on human approval prompts as the main guard on agents, which
+      favours enforced limits (*hypothesis*; the study did not test leases or fencing).
+  - **New: Wheeler et al. (2026), Abstract read only (delegated reader).** Wheeler, S., Rammouz, V.,
+    Qian, Y., Liu, Z., Wei, M., Rios, A., He, T., & Zhou, K. (2026). *What to delegate, what to preserve:
+    Human preferences for agentic AI across everyday life and work* (arXiv:2611.09730) [Preprint].
+    arXiv. https://doi.org/10.48550/arXiv.2611.09730 (DataCite "findable"). Submitted 2026-11-06. URL
+    read: https://arxiv.org/abs/2611.09730. Serves SET and LFAM.
+    - *(summary)* A survey of 289 US adults with AI experience, on 45 use cases. Trust and expected
+      savings went with wanting more automation, and concern for personal fulfilment with wanting
+      less. Open answers favoured bounded autonomy with human oversight.
+    - **SET:** what people say they would delegate. Yan suggests that stated limits may not hold at the
+      moment of approval (*hypothesis*).
+  - **New: Kumar, Eilender & Anderson (2026), Abstract read only (delegated reader).** Kumar, H.,
+    Eilender, G., & Anderson, A. (2026). *Social priors: Descriptions of AI users shape how language
+    models trust and cooperate* (arXiv:2610.16946) [Preprint]. arXiv.
+    https://doi.org/10.48550/arXiv.2610.16946 (DataCite "findable"). Submitted 2026-10-12. URL read:
+    https://arxiv.org/abs/2610.16946. Serves SET.
+    - *(summary)* Qwen3-32B was fine-tuned on synthetic texts that gave AI users different motives.
+      Models trained on antisocial descriptions expected less reciprocity and sent less in trust games.
+      Shifts appeared when such text was 1% of training tokens.
+    - **SET:** the synthetic side's expectations of people can be set by whoever trains it, so its
+      "reciprocity" may partly be the operator's choice (*hypothesis*; one model).
+  - Taken together (*hypothesis*): agreement is weak evidence of fair exchange on its own. Labelled
+    parties agreed to worse terms (Godazgar), people approved actions they had ruled out (Yan), and the
+    FTC staff do not count manipulated agreement as informed consent. Exit has two costs, one the
+    operator adds at the farewell (De Freitas) and one the relationship accumulates (Xiao).
+
 - 2026-12-22. **The De Freitas 43% settled from both PDFs; Chang's Study 4 read in full; von
   Schenk's reciprocity paragraph quoted at last; Purcell's Methods and limitations read; the Imas,
   Lee & Misra abstract read; the FTC companion order read in full; four new sources on the AI label,
@@ -132,7 +296,8 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
       then chose how many of 10 points to send. Study 1: "602 Player As (representative of U.S.
       demographics) and 94 Player Bs (non-representative)". Study 2: "493 Player As and 448 Player
       Bs". **Discrepancy:** another fragment gives Study 2's N as 971, against 941 by addition. No
-      recruitment platform was found in the text read.
+      recruitment platform was found in the text read. (**2026-12-23:** the abstract's total of 1,637
+      agrees with 941.)
     - **Disclosure conditions (fragments):** in the non-disclosed condition, "Player As were
       informed that Player B might have used an AI tool but were not told whether AI was actually
       used"; in the disclosed conditions, they were told that B could, or could not, use AI.
@@ -1943,20 +2108,53 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2026-12-23. **Leads to open next (SET first).** Routes: arXiv and ftc.gov PDFs save and can be read
+  whole (read them without a page range; page ranges need a missing tool). Europe PMC, MPG, SAGE and
+  SSRN PDFs return 403, and nature.com redirects to a login. For Europe PMC articles, use the
+  fullTextXML address and ask for later character offsets.
+  - Zhou, J., Corbett, F., Byun, J., Porat, T., & van Zalk, N. (2026). A systematic review and
+    meta-analysis of psychological and behavioural responses in human-agent vs. human-human
+    interactions. *Communications Psychology, 4*(1), Article 102.
+    https://doi.org/10.1038/s44271-026-00466-z (DOI confirmed in Crossref; article number from
+    Godazgar's reference list). **Abstract read only (delegated reader).** *(summary)* 162 studies,
+    468 effect sizes: less prosocial behaviour and moral engagement toward agents, but trust and task
+    performance generally comparable. **Read first:** it may set the base rate for SET's reciprocity
+    claims.
+  - Wang, Z., Song, R., Shen, C., Yin, S., Song, Z., Battu, B., Shi, L., Jia, D., Rahwan, T., & Hu, S.
+    (2026). LLM agents overcome the machine penalty when acting fairly but not when acting selfishly
+    or altruistically. *National Science Review, 13*(9), Article nwag223.
+    https://doi.org/10.1093/nsr/nwag223 (DOI confirmed in Crossref). **Abstract read only (delegated
+    reader).** *(summary)* 1,152 participants; only fair agents drew cooperation at human-human rates.
+  - Niszczota & Antoniou (2026), *Journal of Experimental Social Psychology, 127*, 104991
+    (10.1016/j.jesp.2026.104991), on norms for LLMs acting on one's behalf; and Ozkes, Hanaki,
+    Vanderelst & Willems (2024), *Economics Letters, 244*, 111979 (10.1016/j.econlet.2024.111979).
+    Both Unchecked leads from Godazgar's reference list.
+  - Wheeler et al. (2026) and Kumar et al. (2026): the bodies, from the arXiv PDFs.
+  - EU AI Act, Articles 5 and 50: the official text and the recitals on manipulation.
+  - von Schenk et al. (2025): the Figure 5 values. Imas, Lee & Misra (2025): the body. Purcell et al.
+    (2025): the platform, from Document S1.
+  - Chang et al. (2026): volume, issue and pages. Troy et al. (2026): what counterparts were told
+    about facing an agent. Neither was tried on 2026-12-23.
 - 2026-12-22. **Leads to open next (SET first).** A new route works without approval: the fetch tool
   saves PDFs locally and they can then be read in full as documents (done for De Freitas v1). Use it
   first for any PDF lead.
   - von Schenk et al. (2025): the Figure 5 values and the full sentences, from the PMC PDF or the
     MPG repository copy (https://hdl.handle.net/21.11116/0000-0010-950A-B) through the save-and-read
     route.
-  - Purcell et al. (2025): Study 2's N (971 against 941) and the platform, from the PDF.
+    **Tried 2026-12-23:** all three PDF routes returned 403; carried forward.
+  - ~~Purcell et al. (2025): Study 2's N (971 against 941) and the platform, from the PDF.~~
+    **Settled in part 2026-12-23:** the abstract's total agrees with 941; the platform is not named in
+    the text read.
   - Imas, Lee & Misra (2025): the paper body (N, effect sizes, whether any human faced an agent).
-  - Godazgar et al. (2026): the arXiv PDF, to read the payoff results verbatim.
-  - Borthakur et al. (2025): whether a human received the AI's share, and the payment, from the
-    Scientific Reports PDF.
-  - Federal Trade Commission. (2022). *Bringing dark patterns to light* [Staff report], cited by De
+    **Tried 2026-12-23:** SSRN 403; carried forward.
+  - ~~Godazgar et al. (2026): the arXiv PDF, to read the payoff results verbatim.~~ **Settled
+    2026-12-23:** PDF read in full.
+  - ~~Borthakur et al. (2025): whether a human received the AI's share, and the payment, from the
+    Scientific Reports PDF.~~ **Settled 2026-12-23:** neither is stated in the text read.
+  - ~~Federal Trade Commission. (2022). *Bringing dark patterns to light* [Staff report], cited by De
     Freitas (p. 43): the definitions, for SET's exit chapter. Also the EU AI Act's Article 5(1)(a)
-    on manipulative techniques.
+    on manipulative techniques.~~ **Settled 2026-12-23:** FTC report read in full. The AI Act was read
+    on a secondary page only; the official text is carried forward.
   - Chang et al. (2026): volume, issue and pages once the print issue appears.
   - Troy et al. (2026): what counterparts were told about facing an agent (carried forward).
 - 2026-12-21. **Leads to open next (SET first).** PMC now serves a reCAPTCHA page to the fetch tool,
