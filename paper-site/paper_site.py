@@ -18,6 +18,8 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.error
+import urllib.request
 import zipfile
 from collections import defaultdict
 from pathlib import Path
@@ -282,6 +284,7 @@ class Manuscript:
         self.number_headings()
         self.collect_references()
         self.link_text()
+        self.blocks = unlink_private(self.blocks, {})
 
     # figures: copy only what a chapter shows, and only from the figure folders
     def take(self, blocks, src):
@@ -550,6 +553,30 @@ def link_arxiv(inlines):
         return inlines
     return link_spans(inlines, lambda t: [(m.start(), m.end(), f"https://arxiv.org/abs/{m[1]}", "uri")
                                           for m in re.finditer(r"arXiv:(\d{4}\.\d{4,5})(v\d+)?", t)])
+
+
+def unlink_private(node, known):
+    """A GitHub repo a reader can't open (it answers 404) is named, not linked."""
+    if isinstance(node, list):
+        out = []
+        for n in node:
+            m = re.match(r"https://github\.com/[\w.-]+/[\w-]+(?:\.[\w-]+)*", n["c"][2][0]) if isinstance(n, dict) and n.get("t") == "Link" else None
+            if m and m[0] not in known:
+                try:
+                    request = urllib.request.Request(m[0], method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+                    urllib.request.urlopen(request, timeout=15).close()
+                    known[m[0]] = True
+                except urllib.error.HTTPError as e:
+                    known[m[0]] = e.code != 404
+                except OSError:
+                    known[m[0]] = True
+                if not known[m[0]]:
+                    print(f"named without a link, readers can't open it: {m[0]}")
+            out += n["c"][1] if m and not known[m[0]] else [unlink_private(n, known)]
+        return out
+    if isinstance(node, dict) and "c" in node:
+        node["c"] = unlink_private(node["c"], known)
+    return node
 
 
 def rows_of(table):

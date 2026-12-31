@@ -22,6 +22,7 @@ track nobody.
 - **PDF:** typeset by Typst in New Computer Modern. It is not the PDF in `exports/`, which MindAttic.Export makes.
 - **Links in the text:** "(Author, 2020)" links to its reference only when exactly one entry matches; "Section 3.5" links
   only when it can't mean another work's section. Anything doubtful stays plain text.
+  A GitHub repo that answers 404 at build time (a private one) is named without a link.
 - **A leading `# Title` heading** in the first chapter, with what stands under it, is left out: the title page carries it.
 
 ## Adopt it
