@@ -16,8 +16,8 @@ This toolkit holds them once.
 ## Scope
 
 In scope: the scripts and the template files; the conventions they encode, written down here.
-Out of scope: rendering (MindAttic.Export owns it), the Pages build (MindAttic.Agency's
-`docs-pages.yml` owns it), figures (SET's `scripts/figures/` stays SET-specific), and any
+Out of scope: rendering (MindAttic.Export owns it), this repo's brochure page (MindAttic.Agency
+owns it; the papers' own sites are built by `paper-site/`, see `docs/paper-site.md`), figures (SET's `scripts/figures/` stays SET-specific), and any
 manuscript text. Migrating SET changes no chapter, note, ledger or export.
 
 ## Layout
@@ -181,9 +181,8 @@ A stated count gives both figures, says what each includes, and is dated ("Count
 
 ### Pages
 
-The git root carries the thin `docs.yml` caller of MindAttic.Agency's reusable `docs-pages.yml`
-(HOUSE-LAW-14): `README.md` is the home page and `docs/` holds the articles, including the
-manuscript's own published `.md`.
+The git root carries the thin `docs.yml` caller of this repo's reusable `paper-pages.yml`, which
+builds the paper's web edition from `chapters/` and publishes nothing else (`docs/paper-site.md`).
 
 ## Projects using it
 

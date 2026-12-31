@@ -39,6 +39,7 @@ Adding a citation means adding the reference entry, its ledger level and its res
 - **Export.** `Export-Manuscript.ps1` renders the chapters through the MindAttic.Export library into a versioned bundle `<fileBaseName> V<N>.*` with `description.txt` and `keywords.txt`, archiving the previous bundle into `Archives\v<N>\`.
 - **Publish.** `Publish-Exports.ps1` (or `export.ps1 -Publish`) copies the newest PDF, Word and Markdown into the project's `exports\` folder under the work's title, and the Markdown into the Pages article.
 - **Word count.** `Measure-Words.ps1` prints a per-file table plus body and total counts, after removing math, code, comments and link targets. It never writes into the manuscript.
+- **Web edition.** `paper-site/` turns a manuscript into a static site: an article page with abstract, record, citations and downloads, the whole text as one readable page, and a typeset PDF. See [paper-site.md](paper-site.md).
 - **Whole repo or subfolder.** A project can be a repo of its own or a folder inside a larger repo.
 
 ## Quick start
@@ -94,6 +95,9 @@ scripts/
   Publish-Exports.ps1        copy the newest bundle into exports/ and the Pages article
   Measure-Words.ps1          the word-count rule
   New-AcademicProject.ps1    scaffold a manuscript from template/
+paper-site/                  the web edition's generator (Python, Pandoc, Typst)
+.github/workflows/
+  paper-pages.yml            the reusable workflow that publishes it to GitHub Pages
 template/                    files a new manuscript starts from
 ```
 
@@ -106,10 +110,12 @@ template/                    files a new manuscript starts from
 
 - Windows PowerShell only; the scripts use Windows paths.
 - Rendering needs the MindAttic.Export library and the .NET SDK; Dissertation.Tools does not render on its own.
-- The Pages workflow in the template calls a reusable workflow in `mindattic/MindAttic.Agency`; replace it if you publish elsewhere.
+- The web edition's PDF, Word and ePub are typeset separately from MindAttic.Export's; both come from the same chapters.
 - The ledger is a convention, not a checker: nothing verifies that a source was read at the level recorded.
 
 ## Documentation
+
+- [paper-site.md](paper-site.md): the web edition, how a repo adopts it, and how to get a DOI.
 
 - [DESIGN.md](../DESIGN.md): the project contract and every convention in full (exports, verification levels, the ledger appendix, `references/`, word counts, Pages).
 

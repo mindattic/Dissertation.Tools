@@ -26,10 +26,10 @@ use through submission, with a Pages article that links its downloadable PDF and
 - A Pages Download line, current docs, a CHANGELOG and the v1.0.0 tag.
 
 ### 2.2 Never in the product
-- Rendering: MindAttic.Export owns it, figures included.
-- The Pages build: MindAttic.Agency's shared workflows own it.
+- Rendering the `exports/` bundle: MindAttic.Export owns it, figures included.
+- This repo's own brochure page: MindAttic.Agency's shared workflows own it.
 - An automatic checker for ledger levels; the ledger stays a convention.
-- Cross-platform (non-Windows PowerShell) support.
+- Cross-platform (non-Windows PowerShell) support for the export scripts.
 - Figure generation; SET's `scripts/figures/` stays SET-specific.
 - Open-ended bughunts (DT-T3, closed wont-do).
 
@@ -63,6 +63,13 @@ Status is **built** (closed ticket, with evidence) or **MS-54** (the active mile
   `scripts\export.ps1 -Publish` runs in Dissertation.SyntheticExchangeTheory, then its Pages Markdown carries the
   Download line. (Code written, uncommitted, in `scripts/Academic.Common.ps1` and `scripts/Publish-Exports.ps1`.)
 
+#### F2.2 Papers readable and downloadable online — DT-T36 — built
+- **S2.2.1 The paper's web edition.** As a reader, I want each dissertation's whole text on GitHub Pages in the manner of a
+  repository article, with a typeset PDF, Word, ePub, Markdown and ready citations, so that I can read, download and cite
+  it. Acceptance: a push to a paper repo's main publishes the site; it names the work a preprint that is not peer reviewed;
+  a DOI appears only when `academic.json` has a registered one; a private repo's site carries only the paper. Evidence:
+  `paper-site/`, `.github/workflows/paper-pages.yml`, `docs/paper-site.md`.
+
 ### E3. Polish and release 1.0 — DT-T5 — MS-54 (polish and release, priority 800)
 #### F3.1 Documentation names what exists — DT-T7 — MS-54 (890)
 - **S3.1.1 Fix stale names in docs** — DT-T9. `docs/overview.md` and DESIGN.md name the Dissertation.* repos and
@@ -79,7 +86,8 @@ Open tickets filed after the last spec pass, listed under their parent until the
   - DT-T24 (task) Subtree-merge the dissertations
 
 ## 5. Non-functional requirements
-- Windows PowerShell 5.1, no other tooling.
+- Windows PowerShell 5.1, no other tooling, for the export scripts; Python (standard library), Pandoc and Typst for the
+  web edition, which runs in GitHub Actions.
 - `DISSERTATION_TOOLS_HOME` locates the toolkit (else the sibling folder); `DISSERTATION_TOOLS_DRYRUN` prints what
   would run.
 - No credential in any file.
@@ -100,3 +108,4 @@ Open tickets filed after the last spec pass, listed under their parent until the
 | 2026-11-30 | Specification written from DESIGN, overview, RELEASE, scripts and the ticket history; built history filed as DT-T14..T22, DT-T12/T13 reused as stories; DT-T9 retargeted from README to docs/overview.md | MAT-T377 |
 | 2026-11-30 | MAT-T462 single-source pass: 3 renamed (Docs and 1.0 is now Polish and release 1.0; Docs match the repos is its documentation feature), 0 buckets, 2 requires added; place in the ecosystem and platform owners named | MAT-T467 |
 | 2026-11-30 | MAT-T478 spec drift repaired: 2 open tickets filed after the spec listed in section 4 | MAT-T478 |
+| 2026-12-30 | F2.2 web edition added at the owner's request; the paper sites' build moves here from MindAttic.Agency, whose workflows public repos can't call | DT-T36 |

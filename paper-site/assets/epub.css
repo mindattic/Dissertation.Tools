@@ -1,0 +1,11 @@
+body { line-height: 1.4; }
+h1, h2, h3, h4 { text-align: left; line-height: 1.25; }
+table { border-collapse: collapse; font-size: .85em; margin: 1em 0; border-top: 1.5px solid; border-bottom: 1.5px solid; }
+th { border-bottom: 1px solid; }
+th, td { text-align: left; vertical-align: top; padding: .25em .5em; }
+caption { text-align: left; padding-bottom: .4em; }
+.reference { margin-left: 1.5em; text-indent: -1.5em; }
+.reference p, .reference { margin-top: 0; margin-bottom: .5em; }
+.figure { margin: 1.5em 0; font-size: .9em; }
+.figure img { max-width: 100%; }
+a { color: inherit; }

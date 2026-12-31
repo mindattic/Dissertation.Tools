@@ -1,0 +1,79 @@
+# Builds a dissertation's web edition (landing page, full text, PDF, Word, ePub, Markdown) and publishes it to
+# the calling repo's GitHub Pages. Callers: template/.github/workflows/docs.yml. How it works: docs/paper-site.md
+name: paper-pages
+
+on:
+  workflow_call:
+    inputs:
+      project:
+        description: Folder that holds academic.json, relative to the repo root
+        type: string
+        default: "."
+      tools-ref:
+        description: Branch, tag or commit of Dissertation.Tools to build with
+        type: string
+        default: main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+env:
+  PANDOC_VERSION: "3.15"
+  PANDOC_SHA256: b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac
+  TYPST_VERSION: "0.15.1"
+  TYPST_SHA256: a6d077d0a95eed5a2eba715b2dae06be954f624ccbf85758a03f389ded33118c
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: The paper, with its history (the date comes from it)
+        uses: actions/checkout@v7
+        with:
+          path: paper
+          fetch-depth: 0
+          filter: blob:none
+      - name: Dissertation.Tools
+        uses: actions/checkout@v7
+        with:
+          repository: mindattic/Dissertation.Tools
+          ref: ${{ inputs.tools-ref }}
+          path: tools
+          sparse-checkout: paper-site
+      - name: Pandoc and Typst
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin" && cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o pandoc.tgz "https://github.com/jgm/pandoc/releases/download/$PANDOC_VERSION/pandoc-$PANDOC_VERSION-linux-amd64.tar.gz"
+          curl -fsSL --retry 3 -o typst.txz "https://github.com/typst/typst/releases/download/v$TYPST_VERSION/typst-x86_64-unknown-linux-musl.tar.xz"
+          echo "$PANDOC_SHA256  pandoc.tgz" | sha256sum -c
+          echo "$TYPST_SHA256  typst.txz" | sha256sum -c
+          tar xzf pandoc.tgz && cp "pandoc-$PANDOC_VERSION/bin/pandoc" bin/
+          tar xJf typst.txz && cp typst-x86_64-unknown-linux-musl/typst bin/
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Build the site
+        env:
+          PROJECT: ${{ inputs.project }}
+          # a private repo's site never links to the repo
+          SOURCE: ${{ github.event.repository.private == false && '--public-source' || '' }}
+        run: python3 tools/paper-site/paper_site.py --repo "paper/$PROJECT" --out site $SOURCE
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

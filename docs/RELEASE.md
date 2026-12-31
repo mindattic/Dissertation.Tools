@@ -38,8 +38,8 @@ Each line is also a `tickets milestone check` (build | exists | harness | signof
 ## 5. Out of scope (not before this milestone)
 Ideas and systems deliberately left out. A new request that lands here is filed `proposed`, never approved
 automatically.
-- Rendering (MindAttic.Export owns it, including figures: M.EXPT-T32) and the Pages build (MindAttic.Agency's
-  `docs-pages.yml`).
+- Rendering (MindAttic.Export owns it, including figures: M.EXPT-T32) and this repo's brochure page
+  (MindAttic.Agency). The papers' own sites are built here (DT-T36).
 - A checker that verifies ledger levels automatically; the ledger stays a convention.
 - Cross-platform (non-Windows PowerShell) support.
 - Figure generation; SET's `scripts/figures/` stays SET-specific.
