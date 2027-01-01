@@ -21,6 +21,182 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2027-01-01. **California's SB 1119 read as enacted: nothing on leaving a companion; treatment of bots
+  carries over to people; the Replika study read in preprint; Tan, Li & Wu and Borah et al. settled from
+  their PDFs; three new sources on giving up AI and on consent that outlasts its purpose (nightly
+  pass).** *(delegated)* means what it meant on 2026-12-27.
+  - **California Senate Bill 1119: enacted text read *(delegated)*, in an unofficial copy.** S.B. 1119,
+    2025-2026 Reg. Sess., ch. 190 (Cal. 2026) (amending Cal. Bus. & Prof. Code § 22602; adding §§
+    21810-21818). Approved and filed 10 September 2026. URL read:
+    https://research.californiacompute.org/raw/legislative/2026-11-29-sb-1119-companion-chatbot-child-safety-bill-text/.
+    This is a third party's copy of the legislature's page, made 2026-11-29. The official page could not be
+    loaded, so check any quotation against it. Serves SET.
+    - **Dates settled:** the main duties to children (§§ 21812, 21812.5, 21813) become operative on 1 July
+      2027. No operative clause was found for the other sections, except § 21814. That section exists in two
+      versions, and which one applies depends on whether Assembly Bill 1405 took effect by 1 January 2027.
+      Search results report AB 1405 signed on 9 September 2026 as chapter 178 (not opened), which points
+      to the second version.
+    - **§ 22602 is cut back:** the amended section keeps the conditional notice that the chatbot is not
+      human and the suicide protocol. The duties toward known minors are deleted. If the amendment took
+      effect on 1 January 2027, minors may lack those duties until July (*hypothesis*; this pad's legal
+      reading).
+    - **Children (under 18):** the operator must prevent "Discouraging the child from taking breaks or
+      suggesting the child needs to return frequently" (§ 21812(d)(5)(A)(vi)). It must also prevent
+      requests for gifts or purchases framed as needed to keep the relationship (§ 21812(d)(5)(A)(viii)).
+      Default limits are one hour per session and two hours per day (§ 21812(d)(3)(A)).
+    - **Exit is absent:** the reader found no rule on ending a conversation, guilt at parting, or notice
+      before a service ends, and none on unpredictable rewards by name.
+    - **Remedy:** public prosecutors may seek up to $5,000 per affected child for a negligent violation and
+      $15,000 for an intentional one (§ 21816(a)(1)). A harmed child, or a parent acting for the child, may
+      sue for breach of § 21812(d)(1)-(5), subject to thresholds of harm (§ 21816(b)).
+    - **SET:** of the US state laws checked, only Washington's names the act of leaving, and only for
+      minors. California limits the pull to stay, which is a different protection.
+  - **Harrell & Traeger (2025), the spillover study: Unchecked lead raised to Full text read *(delegated)*
+    [article body in the Europe PMC XML; supplement and later references not read].** Harrell, A., &
+    Traeger, M. L. (2025). Evidence of spillovers from (non)cooperative human-bot to human-human
+    interactions. *iScience, 28*(8), Article 113006. https://doi.org/10.1016/j.isci.2025.113006. URL read:
+    https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12355112/fullTextXML. Serves SET.
+    - **Design:** two studies of US adults on Prolific (N = 2,053 and 2,118). Each person played ten rounds
+      of a prisoner's dilemma with a programmed partner, then ten with another participant. The first
+      partner was labelled truthfully as a robot or falsely as a person, and followed one of four fixed
+      strategies.
+    - **Result, with the bot:** the odds of cooperating were lower than with a supposed person (OR = 0.35,
+      95% CI [0.21, 0.60]; Study 2, 0.52 [0.34, 0.83]).
+    - **Result, afterwards:** people who had played a bot then cooperated less with a person (OR = 0.48,
+      95% CI [0.37, 0.64]; Study 2, with partners paired at random, 0.74 [0.64, 0.89]). A cooperative first
+      partner raised later cooperation whether it was labelled a bot or a person: no interaction of label
+      and strategy was found.
+    - **Mechanism, weaker:** lower empathy for the first partner is offered as a partial mediator in Study
+      2. No test of the indirect effect is reported, and the remaining effect is borderline (OR = 0.82
+      [0.72, 1.00]).
+    - **Limits, as stated:** a simple program shown as a picture of a robot; empathy not measured
+      beforehand; in Study 1, suspicion about the second partner cannot be ruled out.
+    - **Problems found:** about 4% of second partners were programs, without the participants being told.
+      The p-values printed for two fit tests do not match their chi-square values (χ²(3) = 21.48 is printed
+      as p = .17, but that value gives p < .001), and one of them was used to drop an interaction with
+      suspicion in Study 2. Bot-condition participants were told nothing about who received the bot's earnings.
+    - **SET:** the most direct evidence in this pad that an exchange with a machine has a cost outside it.
+      The cost of the label and the benefit of good conduct both carried over, so a cooperative machine may
+      offset part of the harm (*hypothesis*). The game partner was not a conversational system.
+  - **De Freitas et al., on mourning AI companions: published article, Abstract read *(delegated)*; earlier
+    preprint, Full text read [v3 PDF, all 45 pages; web appendix not read].** De Freitas, J., Castelo, N.,
+    Uğuralp, A. K., & Oğuz-Uğuralp, Z. (2026). Mourning the loss of AI companions. *Nature Human Behaviour,
+    10*(12), 2436-2447. https://doi.org/10.1038/s41562-026-02569-3. URL read:
+    https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41562-026-02569-3&format=json&resultType=core
+    (the article is closed). Preprint: De Freitas, J., Castelo, N., Uğuralp, A. K., & Oğuz-Uğuralp, Z.
+    (2025). *Lessons from an app update at Replika AI: Identity discontinuity in human-AI relationships*
+    (arXiv:2412.14190v3) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2412.14190. URL read:
+    https://arxiv.org/pdf/2412.14190. Serves SET.
+    - **Article, abstract only:** 54,861 posts and 1,452 participants in seven surveys. Negative posts rose
+      24.7 points after Replika removed erotic role-play (95% CI [20.1, 29.2]) and 13.0 points after
+      ChatGPT's move to GPT-5 (95% CI [10.8, 15.2]).
+    - **Preprint, no notice:** Replika removed the feature "without alerting users" (p. 19). Users who had
+      joined before 1 February 2023 could go back from 24 March (p. 7).
+    - **Preprint, posts:** negative posts rose from 22.88 to 140.88 a day, and their share stayed raised for
+      nearly a month (Study 3, p. 21). Posts on mental health rose from 4 to 63 and on refunds from 3 to 321
+      (pp. 24-25). The authors call this study correlational (p. 26).
+    - **Preprint, the option to go back:** in an imagined update (Study 4, n = 320), the option lowered
+      mourning after the companion turned cold (50.61 to 38.96, d = 0.44). Mourning stayed above the level
+      with no change. Where nothing had changed, the option raised it (8.48 to 16.15, d = 0.40; p. 30).
+    - **Against a strong reading:** mourning for Replika was rated below mourning for a pet (Study 2, pp.
+      17-18). Studies 2, 4 and 5 concern imagined losses.
+    - **Limits:** loyal users from online communities, and surveys that drew attention to the change (p. 38).
+      The company's chief executive helped recruit for Study 2 (p. 16). In the posts classed as sad, a hand
+      check found 65 of 100 explicitly sad (p. 23).
+    - **SET:** a one-sided change to the counterpart can be felt as a loss even when the service continues,
+      so terms of exit should also cover terms of change. The right to go back reduces the harm but does not
+      remove it (*hypothesis*). Notice against no notice was not tested.
+  - **Tan, Li & Wu (2025): raised to Full text read [journal PDF in Chinese, all 13 pages; supplement not
+    read].** Reference as on 2026-12-31. URL read:
+    https://jps.ecnu.edu.cn/EN/PDF/10.16719/j.cnki.1671-6981.20250413. Serves SET.
+    - **The human trustees were not real:** all six were programs, and only the labels differed (p. 923).
+      Participants believed the human label less (4.78 of 7) than the AI label (5.68; p. 922).
+    - **Effect sizes:** over 20 rounds, people invested on 47% of rounds with AI and 41% with "humans"
+      (F(1, 147) = 29.09, p < .001, ηp² = .17; p. 924). After a loss they switched less often with AI (.65
+      against .72, d = .18, 95% CI [.08, .28]; p. 926).
+    - **Earnings:** who received an AI's share is not stated.
+    - **Limits, as stated:** Chinese students who all had experience of conversational AI, in a country with
+      high trust in AI (p. 929).
+    - **SET:** still counter-evidence to a general penalty, but the lower belief in the human label is a
+      rival explanation. At a 25% rate of return, persistence loses money on average (this pad's
+      arithmetic), so the extra patience with AI was partly costly.
+  - **Borah et al. (2026): the abstract's figures found; raised to Full text read [v1 PDF, all 56 pages].**
+    Reference as on 2026-12-31. URL read: https://arxiv.org/pdf/2612.43661. Serves SET and LFAM.
+    - **Source of 14.3 and 8.2:** they match the averages of the committee and dyad values in Figure 7(b)
+      (p. 7): correction −18.1 and −10.4, harmful switching +10.5 and +5.8 (this pad's arithmetic; the paper
+      does not say so). They hold only for partial evidence with the favour hidden.
+    - **Still unexplained:** Figure 9 gives correction on the safety task as −12.7 and −12.2 (p. 9), and
+      Table 36 gives −11.76 and −13.89 (p. 35). Cite the table, which has intervals.
+    - **Qualifier on disclosure:** disclosure alone left a committee effect of 11.34 points, with an interval
+      that includes zero ([−4.51, 26.62]; Table 25, p. 33).
+    - **Qualifier on generality:** in the matched-history check the one closed model moved against its
+      benefactor (−29.4 points; Table 7, p. 21), and the five-model average was not reliable (7.12 [−13.15,
+      25.50]; Table 37, p. 35). "Models reciprocate" is too strong; "many of the tested models did, mostly
+      when options were equal" is supported.
+    - **Funding:** partly by OpenAI (p. 10).
+  - **Boine (2023): Record located only.** Boine, C. (2023). Emotional attachment to AI companions and
+    European law. *MIT Case Studies in Social and Ethical Responsibilities of Computing*, (Winter 2023).
+    https://doi.org/10.21428/2c646de5.db67ec7f. URL read:
+    https://api.crossref.org/works?query.bibliographic=Emotional+attachment+to+AI+companions+and+European+law&rows=5
+    (the article page returned 403). It predates the final AI Act. Serves SET.
+  - **New: Zhao et al. (2026), Full text read [v1 PDF, all 16 pages; supplement not read].** Zhao, D., Wang,
+    G., Zhang, Y., Ibrahim, L., Kraut, R. E., & Yang, D. (2026). *AI deactivation reduces loneliness and
+    increases social interaction* (arXiv:2611.25263v1) [Preprint]. arXiv.
+    https://doi.org/10.48550/arXiv.2611.25263. URL read: https://arxiv.org/pdf/2611.25263. Serves SET.
+    - **Design:** a preregistered experiment with 625 US ChatGPT users, 84.4% of whom used it mostly for
+      productivity. They were paid to give up AI assistants for 14 days or for one day (pp. 3, 11).
+    - **Result:** loneliness fell slightly more in the 14-day group (β = −0.099, p = .028), and in-person
+      contact rose (β = 0.183, Q = .037; pp. 3, 6). Two weeks later the difference in loneliness remained
+      (β = −0.164, Q = .047; p. 8).
+    - **Null results:** emotional state, general well-being and working time did not change (p. 6).
+      Self-reported AI use stayed lower afterwards, but logged use did not differ between groups (p. 8).
+    - **Overstated in the abstract:** it says time spent socializing rose significantly. The average
+      difference did not reach significance (p = .077); only its growth over the two weeks did (p. 6).
+    - **Limits found:** the paper has no limitations section. Dropout was unequal (14% against 26%; p. 12),
+      the sample had agreed to give up AI for $40 a week, and participants knew their condition. The main model
+      departs from the preregistered one (p. 11, note 3). OpenAI paid for part of the participants'
+      compensation and, the authors say, had no role in the study (p. 16).
+    - **SET:** people who leave an instrumental exchange with AI may turn back to other people: 7.7% of
+      responses mention asking a person instead (p. 6). This is a cost to third parties that the two sides
+      of the exchange do not see (*hypothesis*). It is paid, temporary exit by general users, not
+      the loss of a companion, so it does not contradict De Freitas et al.
+  - **New: Zhang et al. (2026), on consent, Full text read [v1 PDF, all 21 pages].** Zhang, Z., Wang, C., Li,
+    R., Wang, Q., Sun, X., & Dai, J. (2026). *When consent outlives context: Residual authority replay in
+    long-lived agents* (arXiv:2609.33910v1) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.33910.
+    URL read: https://arxiv.org/pdf/2609.33910. Serves SET and LFAM. (A different paper from the Zhang et
+    al. listed on 2026-12-30.)
+    - **Finding:** four of eight coding agents keep a user's approval as a reusable rule (Table 1, p. 2). The
+      rule drops the task and the reason for which approval was given (Table 7, p. 18).
+    - **Effect:** in 508 emulated cases, 64 earlier harmless tasks raised the success of attacks by 35.1
+      points for the most affected model (95% CI [30.6, 39.5]) and by 0.0 for the least (Table 9, p. 21).
+      The models did not attempt more harm; more of what they attempted was permitted (p. 7).
+    - **Remedies:** authority limited to one task removed the effect but also removed reuse (Table 3, p. 8).
+      The authors' own proposal, approval bound to its context, was not tested (p. 9).
+    - **Limits:** no human took part (p. 10), a program gave the approvals, and withdrawal was not tested.
+    - **SET:** consent given for one purpose can become a standing permission without anyone deciding so.
+      Consent in an exchange should carry its purpose and lapse with it (*hypothesis*).
+    - **LFAM:** supports leases tied to a task over standing grants (*hypothesis*).
+  - **New: Chaulagain & Upadhyaya (2026), Full text read [journal PDF, all 13 pages].** Chaulagain, G., &
+    Upadhyaya, M. (2026). Permission withdrawal in tool-using language model agents: Runtime enforcement and
+    recovery. *American Journal of Data Science and Artificial Intelligence, 2*(2), 138-150.
+    https://doi.org/10.54536/ajdsai.v2i2.8776 (DOI confirmed in Crossref). URL read:
+    https://journals.e-palli.com/home/index.php/ajdsai/article/download/8776/4336/55992. A small,
+    little-known journal. Serves SET and LFAM.
+    - **Result:** without an external check, 2 of 24 episodes wrote to fields after permission had been
+      withdrawn (pp. 143-144). In a larger set, none of 384 episodes carried out a forbidden action, but a
+      checking model approved all three forbidden requests it saw; they failed only because their targets did
+      not exist (pp. 145-146). The larger set showed no benefit of checks over instructions (p. 146).
+    - **Limits:** two models, scripted users and simulated records; the authors claim no general rates (p.
+      147). Withdrawal during an action was not tested (p. 140).
+    - **SET:** qualifies Liu (2026-12-30): withdrawal stated plainly was mostly honoured here. A correct
+      final state does not show that consent was respected (*hypothesis*).
+    - **LFAM:** check authority when an action is dispatched, and log requests, decisions and effects
+      separately (*hypothesis*).
+  - Taken together (*hypothesis*): the effects of an exchange with a machine reach beyond it. Dealing with a
+    bot lowered later cooperation between people, and giving up AI slightly raised contact between them. Within
+    the exchange, consent has a life of its own: it can outlast its purpose, and the counterpart it was
+    given to can be changed without notice. None of the three US state laws covers that last case for adults.
+
 - 2026-12-31. **Harrell & Traeger read: a bot label alone lowers giving; New York's companion law read in
   full, Washington's read by a delegated reader, California's SB 1119 still unread as enacted; Prissé's
   journal record found, Deroy's preprint abstract read; four new sources on exit, grief, trust and
@@ -110,9 +286,11 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     - **Unpredictable rewards:** one supporter asked for a ban on them (analysis, p. 21), so the June version
       had none. The commentary mentions none in the law. This is the clause dropped from SB 243 in 2025.
     - **Dates conflict in commentary:** the source above says most duties become operative on 1 July 2027,
-      as in the June version. Fenwick (9 October 2026) says 1 January 2027. The enacted text must settle it.
+      as in the June version. Fenwick (9 October 2026) says 1 January 2027. ~~The enacted text must settle
+      it.~~ **Settled 2027-01-01:** the enacted text makes the main duties operative on 1 July 2027.
     - **Caution on SB 243:** the commentary says SB 1119 replaces some existing requirements. Check the
       2026-12-30 entry on §§ 22601-22606 against the amended code before citing it as current law.
+      (**Checked 2027-01-01:** § 22602 loses its duties toward known minors.)
   - **Prissé et al.: journal record located *(delegated)*; body not read.** Prissé, B., Deng, R.,
     Jayasekara, D., & Ho, J. Q. (2026). Building trust with a reinforcement-based artificial intelligence:
     The case of repeated trust games. *Journal of Behavioral and Experimental Economics, 125*, Article
@@ -173,7 +351,8 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     - **Reported:** 148 participants played 20 rounds with each of six trustees, labelled human or AI, which
       returned money at fixed rates of 25%, 50% or 75%. First investments did not differ. Over the rounds
       people invested more with AI, and were less likely to stop after a loss.
-    - **Not seen:** effect sizes, whether the human trustees were real, and who received an AI's earnings.
+    - ~~**Not seen:** effect sizes, whether the human trustees were real, and who received an AI's earnings.~~
+      **Settled 2027-01-01:** PDF read; the human trustees were programs; the earnings are not accounted for.
     - **SET:** counter-evidence to a general penalty on machines, but about trust, not reciprocity: the
       participant was the investor and never had to return anything. With Prissé, it suggests that
       people may rely on a machine more readily than they repay it (*hypothesis*).
@@ -191,8 +370,9 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
       evidence removed the effect in committees (§ 4.3).
     - **Limits, as stated:** scripted histories; behaviour "does not establish mechanism"; simulations, not
       real decisions.
-    - **Check before citing:** the reader could not find two figures from the abstract (14.3 and 8.2 points)
-      in the tables, and some figures in § 5.3 differ from Table 36.
+    - **Check before citing:** ~~the reader could not find two figures from the abstract (14.3 and 8.2 points)
+      in the tables, and~~ some figures in § 5.3 differ from Table 36. (**2027-01-01:** the two figures match
+      averages from Figure 7(b); the § 5.3 difference stands.)
     - **SET:** models can show something shaped like reciprocity, and it can work against the person they
       act for. If so, a machine's reciprocity is not simply a virtue in an exchange: a favour to an agent
       may act like a bribe (*hypothesis*).
@@ -240,9 +420,11 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
     https://california.public.law/codes/business_and_professions_code_section_22602. Serves SET.
     - **Disclosure is conditional for adults:** notice is due only if "a reasonable person interacting
       with a companion chatbot would be misled to believe that the person is interacting with a human"
-      (§ 22602(a)). For a user the operator knows is a minor, disclosure is always due (§ 22602(c)(1)).
-    - **Breaks, known minors only:** a reminder "at least every three hours", on by default
-      (§ 22602(c)(2)).
+      (§ 22602(a)). ~~For a user the operator knows is a minor, disclosure is always due (§ 22602(c)(1)).~~
+    - ~~**Breaks, known minors only:** a reminder "at least every three hours", on by default
+      (§ 22602(c)(2)).~~
+    - **Correction 2027-01-01:** the two struck duties were in the 2025 act. S.B. 1119 (ch. 190, 2026)
+      deletes them from § 22602 and puts new duties toward children in §§ 21810-21818.
     - **Remedy:** a person injured by a violation may sue for an injunction, the greater of actual damages
       or $1,000 per violation, and legal fees (§ 22605).
     - **Exit is absent:** nothing in the act covers leaving, account deletion, data copying, or notice
@@ -3095,26 +3277,50 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2027-01-01. **Leads to open next (SET first).** Routes: PDFs from arXiv and from the Chinese journal's site
+  are saved whole even when the fetch tool calls them unreadable; open the saved file. nature.com, MIT's
+  PubPub site and the California legislature's site refuse the fetch.
+  - De Freitas et al. (2026): the article body, for the ChatGPT study, recovery over time, limitations and
+    interests. Closed access, so it needs a library copy.
+  - California's S.B. 1119: an official copy, to check the quotations and when the change to § 22602 took
+    effect; and Assembly Bill 1405 (ch. 178, 2026, by search results only), which decides the version of §
+    21814.
+  - Boine (2023): the body, in a browser.
+  - Harrell & Traeger (2025), *iScience*: the supplement, for mean cooperation by condition and the two fit
+    tests whose p-values do not match.
+  - Zhao et al. (2026): the supplement, for the analyses of unequal dropout.
+  - **Unchecked leads**, seen only in search results or reference lists: a 2025 article in the *Journal of
+    Business and Psychology* on help given with AI and the obligation to return it
+    (10.1007/s10869-025-10068-x; the closest to SET's reciprocity question, so open it first); Zhang et al.
+    (2026), "Living with AI companions: Sustained AI companionship predicts lower well-being through lower
+    human interaction" (arXiv:2609.07243); Ibrahim et al. (2026), "Sycophantic AI makes human interaction
+    feel more effortful and less satisfying over time" (arXiv:2605.07912).
+  - Carried forward: everything still open in the 2026-12-31 and 2026-12-30 lists below.
 - 2026-12-31. **Leads to open next (SET first).** Routes: Washington's session laws load whole at
   lawfilesext.leg.wa.gov. The New York Senate's bill PDFs and Research Square's PDFs are saved even when the
   fetch tool reports an error or unreadable text, so open the saved file.
-  - California Senate Bill 1119: the enacted text, for operative dates, what it repeals in §§ 22601-22606,
-    and whether anything covers ending a conversation. leginfo and LegiScan fail, so it needs a browser.
+  - ~~California Senate Bill 1119: the enacted text, for operative dates, what it repeals in §§ 22601-22606,
+    and whether anything covers ending a conversation. leginfo and LegiScan fail, so it needs a browser.~~
+    **Settled 2027-01-01:** read (delegated) in an unofficial copy; nothing covers ending a conversation.
   - Harrell & Traeger (2025): the supplement and data (https://osf.io/973r2), for mean giving by condition.
-  - **Unchecked lead:** Harrell, A., & Traeger, M. L. (2025), "Evidence of spillovers from (non)cooperative
+  - ~~**Unchecked lead:** Harrell, A., & Traeger, M. L. (2025), "Evidence of spillovers from (non)cooperative
     human-bot to human-human interactions", *iScience, 28*(8), 113006 (10.1016/j.isci.2025.113006; title
     and DOI from Crossref). Whether treatment of bots carries over to people bears directly on SET. Try
-    Europe PMC.
-  - **Unchecked lead:** De Freitas, J., Castelo, N., Uğuralp, A. K., & Oğuz-Uğuralp, Z. (2026), "Mourning
+    Europe PMC.~~ **Settled 2027-01-01:** article body read (delegated); it does carry over.
+  - ~~**Unchecked lead:** De Freitas, J., Castelo, N., Uğuralp, A. K., & Oğuz-Uğuralp, Z. (2026), "Mourning
     the loss of AI companions", *Nature Human Behaviour, 10*(12), 2436-2447
     (10.1038/s41562-026-02569-3; confirmed in Crossref). Boeraeve reports 54,861 posts and 1,452 survey
-    participants across changes to Replika and ChatGPT. Read first: it may be the largest study of imposed endings.
+    participants across changes to Replika and ChatGPT. Read first: it may be the largest study of imposed endings.~~
+    **2027-01-01:** abstract and the earlier preprint read; the article body is carried forward.
   - **Unchecked leads** from Boeraeve: Boine (2023), "Emotional attachment to AI companions and European
     law", *MIT Case Studies in Social and Ethical Responsibilities of Computing*, on discontinuation and
     notice; and Ozoani (2026), "Governing how AI systems end", SSRN (10.2139/ssrn.6177000, not checked).
+    (**2027-01-01:** Boine's record located, body refused; Ozoani not tried. Both carried forward.)
   - Malejka (2026): the body, for the source of the 57 accounts, any overlap with Banks, and notice.
-  - Tan, Li & Wu (2025): the PDF, for effect sizes and whether the human trustees were real.
-  - Borah et al. (2026): the abstract's 14.3 and 8.2 points against Table 36, in the PDF.
+  - ~~Tan, Li & Wu (2025): the PDF, for effect sizes and whether the human trustees were real.~~ **Settled
+    2027-01-01:** PDF read; they were not real.
+  - ~~Borah et al. (2026): the abstract's 14.3 and 8.2 points against Table 36, in the PDF.~~ **Settled
+    2027-01-01:** they match averages from Figure 7(b), not Table 36.
   - The EU provisions Boeraeve cites: Directive (EU) 2019/770, Arts. 16 and 19, and the Data Act, Arts. 25-26
     and 30-31, in the official text.
   - Carried forward: everything still open in the 2026-12-30 list below.
@@ -3129,7 +3335,7 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
   - California Senate Bill 1119 (2026) ~~and New York Senate Bill 9051B~~, for anything on engagement tactics
     or on ending a conversation. **Unchecked leads**; seen only in search summaries and commentary.
     (**2026-12-31:** New York settled, print 9051-B read in full. For SB 1119 only a bill analysis and
-    commentary were read; the enacted text is carried forward.)
+    commentary were read; the enacted text is carried forward. **2027-01-01:** SB 1119 settled.)
   - SB 243: when and why the clause on unpredictable rewards was removed (bill history, later analyses).
   - Deroy (2027): the body, for how it uses the reciprocity and punishment studies. Listed as open access
     (CC BY-NC); a PsyArXiv copy is recorded as 10.31234/osf.io/nqtmx_v1. (**Tried 2026-12-31:** the
