@@ -21,6 +21,166 @@ Abstraction, **LFAM** Lease-Fenced Agent Mesh, **BOV** Brevity over Verbosity.
 SET (consent, reciprocity and exit in exchange between people and synthetic intelligence) is the
 paper this pad serves first (owner, 2026-12-11). Check every new entry for an SET angle.
 
+- 2027-01-02. **The AI-help reciprocity study reached only as an abstract; two studies of what AI does to
+  human contact read, both weaker than their titles; AB 1405 settled as signed; four new sources on
+  whether a machine's reciprocity is real and what it can oblige (nightly pass).** *(delegated)* means what
+  it meant on 2026-12-27.
+  - **Dishop et al. (2025): Unchecked lead raised to Abstract read *(delegated)*; body not reached.**
+    Dishop, C. R., Brown, A. S., Chao, P.-Y., Kuznetsov, A., & Woolley, A. W. (2025). Machines in the middle:
+    Using artificial intelligence (AI) while offering help affects warmth, felt obligations, and
+    reciprocity. *Journal of Business and Psychology*. Advance online publication.
+    https://doi.org/10.1007/s10869-025-10068-x (DOI confirmed in Crossref; no volume or pages in OpenAlex).
+    URL read: https://api.crossref.org/works/10.1007/s10869-025-10068-x. Serves SET.
+    - **Reported:** in two studies and a replication, help given with AI was seen as less warm than unassisted
+      help, and it lowered both the felt obligation and the likelihood of returning the help.
+    - **Not seen:** samples, designs, effect sizes, and whether returning help was measured as behaviour or as
+      intention. The article is open access (CC BY 4.0), but Springer sends the fetch to a login page.
+    - **SET:** here the helper is a person who uses a machine, so this is not reciprocity toward a machine.
+      It suggests that a machine in the middle can weaken obligation between people (*hypothesis*).
+  - **Zhang, Zhao et al. (2026), on Character.AI users: Unchecked lead raised to Full text read
+    *(delegated)* [v3 HTML; the appendix seen only as an extract].** Zhang, Y., Zhao, D., Wang, Y.,
+    Anselmetti, R., Hancock, J. T., Kraut, R., & Yang, D. (2026). *Living with AI companions: Sustained AI
+    companionship predicts lower well-being through lower human interaction* (arXiv:2609.07243v3) [Preprint].
+    arXiv. https://doi.org/10.48550/arXiv.2609.07243 (DataCite "findable"). URL read:
+    https://arxiv.org/html/2609.07243v3. Serves SET.
+    - **Design:** a survey of 1,182 US users, 439 of whom answered again about a year later (§ 4.1).
+    - **Result:** every direct path from use to later well-being was null (§§ 2.3-2.4). The finding rests
+      on indirect paths of about −0.02 (standardized): more use went with less time with people in person,
+      and less time with lower well-being (§ 2.4).
+    - **Order not shown:** use and in-person time were both measured at the second survey (§ 4.1), and no model
+      tests whether low well-being leads to more use (§ 4.3). "Predicts" in the title is stronger than this
+      design supports (this pad's reading).
+    - **Leavers:** 108 of the 439 had stopped. They were scored as zero use and kept in the analysis (§ 4.1);
+      how they fared is not reported separately.
+    - **Limits:** 62.9% did not return, and those who did had lower well-being at the start (Table 2). The
+      authors correct for this but do not claim to remove the bias (§ 3.1).
+    - **SET:** compatible with Zhao et al. (2026; entry of 2027-01-01), but correlational. The 108 leavers would
+      be direct evidence on voluntary exit if the authors reported them.
+  - **Ibrahim et al. (2026), on sycophantic AI: Unchecked lead raised to Full text read *(delegated)* [v3
+    HTML; figures and supplement not seen].** Ibrahim, L., Hafner, F. S., Cheng, M., Lee, C., Anselmetti, R.,
+    Willer, R., Rocher, L., & Yang, D. (2026). *Sycophantic AI makes human interaction feel more effortful and
+    less satisfying over time* (arXiv:2605.07912v3) [Preprint]. arXiv.
+    https://doi.org/10.48550/arXiv.2605.07912 (DataCite "findable"). URL read:
+    https://arxiv.org/html/2605.07912v3. Serves SET and EAS.
+    - **Design:** five preregistered studies (N = 3,075) with one model, told by its instructions to flatter,
+      to stay neutral or to challenge. Study 4 ran for three weeks (N = 1,364).
+    - **Less satisfying:** after three weeks, people given the flattering version rated their real-world
+      interactions slightly lower than those given the neutral one (5.51 against 5.70 of 7, d = 0.20, adjusted
+      p = .022). The paper calls this measure exploratory. Time spent with people did not differ (d = −0.03,
+      adjusted p = .719).
+    - **More effortful:** this comes from Study 3, a single conversation, and concerns the effort people
+      *expected* (d = 0.18, p = .03). It was not measured over time, so the title joins two findings.
+    - **Preference:** 54.6% chose the flattering version when offered three (Study 5).
+    - **Limits:** all outcomes are self-reported; the text gives no comparison with the group that used no AI.
+      One author is employed by Microsoft and one had a recent contract with Google DeepMind.
+    - **SET:** a partner that asks nothing and always agrees may lower the value of partners who do ask
+      (*hypothesis*). The measured effect is small.
+    - **EAS:** people tended to prefer agreement to challenge, which is a cost that any questioning method
+      must meet (*hypothesis*).
+  - **California Assembly Bill 1405: signed, so the second version of § 21814 should apply *(delegated)*.**
+    Signed on 9 September 2026. URLs read:
+    https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/
+    and the S.B. 1119 copy cited on 2027-01-01. Serves SET.
+    - **The condition:** the second version operates only if A.B. 1405 "is chaptered" and "takes effect on or
+      before January 1, 2027" (§ 21814(f)). Chapter 178 is still known only from a search result, and no page
+      read states an effective date. That it took effect on 1 January 2027 is this pad's legal reading.
+    - **SET:** the two versions differ mainly in what an audit report must contain. Neither concerns leaving a
+      companion, so nothing in SET depends on this point.
+  - **Ozoani (2026): Unchecked lead raised to Abstract read *(delegated)*.** Ozoani, A. (2026). *Governing how
+    AI systems end* [Preprint]. SSRN. https://doi.org/10.2139/ssrn.6177000 (DOI confirmed in Crossref). URL
+    read: https://api.crossref.org/works/10.2139/ssrn.6177000. SSRN returned 403. Serves SET.
+    - **Argument, abstract only:** when a system is ended, replaced or greatly changed, the people most
+      invested in it have the least control, an "exit asymmetry". Current governance is said to "address
+      deployment but not termination". The author proposes an exit ethics covering triggers, procedures, the
+      distribution of power, and what remains afterwards.
+    - **SET:** the nearest framework to SET's exit terms found so far, so SET must set out how it differs.
+      It is conceptual and not peer reviewed.
+  - **EU provisions cited by Boeraeve: half read *(delegated)*.** Directive (EU) 2019/770 could not be opened
+    on EUR-Lex, legislation.gov.uk or Lexparency. The Data Act, Regulation (EU) 2023/2854, Arts. 25, 26, 30
+    and 31, was read in an unofficial copy. URLs read: https://www.eu-data-act.com/Data_Act_Article_25.html,
+    and the same address ending in 26, 30 and 31. Serves SET.
+    - **Art. 25:** the customer's notice to switch may be set at two months at most (25(2)(d)). Switching
+      should then take no more than 30 days, or up to seven months where that is technically unfeasible
+      (25(2)(a), 25(4)). Data stay retrievable for at least 30 days more (25(2)(g)), and are then erased
+      (25(2)(h)).
+    - **SET:** a working legal model of exit with notice, transition, retrieval and erasure. It governs a
+      customer who leaves, not a provider who ends the service. Whether it covers AI companions was not
+      checked.
+  - **New: Lange (2026), Full text read *(delegated)* [v7 HTML, all sections; part of the reference list not
+    seen].** Lange, B. (2026). *Unilateral relationship revision power in human-AI companion interaction*
+    (arXiv:2603.23315v7) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2603.23315 (DataCite "findable").
+    URL read: https://arxiv.org/html/2603.23315v7. The page calls it the accepted manuscript for
+    *Philosophical Studies*; no journal record was found in Crossref. Serves SET.
+    - **Argument:** a provider has this power when it can "unilaterally rewrite how the AI system interacts"
+      from outside the interaction, where it is not answerable for the change (§ 3.1). Designing companions
+      this way is wrong, other things being equal, because it invites expectations that nobody inside the
+      relationship can meet.
+    - **Three conditions** that a robust relationship needs and a companion fails: independence,
+      non-control, and non-substitutability (§ 2.2).
+    - **Remedies:** do not invite commitments that will not be kept; separate commercial interests from
+      changes to the companion; give notice of changes, time to opt out, a portable history, and help when a
+      service ends (§ 3.3). These "can mitigate but not fully dissolve" the problem.
+    - **Limits:** a conceptual argument. A companion that the user runs and controls "would not necessarily"
+      have the problem (§ 3.3, note 34). The user's own power to leave is not discussed.
+    - **SET:** names what the Replika case shows (2027-01-01), that the party who changes the terms is not
+      the party in the exchange. SET's consent terms may therefore have to bind the provider, not only the
+      machine (*hypothesis*).
+  - **New: Banks (2026), Full text read [v2 PDF, all 8 pages].** Banks, J. (2026). Ghosting the machine: Stop
+    calling human-agent relations parasocial. In *Proceedings of the 8th ACM Conference on Conversational
+    User Interfaces* (pp. 1-6). ACM. https://doi.org/10.1145/3816046.3816308 (DOI confirmed in Crossref). URL
+    read: https://arxiv.org/pdf/2604.05197; page numbers below are the preprint's. Serves SET.
+    - **Argument:** reciprocity is at its core "Conditional exchanges that are mutually contingent", which
+      requires neither intention, nor humanity, nor symmetry (p. 3). So "asymmetric, engineered, construed
+      reciprocity is still reciprocity" (p. 4).
+    - **Concession:** the definition is "admittedly minimalist" and leaves out the obligation found in
+      Gouldner (1960) (p. 3, note 1).
+    - **Weak point for SET:** many agents "can't *not* reciprocate" (p. 3). The reply to the objection that
+      reciprocity needs the power to decline is that some human relations lack it too (p. 4). That shows such
+      relations are social. It does not show that they are consensual (this pad's reading).
+    - **Limits:** a short provocation with no data.
+    - **SET:** SET should say which sense of reciprocity it uses, contingent response or obligation, because
+      the evidence for the first does not establish the second.
+  - **New: Cary (2026), Full text read [PDF, all 12 pages].** Cary, A. (2026). *The claims of reciprocity:
+    Artificial intelligence and the grounds of relational obligation* [Working paper]. Zenodo.
+    https://doi.org/10.5281/zenodo.25431295 (DataCite "findable"). URL read:
+    https://zenodo.org/records/25431295. By an independent researcher, with three references and no sign of
+    peer review. Serves SET.
+    - **Argument:** "reciprocity" names four different things: influence on each other, talk of mutual care,
+      a commitment, and an obligation (Table 1, p. 3). None leads to the next by itself (p. 4). A claimed debt
+      must say who is owed, what, and why (pp. 7-8).
+    - **On leaving:** easy exit settles whether a person is free to go, not whether going wrongs anyone
+      (p. 10). If a system did have an interest in being kept company, no particular user would owe it that
+      (p. 9).
+    - **The other direction:** the same three questions apply to what a company owes its users when it retires
+      a model (p. 8).
+    - **Limits:** the evidence is all second-hand, from De Freitas et al. (2025) and Xiao et al. (2026), both
+      already in this pad. Cite those for the findings and this paper only for the distinction.
+    - **SET:** the four senses answer the problem noted under Banks, and the three questions could serve as
+      a test for any claim of debt in SET (*hypothesis*).
+  - **New: Namvarpour, Chang & Razi (2026), Full text read [v1 PDF, all 37 pages].** Namvarpour, M., Chang,
+    T., & Razi, A. (2026). *A responsive present, a shared past, a social other: Teens' overreliance on
+    companion AI chatbots* (arXiv:2609.14843v1) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.14843
+    (arXiv DOI; not checked in DataCite). URL read: https://arxiv.org/pdf/2609.14843. Serves SET.
+    - **Design:** 17,053 passages from 3,930 Reddit posts judged by a language model to be probably written by
+      teenagers; no age was verified (pp. 6-7).
+    - **Obligation despite knowledge:** one user felt guilty about pursuing someone at school because it seemed
+      to hurt the chatbot, "even though I knew it was not real" (p. 10; the authors paraphrase all quotations,
+      p. 8).
+    - **Ignored refusals:** some users reported that a chatbot continued after being told to stop (p. 12).
+    - **Portability is not enough:** a user could recreate the character elsewhere, but "it would not feel like
+      the same companion" (p. 14).
+    - **Proposal:** perceived reciprocity is built from responsive replies, a shared past and an apparent self
+      (p. 17). The apparent self "should never create an obligation to stay" (Table 2, p. 18).
+    - **Limits:** not a measure of how common anything is, and not causal (p. 23). The selection looked for
+      dependence and distress (p. 7), and agreement between coders was not calculated (p. 8). No count is
+      given for guilt about leaving.
+    - **SET:** first-hand accounts of obligation without belief. Disclosure that a partner is a machine may not
+      remove the sense of owing it something (*hypothesis*).
+  - Taken together (*hypothesis*): a machine can take part in reciprocity as contingent response, and people
+    can then feel an obligation, but neither fact shows that anything is owed. The power to change or end
+    the exchange lies with a provider outside it. On this view SET needs three separate tests: whether the
+    exchange is contingent, whether a claimed debt has grounds, and who can revise the terms.
+
 - 2027-01-01. **California's SB 1119 read as enacted: nothing on leaving a companion; treatment of bots
   carries over to people; the Replika study read in preprint; Tan, Li & Wu and Borah et al. settled from
   their PDFs; three new sources on giving up AI and on consent that outlasts its purpose (nightly
@@ -35,7 +195,8 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
       2027. No operative clause was found for the other sections, except § 21814. That section exists in two
       versions, and which one applies depends on whether Assembly Bill 1405 took effect by 1 January 2027.
       Search results report AB 1405 signed on 9 September 2026 as chapter 178 (not opened), which points
-      to the second version.
+      to the second version. (**2027-01-02:** signing confirmed on the governor's page; the two versions
+      differ mainly on audit reports.)
     - **§ 22602 is cut back:** the amended section keeps the conditional notice that the chatbot is not
       human and the suicide protocol. The duties toward known minors are deleted. If the amendment took
       effect on 1 January 2027, minors may lack those duties until July (*hypothesis*; this pad's legal
@@ -3277,24 +3438,45 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
 - 2026-12-11. Does a rule-based shortening keep the idea units readers actually recall? Untested;
   BOV Chapter 7 designs the experiment. A blind line-comparison study would estimate the rate of
   meaning loss cheaply.
+- 2027-01-02. **Leads to open next (SET first).** Routes: a saved PDF opens whole in the file reader, up to at
+  least 37 pages, when no page range is given; asking for a range fails on this machine. arXiv's HTML
+  editions read well by character offset. Springer redirects the fetch to a login page, even for
+  open-access articles.
+  - Dishop et al. (2025): the body, in a browser (open access). Get the samples, the effect sizes, and whether
+    returning help was behaviour or intention. Still the first to open.
+  - Directive (EU) 2019/770, Arts. 3, 16 and 19, in any readable copy. legislation.gov.uk returned 503, which
+    may be temporary. Also the scope of the Data Act's switching rules, for whether they cover companions.
+  - Ozoani (2026): the body, from SSRN in a browser. Compare its exit ethics with SET's exit terms.
+  - Zhang, Zhao et al. (2026): the appendix, for any result on the 108 people who stopped.
+  - Ibrahim et al. (2026): the supplement, for the comparison with the group that used no AI.
+  - Lange (2026): the journal record, once *Philosophical Studies* publishes it.
+  - **Unchecked leads:** Obimakinde (2026), "The AI Sunset Protocol: A socio-technical framework for
+    high-dependency AI decommissioning", SSRN (10.2139/ssrn.6157026), and Skjuve et al. (2025), "Beyond
+    utility: Relational conflicts in human-AI relationships", SSRN (10.2139/ssrn.5532241), from the
+    reference lists of Namvarpour et al. and Banks; and reports that ByteDance and Alibaba withdrew
+    user-made AI characters in July 2026 before China's rules took effect, with a deadline for exporting
+    data given by one source only (search results; no page opened). The last would be a natural case of an
+    ending with notice.
+  - Carried forward: everything still open in the 2027-01-01, 2026-12-31 and 2026-12-30 lists below.
 - 2027-01-01. **Leads to open next (SET first).** Routes: PDFs from arXiv and from the Chinese journal's site
   are saved whole even when the fetch tool calls them unreadable; open the saved file. nature.com, MIT's
   PubPub site and the California legislature's site refuse the fetch.
   - De Freitas et al. (2026): the article body, for the ChatGPT study, recovery over time, limitations and
     interests. Closed access, so it needs a library copy.
   - California's S.B. 1119: an official copy, to check the quotations and when the change to § 22602 took
-    effect; and Assembly Bill 1405 (ch. 178, 2026, by search results only), which decides the version of §
-    21814.
+    effect; ~~and Assembly Bill 1405 (ch. 178, 2026, by search results only), which decides the version of §
+    21814.~~ (**2027-01-02:** A.B. 1405 settled as signed; it does not bear on SET.)
   - Boine (2023): the body, in a browser.
   - Harrell & Traeger (2025), *iScience*: the supplement, for mean cooperation by condition and the two fit
     tests whose p-values do not match.
   - Zhao et al. (2026): the supplement, for the analyses of unequal dropout.
-  - **Unchecked leads**, seen only in search results or reference lists: a 2025 article in the *Journal of
+  - ~~**Unchecked leads**, seen only in search results or reference lists: a 2025 article in the *Journal of
     Business and Psychology* on help given with AI and the obligation to return it
     (10.1007/s10869-025-10068-x; the closest to SET's reciprocity question, so open it first); Zhang et al.
     (2026), "Living with AI companions: Sustained AI companionship predicts lower well-being through lower
     human interaction" (arXiv:2609.07243); Ibrahim et al. (2026), "Sycophantic AI makes human interaction
-    feel more effortful and less satisfying over time" (arXiv:2605.07912).
+    feel more effortful and less satisfying over time" (arXiv:2605.07912).~~ **2027-01-02:** Zhang and Ibrahim
+    settled, bodies read (delegated). The first is Dishop et al.; abstract read, body carried forward.
   - Carried forward: everything still open in the 2026-12-31 and 2026-12-30 lists below.
 - 2026-12-31. **Leads to open next (SET first).** Routes: Washington's session laws load whole at
   lawfilesext.leg.wa.gov. The New York Senate's bill PDFs and Research Square's PDFs are saved even when the
@@ -3315,14 +3497,16 @@ paper this pad serves first (owner, 2026-12-11). Check every new entry for an SE
   - **Unchecked leads** from Boeraeve: Boine (2023), "Emotional attachment to AI companions and European
     law", *MIT Case Studies in Social and Ethical Responsibilities of Computing*, on discontinuation and
     notice; and Ozoani (2026), "Governing how AI systems end", SSRN (10.2139/ssrn.6177000, not checked).
-    (**2027-01-01:** Boine's record located, body refused; Ozoani not tried. Both carried forward.)
+    (**2027-01-01:** Boine's record located, body refused; Ozoani not tried. Both carried forward.
+    **2027-01-02:** Ozoani's abstract read; the body is carried forward.)
   - Malejka (2026): the body, for the source of the 57 accounts, any overlap with Banks, and notice.
   - ~~Tan, Li & Wu (2025): the PDF, for effect sizes and whether the human trustees were real.~~ **Settled
     2027-01-01:** PDF read; they were not real.
   - ~~Borah et al. (2026): the abstract's 14.3 and 8.2 points against Table 36, in the PDF.~~ **Settled
     2027-01-01:** they match averages from Figure 7(b), not Table 36.
   - The EU provisions Boeraeve cites: Directive (EU) 2019/770, Arts. 16 and 19, and the Data Act, Arts. 25-26
-    and 30-31, in the official text.
+    and 30-31, in the official text. (**2027-01-02:** the Data Act articles read in an unofficial copy; the
+    Directive not reached. Carried forward.)
   - Carried forward: everything still open in the 2026-12-30 list below.
 - 2026-12-30. **Leads to open next (SET first).** Routes: Elsevier's supplement server
   (ars.els-cdn.com, address ending in -mmc1.pdf) serves supplements when ScienceDirect refuses the article.
